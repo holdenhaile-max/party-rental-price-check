@@ -75,6 +75,15 @@ On 2026-11-28 these published prices were read again on each company's own page 
 
 15 rows were reread. No prices changed.
 
+On 2026-11-29 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-11-29:
+
+- Koozie's Premier Party Rentals: Infantry Obstacle Course Part 1 and 2 ($700), Snow Cone Machine ($50 without attendant), Popcorn Machine ($50), Cotton Candy Machine ($100), Foam Squares ($50), Cornhole and Washer Rental ($100 daily), Foam Daddy Foam Machine ($280 per hour, then $120 each additional hour), Tarps ($20), Generator ($100), Sand bags ($5 per bag), The Foam Party ($150 for 45 min; the page also lists $110/hr extended play), The Full Foam Experience ($150 for a full hour; the page also lists $110/hr extended play), The Glowing Foam Experience ($150 for one hour)
+- Jump Around BCS: 16ft Double Volcano Dry Slide ($200), 16' Tentacle Wave Waterslide ($250). Both item pages show that amount for the standard 4 hour rental.
+
+The snow cone price box still says Rental $50 without attendant, and the cart amount is $50.00. A short description on that page also prints "$100 with The projector screen make comment comes with choice of snow cone or cotton candy machine with rental." That sentence was not used as the snow cone rental price.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
