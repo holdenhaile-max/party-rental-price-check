@@ -92,6 +92,13 @@ The Dunking Booth item price still shows $275.00. A description on that page als
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-01 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-01:
+
+- Jump Around BCS: 42" Industrial Fan ($75 on the concessions category listing), Generator ($95), Motor ($25), Sno Cone Machine ($85), Sno Cone Machine Three Day ($175). The fan's individual item URL still uses a typographic quote in the slug, so the price was read on the category listing, which is the row's source page.
+- Bounce House Rentals BCS LLC: 16ft Unicorn Dry Slide ($190), 18ft Double Dry Purple Crush Slide ($260), 37ft Dry Obstacle Course ($250), 73ft Purple Crush Dry Obstacle Course ($450), Dry 47 Rocky Tsunami Obstacle course ($300), Dunking Booth ($250), Air Axe ($50), High Voltage Joust ($350), High Voltage Wrecking Ball ($350), Whack A Mole ($250). Each item page still shows that amount.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
