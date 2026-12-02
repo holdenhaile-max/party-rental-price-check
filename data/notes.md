@@ -99,6 +99,13 @@ On 2026-12-01 these published prices were read again on each company's own page 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-02 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-02:
+
+- Bounce House Rentals BCS LLC: Mechanical Bull ($900), Generator ($85), Motor ($25), Sno Cone Machine ($75), Sno Cone Machine Three Day ($150), Toddler Play Zone Dry ($200), 24 passenger Electric Train ($300 for the first hour, then $200 each additional hour). Each item page still shows that amount. The train description still says $300 for the first hour and $200 every additional hour.
+- Freedom Fun USA (College Station / Brenham): Freedom Bounce House ($199 drop-off), Freedom Extreme Combo (Wet or Dry) ($349 drop-off), Bounce House + Nerf Laser Blasters ($279 starting at), Combo + Nerf Laser Blasters ($449 starting at), Bounce House + Hoverball ($379 starting at), Combo + Hoverball ($529 starting at), Bounce House + Bubble Party ($449 starting at), Combo + Bubble Party ($599 starting at). Each price was read on the College Station / Brenham bounce house and combos category page.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
