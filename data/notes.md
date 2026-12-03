@@ -106,6 +106,14 @@ On 2026-12-02 these published prices were read again on each company's own page 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-03 these published prices were read again on each company's own page. The priced rows were unchanged, so only `checked_date` was set to 2026-12-03:
+
+- Freedom Fun USA (College Station / Brenham): Seasonal Bounce House ($199 starting at), Seasonal Combo ($399 starting at), Gingerbread Combo ($499 for 4 hours), Popcorn Machine ($150 drop-off and $99 DIY), Cotton Candy Machine ($150 drop-off and $99 DIY), Snow Cone Machine ($150 drop-off and $99 DIY), Euro Bungee Trampoline ($1800 for 2 hours, with a $300 additional hour), Foam Party ($325 for 1 hour), 3 Lane Sports Shooting Game ($299 drop-off), Gaga Ball Pit ($299 drop-off and $199 DIY). Each price was read on the College Station / Brenham category page named on the row.
+
+Large Event Foam Experiences stayed unverified with a blank price. The foam category card still says custom pricing and shows no dollar amount. That row was rechecked 2026-12-03.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
