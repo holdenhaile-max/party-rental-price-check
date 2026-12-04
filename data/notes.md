@@ -114,6 +114,12 @@ Large Event Foam Experiences stayed unverified with a blank price. The foam cate
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-04 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-04:
+
+- Freedom Fun USA (College Station / Brenham): Hoverball ($229 drop-off), Inflatable Axe Throw ($399 drop-off), Inflatable Soccer Darts ($299 drop-off), Wrecking Ball ($299 drop-off), Foosball ($699, pin labeled Delivery), Freedom Extreme Obstacle Course ($549 drop-off flat rate), 16' Projecto Screen ($349 for 2.5 hours concierge, $349 drop-off, and $249 DIY), 18' Backyard Screen ($399 for 2.5 hours concierge, $399 drop-off flat rate, and $299 DIY flat rate), 25' Gold Series Screen ($499 for 2.5 hours concierge, $499 drop-off, and $399 DIY). Each price was read on the College Station / Brenham category page named on the row. The concierge pins still say For 2.5 Hours. The Foosball pin still says Delivery.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
