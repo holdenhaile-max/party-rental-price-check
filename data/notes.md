@@ -120,6 +120,14 @@ On 2026-12-04 these published prices were read again on each company's own page 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-05 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-05:
+
+- Freedom Fun USA (College Station / Brenham): 32' Blockbuster Screen ($999 for 2.5 hours concierge), Skyline Screen ($2099 for 2.5 hours concierge), 24' Rock Wall ($450 per hour concierge), Human Snow Globe ($799 for 4 hours drop-off), Silent Night Snow Machine ($599 drop-off), Freedom Frosty ($279 flat rate drop-off and $229 DIY), Snow Machine ($249 drop-off and $199 DIY), Santa's Workshop ($899 for 2 hours concierge), Incredi-Bubble Party ($449 for 1 hour concierge), Racing & Flight VR Bundle ($799 for 2 hours concierge), Princess Birthday Party ($399 drop-off), Coaches Special ($1197 flat rate drop-off), Field Day Games Bundle ($1699 for 4 hours drop-off). Each price was read on the College Station / Brenham category page named on the row. The Blockbuster and Skyline concierge pins still say For 2.5 Hours. The rock wall pin still says Per Hour, and the page still says starting at $450/hour with a 2 hour minimum. The Field Day pin still says for 4 hours.
+
+The Racing & Flight VR Bundle description still says concierge service starts at $799 for 2 hours. The price pin shows $799 for 2 hours, and that pin amount was used.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
