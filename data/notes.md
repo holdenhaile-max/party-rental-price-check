@@ -128,6 +128,16 @@ The Racing & Flight VR Bundle description still says concierge service starts at
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-06 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-06. These were the 15 oldest rows, still dated 2026-11-19, taken in file order:
+
+- Freedom Fun USA (College Station / Brenham): Winter Wonderland ($1599 drop-off, and the card still says it includes 2 hrs of snow juice), Tropical Bounce & Slide Combo ($375 drop-off), Block Party Waterslide ($499 drop-off), Freedom Slip N Slide ($299 drop-off), Water Tag ($229 drop-off and $149 DIY), Dunk Tank ($399 drop-off). Each price was read on the College Station / Brenham category page named on the row. The Water Tag card still shows Drop-Off $229 and DIY $149.
+- Freedom Fun USA (College Station / Brenham): Jumbo Connect 4 ($69 flat rate drop-off and $69 DIY), LED Outdoor Cornhole ($50 drop-off and $50 DIY), Giant Jenga ($69 drop-off and $69 DIY). Each price was read on the College Station / Brenham yard games category page.
+- Jumpin' Jehoshaphat Inflatables: Jolly Jester's Castle ($150 for 6-8 hours and $175 for 8-12 hours). The homepage still lists those amounts.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
+The cheapest backyard bounce houses were also read on each company's own page on 2026-12-06, before that comparison was published again. Prices were unchanged, so those earlier checked dates stayed. Bounce House Rentals BCS LLC still lists All American Bounce House, Bounce House 2, Lava Bounce House, Princess Castle 2, and Princess Castle 3 at $85. Those item pages still do not state a rental window, and the FAQ page still has no questions. Several of those units still list an actual size of 13 x 13. Jump Around BCS still lists Lava Bounce House, Princess Castle 2, Princess Castle 3, and All American Bounce House at $95. The FAQ still says the standard rental time is 4 hours, that the listed price includes setup and delivery, and that prices do not include sales tax. Jumpin' Jehoshaphat Inflatables still lists Jolly Jester's Castle, Royal Bounce Palace, Fairy Tale Castle, and Rocket Blast Bounce at $100 for up to 4 hours.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
