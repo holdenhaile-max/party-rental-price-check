@@ -77,24 +77,26 @@ export function buildCheapestBouncePage(catalog) {
   const bryanSentence = missingBryan.length
     ? `${nameList(missingBryan)} ${missingBryan.length === 1 ? "does" : "do"} not name Bryan in the service area recorded here. The other companies in this table name both Bryan and College Station.`
     : "Every company in this table names both Bryan and College Station.";
+  const deal =
+    "The lowest price is not always the best deal. Rental windows differ, and delivery and tax are separate.";
   const lowestAnswer =
     top.length > 1
-      ? `The lowest published price is ${tierPhrase(top.slice(0, 1))}. Next ${top.length > 2 ? "are" : "is"} ${tierPhrase(top.slice(1))}.`
-      : `The lowest published price is ${tierPhrase(top)}.`;
+      ? `The lowest published price is ${tierPhrase(top.slice(0, 1))}. Next ${top.length > 2 ? "are" : "is"} ${tierPhrase(top.slice(1))}. ${deal}`
+      : `The lowest published price is ${tierPhrase(top)}. ${deal}`;
 
   return {
     slug: "cheapest-backyard-birthday-bounce-house",
     kind: "prices",
     nav: "Cheapest bounce house",
     title: "Cheapest backyard birthday bounce house",
-    description: `Standard bounce house prices for a backyard birthday in College Station and Bryan, sorted with the lowest price first. Delivery fees and tax are extra where stated. Checked ${span}.`,
+    description: `Standard bounce house prices for a backyard birthday in College Station and Bryan, sorted with the lowest price first. ${deal} Delivery fees and tax are extra where stated. Checked ${span}.`,
     eyebrow: "College Station and Bryan",
     h1: "Cheapest backyard birthday bounce house",
-    lede: `Classic bounce houses for a backyard birthday in College Station and Bryan, with no slide attached. The lowest published prices are ${tierPhrase(top)}.`,
+    lede: `Classic bounce houses for a backyard birthday in College Station and Bryan, with no slide attached. The lowest published prices are ${tierPhrase(top)}. ${deal}`,
     tableCaption: "Cheapest standard bounce house prices",
     categories: cheapestBounceQuery.categories,
     status: cheapestBounceQuery.status,
-    after: `Delivery fees and tax are extra where a company states them. The delivery column is that company's own note. This page does not add a fee or a tax the company page did not list. ${bryanSentence} Confirm delivery before you book.`,
+    after: `${deal} Delivery fees and tax are extra where a company states them. The delivery column is that company's own note. This page does not add a fee or a tax the company page did not list. ${bryanSentence} Confirm delivery before you book.`,
     faqs: [
       {
         question: "What is the lowest price?",
