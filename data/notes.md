@@ -138,6 +138,12 @@ On 2026-12-06 these published prices were read again on each company's own page 
 
 The cheapest backyard bounce houses were also read on each company's own page on 2026-12-06, before that comparison was published again. Prices were unchanged, so those earlier checked dates stayed. Bounce House Rentals BCS LLC still lists All American Bounce House, Bounce House 2, Lava Bounce House, Princess Castle 2, and Princess Castle 3 at $85. Those item pages still do not state a rental window, and the FAQ page still has no questions. Several of those units still list an actual size of 13 x 13. Jump Around BCS still lists Lava Bounce House, Princess Castle 2, Princess Castle 3, and All American Bounce House at $95. The FAQ still says the standard rental time is 4 hours, that the listed price includes setup and delivery, and that prices do not include sales tax. Jumpin' Jehoshaphat Inflatables still lists Jolly Jester's Castle, Royal Bounce Palace, Fairy Tale Castle, and Rocket Blast Bounce at $100 for up to 4 hours.
 
+On 2026-12-08 these published prices were read again on the Jumpin' Jehoshaphat Inflatables homepage and were unchanged, so only `checked_date` was set to 2026-12-08. These were the 15 oldest rows, still dated 2026-11-19, taken in file order:
+
+- Jumpin' Jehoshaphat Inflatables: Royal Bounce Palace ($125 for 4-6 hours, $150 for 6-8 hours, $175 for 8-12 hours), Fairy Tale Castle (same three amounts), Rocket Blast Bounce (same three amounts), Palm Tree Falls ($250 up to 4 hours, $300 for 4-6 hours, $350 for 6-8 hours, $375 for 8-12 hours), Lone Star Drop ($225 up to 4 hours, $275 for 4-6 hours). The homepage still lists those amounts.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
