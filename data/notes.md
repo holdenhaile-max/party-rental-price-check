@@ -144,6 +144,12 @@ On 2026-12-08 these published prices were read again on the Jumpin' Jehoshaphat 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-09 these published prices were read again on the Jumpin' Jehoshaphat Inflatables homepage and were unchanged, so only `checked_date` was set to 2026-12-09. These were the 15 oldest rows, still dated 2026-11-19, taken in file order:
+
+- Jumpin' Jehoshaphat Inflatables: Lone Star Drop ($325 for 6-8 hours, $350 for 8-12 hours), Magma Fortress Dual Descent ($225 up to 4 hours wet, $250 for 4-6 hours wet, $275 for 6-8 hours wet, $300 for 8-12 hours wet, $125 up to 4 hours dry, $150 for 4-6 hours dry, $175 for 6-8 hours dry, $200 for 8-12 hours dry), Sovereign Citadel Slider ($225 up to 4 hours wet, $250 for 4-6 hours wet, $275 for 6-8 hours wet, $300 for 8-12 hours wet, $125 up to 4 hours dry). The homepage still lists those amounts.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
