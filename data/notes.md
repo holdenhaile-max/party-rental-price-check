@@ -150,6 +150,14 @@ On 2026-12-09 these published prices were read again on the Jumpin' Jehoshaphat 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-10 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-10. Eleven of these rows were still dated 2026-11-19. Marble Rush Bounce House and both The Bouncer XL rows were dated 2026-11-20. Emerald Bounce House was dated 2026-11-21. After this check, no row remains on 2026-11-19 or 2026-11-20:
+
+- Jumpin' Jehoshaphat Inflatables: Sovereign Citadel Slider ($150 for 4-6 hours dry, $175 for 6-8 hours dry, $200 for 8-12 hours dry) and Jumpin' Jehoshaphat's Kingdom (wet $225 up to 4 hours, $250 for 4-6 hours, $275 for 6-8 hours, $300 for 8-12 hours; dry $125 up to 4 hours, $150 for 4-6 hours, $175 for 6-8 hours, $200 for 8-12 hours). The homepage still lists those amounts.
+- The Backyard Jump: Marble Rush Bounce House ($150 all day) and Emerald Bounce House ($175 all day). Each product page still lists that amount from 1 hour through per day.
+- Aggieland Bounce Houses & Beyond: The Bouncer XL ($165 for 1-4 hours and $215 for 5-16 hours / per day).
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
