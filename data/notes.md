@@ -158,6 +158,12 @@ On 2026-12-10 these published prices were read again on each company's own page 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-11 these published prices were read again on The Backyard Jump's own site and were unchanged, so `checked_date` was set to 2026-12-11. These 15 rows were still dated 2026-11-21:
+
+- The Backyard Jump: Pink Castle ($175), Lucky Bounce House ($175), Princess Combo ($350), Mega Block Duel W/D Combo ($350), Dino Land Duel W/D Combo ($375), 15 FT Blue Crush ($300), 15 FT Purple Crush ($300), 15 FT Tropical Inferno ($300), 15ft Bot ($300), 15FT Megablock Slide ($300), 15ft Tidal Wave Dual Lane ($400), 18 FT Desert Oasis ($375), 18 FT Tropical Lava Rush ($375), Blue Lagoon ($500), and Danger Zone ($500). Thirteen product pages still showed the same price. Lucky Bounce House and 15 FT Purple Crush product pages returned 404 on 2026-12-11. The bounce-house category page still listed Lucky Bounce House from $175.00, so that row's source URL is now that category page. The all-inventory page still listed Purple Crush from $300.00, so that row's source URL is now that listing page.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
