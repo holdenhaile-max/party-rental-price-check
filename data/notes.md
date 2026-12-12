@@ -164,6 +164,14 @@ On 2026-12-11 these published prices were read again on The Backyard Jump's own 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-12 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-12. Three of these rows were still dated 2026-11-21. The other twelve were dated 2026-11-22. After this check, no row remains on 2026-11-21:
+
+- Mission Inflatables: 20x40 Tent ($650), TENT 10 x 10 ($225), Castle Bounce House ($175), Mickey Park Jump (large) ($175), Palm Tree Bounce ($175), Pretty Princess ($175), Super castle ($175), 6' Tables ($14), 8' Table ($16), and Chairs ($2.50). Each product page still lists that amount from 1 hour through per day. High Density Fog still shows $0.00 for every duration, so the price stays blank and the row stays unverified.
+- Koozie's Premier Party Rentals: Canopy ($50). The product page still lists $50. The rental window is still not stated on that page.
+- Aggieland Bounce Houses & Beyond: The Drop Top ($145 for 1-4 hours, $195 for 5-8 hours, and $275 per day). The product page still lists those amounts.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
