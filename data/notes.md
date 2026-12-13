@@ -172,6 +172,14 @@ On 2026-12-12 these published prices were read again on each company's own page 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
+On 2026-12-13 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-13. All 15 of these rows were dated 2026-11-22:
+
+- Koozie's Premier Party Rentals: Happy Birthday Bounce House ($135), Lego Master Bounce House with Basketball Hoop ($150), King Bounce House Combo dry ($275), and King Bounce House Combo wet ($250). The product pages still list those amounts. Dry and wet are separate rows on the same King Bounce House Combo page.
+- Jump Around BCS: Lava Bounce House ($95), Princess Castle 2 ($95), Princess Castle 3 ($95), All American Bounce House ($95), 6ft Tables ($12), and Chairs ($2). Toddler Play Zone Dry still shows $0.00, so the price stays blank and the row stays unverified.
+- Bounce House Rentals BCS LLC: All American Bounce House ($85), Bounce House 2 ($85), Lava Bounce House ($85), and Princess Castle 2 ($85). The product pages still list those amounts.
+
+15 rows were reread. No prices changed. No priced row became unverified.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
