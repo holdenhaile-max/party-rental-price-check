@@ -117,9 +117,18 @@ test("unverified rows are the item pages that could not be confirmed", () => {
 
 const nov20Rows = [];
 
-const nov22Rows = [
+const nov22Rows = [];
+
+const dec14Rows = [
   { company: "Bounce House Rentals BCS LLC", item: "6ft Tables", price: 10 },
   { company: "Bounce House Rentals BCS LLC", item: "Chairs", price: 1.5 },
+  { company: "Bounce House Rentals BCS LLC", item: "Princess Castle 3", price: 85 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 100 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 100 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 100 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 100 },
+  { company: "Bounce House Rentals BCS LLC", item: "Halloween Bounce House", price: 125 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 125 },
 ];
 
 const nov21Rows = [];
@@ -475,15 +484,7 @@ const dec11Rows = [
   { company: "The Backyard Jump", item: "Danger Zone", price: 500 },
 ];
 
-const nov23Rows = [
-  { company: "Bounce House Rentals BCS LLC", item: "Princess Castle 3", price: 85 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 100 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 100 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 100 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 100 },
-  { company: "Bounce House Rentals BCS LLC", item: "Halloween Bounce House", price: 125 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 125 },
-];
+const nov23Rows = [];
 
 function samePrice(row, expected) {
   return (
@@ -516,11 +517,11 @@ function assertChecked(expectedRows, date) {
   }
 }
 
-test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, and 2026-12-13", () => {
+test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, and 2026-12-14", () => {
   assert.equal(nov20Rows.length, 0);
   assert.equal(nov21Rows.length, 0);
-  assert.equal(nov22Rows.length, 2);
-  assert.equal(nov23Rows.length, 7);
+  assert.equal(nov22Rows.length, 0);
+  assert.equal(nov23Rows.length, 0);
   assert.equal(nov24Rows.length, 14);
   assert.equal(nov25Rows.length, 15);
   assert.equal(nov26Rows.length, 15);
@@ -540,6 +541,7 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assert.equal(dec11Rows.length, 15);
   assert.equal(dec12Rows.length, 15);
   assert.equal(dec13Rows.length, 15);
+  assert.equal(dec14Rows.length, 9);
   assertChecked(nov20Rows, "2026-11-20");
   assertChecked(nov21Rows, "2026-11-21");
   assertChecked(nov22Rows, "2026-11-22");
@@ -563,9 +565,10 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assertChecked(dec11Rows, "2026-12-11");
   assertChecked(dec12Rows, "2026-12-12");
   assertChecked(dec13Rows, "2026-12-13");
+  assertChecked(dec14Rows, "2026-12-14");
 
   const touched = catalog.prices.filter((row) =>
-    [...nov20Rows, ...nov21Rows, ...nov22Rows, ...nov23Rows, ...nov24Rows, ...nov25Rows, ...nov26Rows, ...nov27Rows, ...nov28Rows, ...nov29Rows, ...nov30Rows, ...dec01Rows, ...dec02Rows, ...dec03Rows, ...dec04Rows, ...dec05Rows, ...dec06Rows, ...dec08Rows, ...dec09Rows, ...dec10Rows, ...dec11Rows, ...dec12Rows, ...dec13Rows].some((expected) =>
+    [...nov20Rows, ...nov21Rows, ...nov22Rows, ...nov23Rows, ...nov24Rows, ...nov25Rows, ...nov26Rows, ...nov27Rows, ...nov28Rows, ...nov29Rows, ...nov30Rows, ...dec01Rows, ...dec02Rows, ...dec03Rows, ...dec04Rows, ...dec05Rows, ...dec06Rows, ...dec08Rows, ...dec09Rows, ...dec10Rows, ...dec11Rows, ...dec12Rows, ...dec13Rows, ...dec14Rows].some((expected) =>
       samePrice(row, expected),
     ),
   );
@@ -574,7 +577,9 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
     (row) => row.company === "College Station Tent and Event Rentals" || row.company === "BCS Party Rentals",
   );
   assert.equal(added.length, 8);
-  assert.ok(added.every((row) => row.checkedDate === "2026-11-22"));
+  assert.equal(added.filter((row) => row.company === "BCS Party Rentals").length, 2);
+  assert.equal(added.filter((row) => row.company === "College Station Tent and Event Rentals").length, 6);
+  assert.ok(added.every((row) => row.checkedDate === (row.company === "BCS Party Rentals" ? "2026-11-22" : "2026-12-14")));
   const mega = catalog.prices.find(
     (row) => row.company === "Aggieland Bounce Houses & Beyond" && row.item === "Mega Block Bounce House Combo",
   );
@@ -767,7 +772,7 @@ test("table and chair page lists published prices and blank unverified rows", ()
   assert.equal(page.city, undefined);
   assert.equal(page.companies, undefined);
   assert.deepEqual(page.categories, ["table", "chair"]);
-  assert.ok(page.description.includes("Checked Nov 22 to Dec 13, 2026"));
+  assert.ok(page.description.includes("Checked Nov 22 to Dec 14, 2026"));
   assert.ok(page.lede);
   assert.ok(page.tableCaption);
   assert.ok(page.after);
@@ -814,7 +819,7 @@ test("table and chair page lists published prices and blank unverified rows", ()
   });
   assert.equal(rows.length, 15);
   assert.equal(
-    rows.every((row) => row.checkedDate === (row.company === "Mission Inflatables" ? "2026-12-12" : row.company === "Jump Around BCS" ? "2026-12-13" : "2026-11-22")),
+    rows.every((row) => row.checkedDate === (row.company === "Mission Inflatables" ? "2026-12-12" : row.company === "Jump Around BCS" ? "2026-12-13" : row.company === "BCS Party Rentals" ? "2026-11-22" : "2026-12-14")),
     true,
   );
   assert.equal(rows.every((row) => row.sourceUrl.startsWith("https://")), true);
@@ -881,9 +886,12 @@ test("site copy does not claim every price was read only on Nov 19", () => {
     assert.equal(text.includes("\u2014"), false, name);
     assert.equal(text.includes("\u2013"), false, name);
   }
-  assert.equal(home.includes("Nov 22 to Dec 13, 2026"), true);
-  assert.equal(about.includes("Nov 22 to Dec 13, 2026"), true);
-  assert.equal(readme.includes("Nov 22 to Dec 13, 2026"), true);
+  assert.equal(home.includes("Nov 22 to Dec 14, 2026"), true);
+  assert.equal(about.includes("Nov 22 to Dec 14, 2026"), true);
+  assert.equal(readme.includes("Nov 22 to Dec 14, 2026"), true);
+  assert.equal(home.includes("Nov 22 to Dec 13, 2026"), false);
+  assert.equal(about.includes("Nov 22 to Dec 13, 2026"), false);
+  assert.equal(readme.includes("Nov 22 to Dec 13, 2026"), false);
   assert.equal(home.includes("Nov 22 to Dec 12, 2026"), false);
   assert.equal(about.includes("Nov 22 to Dec 12, 2026"), false);
   assert.equal(readme.includes("Nov 22 to Dec 12, 2026"), false);
@@ -987,6 +995,8 @@ test("site copy does not claim every price was read only on Nov 19", () => {
   assert.equal(notes.includes("2026-12-11"), true);
   assert.equal(notes.includes("2026-12-12"), true);
   assert.equal(notes.includes("2026-12-13"), true);
+  assert.equal(notes.includes("2026-12-14"), true);
+  assert.equal(notes.includes("could not be loaded"), true);
   assert.equal(notes.includes("Page not found on 2026-11-24"), true);
   assert.equal(notes.includes("would not load"), true);
   assert.equal(notes.includes("No prices changed"), true);
@@ -1019,7 +1029,7 @@ test("cheapest backyard bounce house page is derived from priced bounce houses",
   assert.equal(rows.length, 48);
   assert.equal(rows.every((row) => row.category === "bounce house" && row.status === "priced" && row.price > 0), true);
   const span = checkedSpan(rows.map((row) => row.checkedDate));
-  assert.equal(span, "Nov 23 to Dec 13, 2026");
+  assert.equal(span, "Nov 24 to Dec 14, 2026");
   assert.equal(page.description.includes(span), true);
   assert.equal(page.description.includes("where stated"), true);
 
@@ -1098,9 +1108,9 @@ test("Nov 23 recheck is the priced bounce houses still dated Nov 19 among the 15
     .slice(0, 15)
     .map((item) => item.row);
   assert.equal(priced.length, 15);
-  const refreshed = priced.filter((row) => nov23Rows.some((expected) => samePrice(row, expected)));
+  const refreshed = priced.filter((row) => dec14Rows.some((expected) => samePrice(row, expected)));
   assert.equal(refreshed.length, 7);
-  assert.equal(refreshed.every((row) => row.checkedDate === "2026-11-23"), true);
+  assert.equal(refreshed.every((row) => row.checkedDate === "2026-12-14"), true);
   const earlier = priced.filter((row) => !refreshed.includes(row));
   assert.equal(earlier.length, 8);
   assert.equal(earlier.every((row) => row.checkedDate === "2026-12-13"), true);
@@ -1108,8 +1118,8 @@ test("Nov 23 recheck is the priced bounce houses still dated Nov 19 among the 15
     assert.equal(row.price === 85 || row.price === 95 || row.price === 100 || row.price === 125, true);
   }
   const span = checkedSpan(catalog.prices.map((row) => row.checkedDate));
-  assert.equal(span, "Nov 22 to Dec 13, 2026");
-  assert.equal(catalog.checkedDate, "2026-12-13");
+  assert.equal(span, "Nov 22 to Dec 14, 2026");
+  assert.equal(catalog.checkedDate, "2026-12-14");
   assert.equal(catalog.checkedLabel, `Checked ${span}`);
 });
 
