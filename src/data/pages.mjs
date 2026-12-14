@@ -22,7 +22,7 @@ export const pages = [
     nav: "College Station",
     title: "Bounce house prices in College Station",
     description:
-      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Nov 23 to Dec 13, 2026.",
+      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Nov 24 to Dec 14, 2026.",
     eyebrow: "College Station",
     h1: "Bounce house prices in College Station",
     lede:
@@ -63,7 +63,7 @@ export const pages = [
     nav: "Bryan",
     title: "Bounce house prices in Bryan",
     description:
-      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Nov 23 to Dec 13, 2026.",
+      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Nov 24 to Dec 14, 2026.",
     eyebrow: "Bryan",
     h1: "Bounce house prices in Bryan",
     lede:
@@ -227,7 +227,7 @@ export const pages = [
     nav: "Tables and chairs",
     title: "Table and chair rental comparison",
     description:
-      "Table and chair rental prices in College Station and Bryan from each company's own website. Checked Nov 22 to Dec 13, 2026.",
+      "Table and chair rental prices in College Station and Bryan from each company's own website. Checked Nov 22 to Dec 14, 2026.",
     eyebrow: "Tables and chairs",
     h1: "Table and chair rental comparison",
     lede:
@@ -260,7 +260,7 @@ export const pages = [
       {
         question: "Where does each price come from?",
         answer:
-          "Each price comes from that company's own public page. The source link is on the row. Mission Inflatables rows were checked on Dec 12, 2026. Jump Around BCS rows were checked on Dec 13, 2026. The other rows were checked on Nov 22, 2026. Nothing on this page was estimated.",
+          "Each price comes from that company's own public page. The source link is on the row. Mission Inflatables rows were checked on Dec 12, 2026. Jump Around BCS rows were checked on Dec 13, 2026. Bounce House Rentals BCS LLC and College Station Tent and Event Rentals rows were checked on Dec 14, 2026. BCS Party Rentals rows stay on Nov 22, 2026 because that page could not be loaded. Nothing on this page was estimated.",
       },
     ],
   },
@@ -270,7 +270,7 @@ export const pages = [
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 13, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 14, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:
