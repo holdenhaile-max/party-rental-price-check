@@ -206,6 +206,22 @@ Aggieland Bounce Houses & Beyond Mega Block Bounce House Combo source page did n
 
 Bounce House Rentals BCS LLC Full Throttle Combo Dry ($225) and Red Marble Combo Dry ($150) were not reread on 2026-12-15. Those rows stay dated 2026-11-24.
 
+On 2026-12-16 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-16. Two of these rows were dated 2026-11-24. Fifteen were dated 2026-11-25. Two were dated 2026-11-26. After this check, no row remains on 2026-11-24 or 2026-11-25:
+
+- Bounce House Rentals BCS LLC: Full Throttle Combo Dry ($225), Red Marble Combo Dry ($150), 15ft Sunrise Dry Slide ($165), 16ft Double Volcano Dry Slide ($190), and 16ft Marble Dry Slide ($190). Each item page still shows that amount.
+- Aggieland Bounce Houses & Beyond: The OG Combo ($350 for 1-4 hours, $400 for 5-16 hours / per day) and The Double Drop ($325 for 1-4 hours, $375 for 5-8 hours, and $500 per day). The product pages still list those amounts.
+- Mission Inflatables: Combo slide/castle ($350), Hangout ($350), and Jungle Gym ($350). Each product page still lists that amount.
+- Koozie's Premier Party Rentals: The Starburst ($500, Rental $500 Wet/Dry), 21ft Wavebender Waterslide ($400, Rental $400 wet only), and The Superman ($700). The product pages still list those amounts.
+- Jump Around BCS: 15ft Sunrise Dry Slide ($165), 16ft Unicorn Dry Slide ($200), and 18ft Double Dry Purple Crush Slide ($275). Each item page still shows that amount for the standard 4 hour rental.
+
+19 rows were reread. No prices changed. No priced row became unverified.
+
+Jump Around BCS 18ft Double Dry Purple Crush Slide size was corrected from 25 x 16 x 18 to 36' L x 16' W x 18' H. The item page now says that size. The price stayed $275.
+
+Aggieland Bounce Houses & Beyond Mega Block Bounce House Combo stayed unverified at the last seen price of $350. The Slides & Combos listing still showed Mega Block Bounce House Combo from $350.00. That listing price was rechecked 2026-12-16, and the product URL still returned 404. `checked_date` was set to 2026-12-16.
+
+BCS Party Rentals still would not load on 2026-12-16, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
@@ -234,7 +250,7 @@ Booking platform: InflatableOffice.
 
 Delivery / fees: free delivery in Bryan/College Station; a delivery fee is charged more than 15 miles outside BCS. Pages also say delivery fees are calculated at checkout. Units include a tarp, blower, cord, and stakes.
 
-Mega Block Bounce House Combo was last seen at $350 with size 26'L x 13'W x 14'H on the Slides & Combos listing. The product URL returned 404 on 2026-11-19, and again on 2026-11-24, so duration tiers could not be confirmed. The source page did not load on 2026-12-15, so the checked date and price were left as they were. The row is unverified and the last seen price stays visible.
+Mega Block Bounce House Combo was last seen at $350 with size 26'L x 13'W x 14'H on the Slides & Combos listing. The product URL returned 404 on 2026-11-19, and again on 2026-11-24, so duration tiers could not be confirmed. On 2026-12-16 the Slides & Combos listing still showed Mega Block Bounce House Combo from $350.00. The listing price was rechecked and the product URL still returned 404. The row stays unverified at $350, and the checked date is 2026-12-16.
 
 ## Koozie's Premier Party Rentals (kooziepartyrentals.com)
 
