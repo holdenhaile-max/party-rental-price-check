@@ -222,6 +222,15 @@ Aggieland Bounce Houses & Beyond Mega Block Bounce House Combo stayed unverified
 
 BCS Party Rentals still would not load on 2026-12-16, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-17 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-17. Thirteen of these rows were dated 2026-11-26. Five were dated 2026-11-27. After this check, no row remains on 2026-11-26:
+
+- Aggieland Bounce Houses & Beyond: Monitor ($100 per hour; page also still lists $2,400.00 per day)
+- Mission Inflatables: Little Sunshine Combo ($350), Marshal Mayhem (dry) ($445), Super Combo Castle 5-n-1 ($350), 15ft Flipper ($285), 15ft Fruit Roll up ($285), 15ft Island Falls ($285), 15ft Sunset Falls with pool ($285), 15ft Twin Island Falls ($425), 18ft Twin Blue Lagoon ($550), 20ft Lava Lane ($485), 20ft Palm Splash ($485), 22ft Island Falls ($525), 24ft Baja Falls with slip-n-slide ($750), 3500 generator ($125), 52ft Fun Run ($425), 65ft Fun Run ($475), 75ft Fun Run ($525)
+
+18 rows were reread. No prices changed.
+
+BCS Party Rentals still would not load on 2026-12-17, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
