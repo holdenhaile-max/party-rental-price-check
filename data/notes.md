@@ -231,6 +231,14 @@ On 2026-12-17 these published prices were read again on each company's own page 
 
 BCS Party Rentals still would not load on 2026-12-17, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-18 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-18. Ten of these rows were dated 2026-11-27. Eight were dated 2026-11-28. After this check, no row remains on 2026-11-27:
+
+- Mission Inflatables: ARENA ($425), Basketball game ($185), Battle Axe dual lane ($300), Birthday Cotton Candy Maker ($179), Bungee Run ($585), Christmas Snow Globe ($400), Cotton Candy Machine ($149), Dunk Tank ($400), Four in a row ($85), Hosts ($80 per hour; page also lists $1,920.00 per day), LARGE EVENT GENERATORS 10 RENTALS ($575), M.I. Gaming Experience ($500), NINJA RUN (Brazos Fun Run) ($425), PATIO HEATER ($165), Popcorn machine ($149), Sno Cone ($149), Snowball Toss dual lane ($300), Speaker with microphone (Bluetooth) ($65)
+
+18 rows were reread. No prices changed.
+
+BCS Party Rentals still would not load on 2026-12-18, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
