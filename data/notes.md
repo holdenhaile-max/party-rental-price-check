@@ -239,6 +239,15 @@ On 2026-12-18 these published prices were read again on each company's own page 
 
 BCS Party Rentals still would not load on 2026-12-18, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-19 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-19. Seven of these rows were dated 2026-11-28. Eleven were dated 2026-11-29. After this check, no row remains on 2026-11-28:
+
+- Mission Inflatables: Tailgate Challenge ($225), VELCRO WALL ($485), World of Sports ($550), Football Toss ($285)
+- Koozie's Premier Party Rentals: 18ft Dolphin Waterslide Wet/Dry ($375), 18ft Lil Red Waterslide Wet/Dry ($375), 18ft Pirate Ship Waterslide Wet/Dry ($400), Infantry Obstacle Course Part 1 and 2 ($700), Snow Cone Machine ($50), Popcorn Machine ($50), Cotton Candy Machine ($100), Foam Squares ($50), Cornhole and Washer Rental ($100), Foam Daddy Foam Machine ($280), Tarps ($20), Generator ($100), Sand bags ($5), The Foam Party ($150)
+
+18 rows were reread. No prices changed.
+
+BCS Party Rentals still would not load on 2026-12-19, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
