@@ -248,6 +248,17 @@ On 2026-12-19 these published prices were read again on each company's own page 
 
 BCS Party Rentals still would not load on 2026-12-19, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-20 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-20. Four of these rows were dated 2026-11-29. Nine were dated 2026-11-30. After this check, no row remains on 2026-11-29 or 2026-11-30:
+
+- Jump Around BCS: 16ft Double Volcano Dry Slide ($200), 73ft Purple Crush Dry Obstacle Course ($475), 37ft Dry Obstacle Course ($260), Dry 47 Rocky Tsunami Obstacle course ($325), Dunking Booth ($275), High Voltage Wrecking Ball ($375), Whack A Mole ($275), High Voltage Joust ($375), Air Axe ($60), Mechanical Bull ($900 / 4 hours), 24 passenger Electric Train ($300 first hour, then $200/hr after). The old collegestationbouncehouserentals.com item URLs now redirect to jumparoundbcs.com. Each item page still shows that amount.
+- Koozie's Premier Party Rentals: The Full Foam Experience ($150 for a full hour), The Glowing Foam Experience ($150 for one hour)
+
+13 prices were confirmed unchanged and dated 2026-12-20.
+
+Six Jump Around BCS water items were marked unverified because their item pages returned 404 on jumparoundbcs.com, and the items are absent from the rentals list and sitemap. The price was left blank. Last recorded prices were 16' Tentacle Wave Waterslide ($250), 21' Titanium Waterslide ($350), 37ft Waterslide with Slip n Slide ($1000), 16ft Unicorn Water Slide ($225), Slip and slide ($225), and 22ft Tropical slide with slip and slide ($650). Those rows are dated 2026-12-20.
+
+BCS Party Rentals still did not load on 2026-12-20, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
