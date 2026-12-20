@@ -1,6 +1,6 @@
 {
-  "checkedDate": "2026-12-19",
-  "checkedLabel": "Checked Nov 22 to Dec 19, 2026",
+  "checkedDate": "2026-12-20",
+  "checkedLabel": "Checked Nov 22 to Dec 20, 2026",
   "companies": [
     {
       "id": "the-backyard-jump",
@@ -1796,7 +1796,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/the-full-foam-experience/",
-      "checkedDate": "2026-11-29",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": "Page also lists $110/hr extended play."
     },
@@ -1810,7 +1810,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/the-glowing-foam-experience/",
-      "checkedDate": "2026-11-29",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -1964,7 +1964,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/16ft-double-volcano-dry-slide/",
-      "checkedDate": "2026-11-29",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -1973,84 +1973,84 @@
       "item": "16' Tentacle Wave Waterslide",
       "category": "water slide",
       "size": "18 x 14 x 24",
-      "price": 250,
+      "price": null,
       "rentalWindow": "4 hr (FAQ: standard rental time is 4 hours)",
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/16-tentacle-wave-waterslide/",
-      "checkedDate": "2026-11-29",
-      "status": "priced",
-      "notes": ""
+      "checkedDate": "2026-12-20",
+      "status": "unverified",
+      "notes": "Item page returned 404 on 2026-12-20, and the item is not on the Jump Around BCS rentals list or sitemap. Last recorded price was $250. Price not confirmed."
     },
     {
       "company": "Jump Around BCS",
       "item": "21' Titanium Waterslide",
       "category": "water slide",
       "size": "36'L x 15'W x 21'H",
-      "price": 350,
+      "price": null,
       "rentalWindow": "4 hr (FAQ: standard rental time is 4 hours)",
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/21-titanium-waterslide/",
-      "checkedDate": "2026-11-30",
-      "status": "priced",
-      "notes": ""
+      "checkedDate": "2026-12-20",
+      "status": "unverified",
+      "notes": "Item page returned 404 on 2026-12-20, and the item is not on the Jump Around BCS rentals list or sitemap. Last recorded price was $350. Price not confirmed."
     },
     {
       "company": "Jump Around BCS",
       "item": "37ft Waterslide with Slip n Slide",
       "category": "water slide",
       "size": "95 x 25 x 37",
-      "price": 1000,
+      "price": null,
       "rentalWindow": "4 hr (FAQ: standard rental time is 4 hours)",
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/37ft-waterslide-with-slip-n-slide/",
-      "checkedDate": "2026-11-30",
-      "status": "priced",
-      "notes": ""
+      "checkedDate": "2026-12-20",
+      "status": "unverified",
+      "notes": "Item page returned 404 on 2026-12-20, and the item is not on the Jump Around BCS rentals list or sitemap. Last recorded price was $1000. Price not confirmed."
     },
     {
       "company": "Jump Around BCS",
       "item": "16ft Unicorn Water Slide",
       "category": "water slide",
       "size": "",
-      "price": 225,
+      "price": null,
       "rentalWindow": "4 hr (FAQ: standard rental time is 4 hours)",
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/16ft-unicorn-water-slide/",
-      "checkedDate": "2026-11-30",
-      "status": "priced",
-      "notes": "Price was not shown on the category card (View More only); confirmed on the item page."
+      "checkedDate": "2026-12-20",
+      "status": "unverified",
+      "notes": "Item page returned 404 on 2026-12-20, and the item is not on the Jump Around BCS rentals list or sitemap. Last recorded price was $225. Price not confirmed."
     },
     {
       "company": "Jump Around BCS",
       "item": "Slip and slide",
       "category": "wet inflatable",
       "size": "setup area 33'x11'x11'",
-      "price": 225,
+      "price": null,
       "rentalWindow": "4 hr (FAQ: standard rental time is 4 hours)",
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/slip-and-slide/",
-      "checkedDate": "2026-11-30",
-      "status": "priced",
-      "notes": ""
+      "checkedDate": "2026-12-20",
+      "status": "unverified",
+      "notes": "Item page returned 404 on 2026-12-20, and the item is not on the Jump Around BCS rentals list or sitemap. Last recorded price was $225. Price not confirmed."
     },
     {
       "company": "Jump Around BCS",
       "item": "22ft Tropical slide with slip and slide",
       "category": "water slide",
       "size": "55 x 13 x 22",
-      "price": 650,
+      "price": null,
       "rentalWindow": "4 hr (FAQ: standard rental time is 4 hours)",
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/22ft-tropical-slide-with-slip-and-slide/",
-      "checkedDate": "2026-11-30",
-      "status": "priced",
-      "notes": ""
+      "checkedDate": "2026-12-20",
+      "status": "unverified",
+      "notes": "Item page returned 404 on 2026-12-20, and the item is not on the Jump Around BCS rentals list or sitemap. Last recorded price was $650. Price not confirmed."
     },
     {
       "company": "Jump Around BCS",
@@ -2062,7 +2062,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/73ft-purple-crush-dry-obstacle-course/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2076,7 +2076,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/37ft-dry-obstacle-course/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2090,7 +2090,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/dry-47-rocky-tsunami-obstacle-course/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2104,7 +2104,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/dunking-booth/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2118,7 +2118,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/high-voltage-wrecking-ball/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2132,7 +2132,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/whack-a-mole/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2146,7 +2146,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/high-voltage-joust/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2160,7 +2160,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/air-axe/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2174,7 +2174,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/mechanical-bull/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": ""
     },
@@ -2188,7 +2188,7 @@
       "feeNotes": "Price includes setup and delivery; additional fees may apply farther out. Prices do not include sales tax. $50 credit card deposit required; fully refundable if canceled at least 8 days prior. Setup time is in addition to the rental window (crew arrives early so the full rental time is play time). Delivers to College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.",
       "serviceArea": "both",
       "sourceUrl": "https://www.collegestationbouncehouserentals.com/items/24-passenger-electric-train/",
-      "checkedDate": "2026-11-30",
+      "checkedDate": "2026-12-20",
       "status": "priced",
       "notes": "Item page: $300 for first hour and $200 every additional hour."
     },
