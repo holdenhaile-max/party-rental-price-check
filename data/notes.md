@@ -259,6 +259,17 @@ Six Jump Around BCS water items were marked unverified because their item pages 
 
 BCS Party Rentals still did not load on 2026-12-20, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-21 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-21. All 15 of these rows were dated 2026-12-01. After this check, no row remains on 2026-12-01:
+
+- Jump Around BCS: 42" Industrial Fan ($75), Generator ($95), Motor ($25), Sno Cone Machine ($85). The fan item page https://www.collegestationbouncehouserentals.com/items/42-industrial-fan/ shows $75.00 / 4 hours. The generator, motor, and sno cone machine item pages show $95.00 / 4 hours, $25.00 / 4 hours, and $85.00 / 4 hours. The old collegestationbouncehouserentals.com URLs redirect to jumparoundbcs.com.
+- Bounce House Rentals BCS LLC: 16ft Unicorn Dry Slide ($190), 18ft Double Dry Purple Crush Slide ($260), 37ft Dry Obstacle Course ($250), 73ft Purple Crush Dry Obstacle Course ($450), Dry 47 Rocky Tsunami Obstacle course ($300), Dunking Booth ($250), Air Axe ($50), High Voltage Joust ($350), High Voltage Wrecking Ball ($350), Whack A Mole ($250). Each item page still shows that amount.
+
+14 prices were confirmed unchanged and dated 2026-12-21.
+
+Jump Around BCS Sno Cone Machine Three Day was marked unverified because https://www.collegestationbouncehouserentals.com/items/sno-cone-machine-three-day/ returned 404, https://jumparoundbcs.com/items/sno-cone-machine-three-day/ returned 404, and the item is absent from the Extras & Add-Ons category, the rentals list, and the sitemap. The sitemap lists only items/sno-cone-machine/. The regular Sno Cone Machine page does not mention a three-day price. The price was left blank. Last recorded price was $175. That row is dated 2026-12-21. The separate Bounce House Rentals BCS LLC row Sno Cone Machine Three Day ($150, dated 2026-12-02) was not changed.
+
+BCS Party Rentals still failed to load on 2026-12-21 (TLS connect error, and plain http returned 404), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
