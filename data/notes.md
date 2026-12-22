@@ -270,6 +270,20 @@ Jump Around BCS Sno Cone Machine Three Day was marked unverified because https:/
 
 BCS Party Rentals still failed to load on 2026-12-21 (TLS connect error, and plain http returned 404), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-22 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-22. Fifteen of these rows were dated 2026-12-02. Six were dated 2026-12-03. Four were dated 2026-12-18. Three were dated 2026-12-19. One was dated 2026-12-21. After this check, no row remains on 2026-12-02:
+
+- Bounce House Rentals BCS LLC: Mechanical Bull ($900), Generator ($85), Motor ($25), Sno Cone Machine ($75), Sno Cone Machine Three Day ($150), Toddler Play Zone Dry ($200), 24 passenger Electric Train ($300 for the first hour, then $200 each additional hour). Each item page still shows that amount.
+- Freedom Fun USA (College Station / Brenham): Freedom Bounce House ($199 drop-off), Freedom Extreme Combo (Wet or Dry) ($349 drop-off), Bounce House + Nerf Laser Blasters ($279 starting at), Combo + Nerf Laser Blasters ($449 starting at), Bounce House + Hoverball ($379 starting at), Combo + Hoverball ($529 starting at), Bounce House + Bubble Party ($449 starting at), Combo + Bubble Party ($599 starting at), Popcorn Machine ($150 drop-off and $99 DIY), Cotton Candy Machine ($150 drop-off and $99 DIY), Snow Cone Machine ($150 drop-off and $99 DIY). Each price was read on the College Station / Brenham category page named on the row.
+- Mission Inflatables: Birthday Cotton Candy Maker ($179), Cotton Candy Machine ($149), Popcorn machine ($149), Sno Cone ($149). Each product page still lists that amount from 1 hour through per day.
+- Koozie's Premier Party Rentals: Snow Cone Machine ($50 without attendant), Popcorn Machine ($50), Cotton Candy Machine ($100). The product pages still list those amounts.
+- Jump Around BCS: Sno Cone Machine ($85). The item page still shows that amount for the standard 4 hour rental.
+
+29 rows were reread. No prices changed. No priced row became unverified.
+
+Jump Around BCS Sno Cone Machine Three Day stayed unverified. That item page was still 404, so the row stays dated 2026-12-21 with a blank price.
+
+BCS Party Rentals still did not load on 2026-12-22, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.

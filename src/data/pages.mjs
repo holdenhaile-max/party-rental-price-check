@@ -7,6 +7,7 @@ import { buildCheapestBouncePage } from "../lib/cheapest-bounce.mjs";
  * Add a page by appending an object here.
  * `kind: "prices"` needs `categories` and an optional `city` (`college-station` or `bryan`).
  * Optional `companies` is a list of company names. When it is set, other companies are left off.
+ * Optional `items` is a list of exact item names. When it is set, other items are left off.
  * Optional `status` (for example `"priced"`) keeps other statuses off the table.
  * `kind: "companies"` renders the delivery and fees table.
  * Set `nav` to show the page in the header. Home cards use every entry in this list.
@@ -22,7 +23,7 @@ export const pages = [
     nav: "College Station",
     title: "Bounce house prices in College Station",
     description:
-      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 2 to Dec 15, 2026.",
+      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 3 to Dec 22, 2026.",
     eyebrow: "College Station",
     h1: "Bounce house prices in College Station",
     lede:
@@ -63,7 +64,7 @@ export const pages = [
     nav: "Bryan",
     title: "Bounce house prices in Bryan",
     description:
-      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 2 to Dec 15, 2026.",
+      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 3 to Dec 22, 2026.",
     eyebrow: "Bryan",
     h1: "Bounce house prices in Bryan",
     lede:
@@ -265,12 +266,66 @@ export const pages = [
     ],
   },
   {
+    slug: "concession-machine-rentals",
+    kind: "prices",
+    nav: "Concessions",
+    title: "Snow cone, popcorn, and cotton candy machine rental prices",
+    description:
+      "Snow cone, popcorn, and cotton candy machine rental prices for College Station and Bryan from each company's own website. Checked Dec 22, 2026.",
+    eyebrow: "Concessions",
+    h1: "Snow cone, popcorn, and cotton candy machine rental prices",
+    lede:
+      "Published snow cone, popcorn, and cotton candy machine prices. Each row is one item and one rental window from the company's own page. This page does not add the rows into a total.",
+    tableCaption: "Snow cone, popcorn, and cotton candy machine rental prices",
+    categories: ["other"],
+    items: [
+      "Birthday Cotton Candy Maker",
+      "Cotton Candy Machine",
+      "Popcorn machine",
+      "Popcorn Machine",
+      "Sno Cone",
+      "Sno Cone Machine",
+      "Sno Cone Machine Three Day",
+      "Snow Cone Machine",
+    ],
+    status: "priced",
+    after:
+      "Koozie's Premier Party Rentals lists a Snow Cone Machine at $50 without attendant, a Popcorn Machine at $50, and a Cotton Candy Machine at $100 with a trained attendant and flavors. Bounce House Rentals BCS LLC lists a Sno Cone Machine at $75 and a three day snow cone rental at $150. Jump Around BCS lists a Sno Cone Machine at $85 for 4 hours. Freedom Fun USA lists popcorn, cotton candy, and snow cone machines at $99 DIY or $150 drop-off. Mission Inflatables lists Sno Cone, Popcorn machine, and Cotton Candy Machine at $149, and a Birthday Cotton Candy Maker at $179. Mission includes supplies for 50 servings of cotton candy or popcorn, and syrup and cups for 50 snow cones. Ice is not included. Freedom Fun includes thirty 1 oz popcorn servings and bags, sugar floss for 60 servings plus cones, and one bottle of syrup and 60 paper cups. Ice is not included. The Bounce House Rentals BCS LLC and Jump Around BCS item pages do not state supplies. Freedom Fun DIY means you pick it up and return it the next day. Drop-off means they deliver, set up, and pick up the next day. Mileage fees may apply. Mission's delivery fee is calculated at checkout. Koozie's says delivery, setup, and takedown are included. Jump Around BCS includes setup and delivery in the price. More may apply farther out. Those prices exclude sales tax. Freedom Frosty is a snow machine, not a food concession, so it is not in this table. Each row was checked on Dec 22, 2026.",
+    faqs: [
+      {
+        question: "What is the cheapest snow cone machine?",
+        answer:
+          "Koozie's Premier Party Rentals lists a Snow Cone Machine at $50 without attendant. Bounce House Rentals BCS LLC lists $75. Jump Around BCS lists $85 for 4 hours. Freedom Fun USA lists $99 DIY or $150 drop-off. Mission Inflatables lists Sno Cone at $149. Bounce House Rentals BCS LLC also lists a three day snow cone rental at $150.",
+      },
+      {
+        question: "Are supplies and ice included?",
+        answer:
+          "Mission Inflatables includes supplies for 50 servings of cotton candy or popcorn, and syrup and cups for 50 snow cones. Ice is not included. Freedom Fun USA includes thirty 1 oz popcorn servings and bags, sugar floss for 60 servings plus cones, and one bottle of syrup and 60 paper cups. Ice is not included. The Bounce House Rentals BCS LLC and Jump Around BCS item pages do not state supplies.",
+      },
+      {
+        question: "What does DIY vs drop-off mean?",
+        answer:
+          "On Freedom Fun USA, DIY means you pick it up and return it the next day. Drop-off means they deliver, set up, and pick up the next day. Mileage fees may apply.",
+      },
+      {
+        question: "Is delivery included?",
+        answer:
+          "Mission Inflatables delivery fee is calculated at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS includes setup and delivery in the price. More may apply farther out. Those prices exclude sales tax. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply.",
+      },
+      {
+        question: "When were these prices checked?",
+        answer:
+          "Each row on this page was checked on Dec 22, 2026. The source link on the row is the company page.",
+      },
+    ],
+  },
+  {
     slug: "whats-included",
     kind: "companies",
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 21, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 22, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:
