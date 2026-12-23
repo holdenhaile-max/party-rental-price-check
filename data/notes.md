@@ -136,7 +136,7 @@ On 2026-12-06 these published prices were read again on each company's own page 
 
 15 rows were reread. No prices changed. No priced row became unverified.
 
-The cheapest backyard bounce houses were also read on each company's own page on 2026-12-06, before that comparison was published again. Prices were unchanged, so those earlier checked dates stayed. Bounce House Rentals BCS LLC still lists All American Bounce House, Bounce House 2, Lava Bounce House, Princess Castle 2, and Princess Castle 3 at $85. Those item pages still do not state a rental window, and the FAQ page still has no questions. Several of those units still list an actual size of 13 x 13. Jump Around BCS still lists Lava Bounce House, Princess Castle 2, Princess Castle 3, and All American Bounce House at $95. The FAQ still says the standard rental time is 4 hours, that the listed price includes setup and delivery, and that prices do not include sales tax. Jumpin' Jehoshaphat Inflatables still lists Jolly Jester's Castle, Royal Bounce Palace, Fairy Tale Castle, and Rocket Blast Bounce at $100 for up to 4 hours.
+The cheapest backyard bounce houses were also read on each company's own page on 2026-12-06, before that comparison was published again. Prices were unchanged, so those earlier checked dates stayed. Bounce House Rentals BCS LLC still lists All American Bounce House, Bounce House 2, Lava Bounce House, Princess Castle 2, and Princess Castle 3 at $85. Those item pages still do not state a rental window, and the FAQ page still has no questions. Several of those units still list an actual size of 13 x 13. Jump Around BCS still lists Lava Bounce House, Princess Castle 2, Princess Castle 3, and All American Bounce House at $95. On 2026-12-06 the FAQ said the standard rental time is 4 hours, that the listed price includes setup and delivery, and that prices do not include sales tax. Those Jump Around BCS terms were corrected on 2026-12-23. Jumpin' Jehoshaphat Inflatables still lists Jolly Jester's Castle, Royal Bounce Palace, Fairy Tale Castle, and Rocket Blast Bounce at $100 for up to 4 hours.
 
 On 2026-12-08 these published prices were read again on the Jumpin' Jehoshaphat Inflatables homepage and were unchanged, so only `checked_date` was set to 2026-12-08. These were the 15 oldest rows, still dated 2026-11-19, taken in file order:
 
@@ -284,6 +284,21 @@ Jump Around BCS Sno Cone Machine Three Day stayed unverified. That item page was
 
 BCS Party Rentals still did not load on 2026-12-22, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-23 these published prices were read again on each company's own page. The set of changed rows is the 64 rechecked rows dated 2026-12-23, two new Jump Around BCS rows, and new fee notes on all Jump Around BCS rows:
+
+- The Backyard Jump: Blue Lagoon ($500), Danger Zone ($500)
+- Mission Inflatables: 52ft Fun Run ($425), 65ft Fun Run ($475), 75ft Fun Run ($525), NINJA RUN (Brazos Fun Run) ($425)
+- Koozie's Premier Party Rentals: Infantry Obstacle Course Part 1 and 2 ($700)
+- Jump Around BCS: Lava Bounce House ($95), Princess Castle 2 ($95), Princess Castle 3 ($95), All American Bounce House ($95), Bounce House 2 ($95, new), Halloween Bounce House ($145), Dry Castle dual lane combo ($185), Red Marble Combo Dry ($160), Full Throttle Combo ($225, new), 15ft Sunrise Dry Slide ($165), 16ft Unicorn Dry Slide ($200), 18ft Double Dry Purple Crush Slide ($275), 16ft Double Volcano Dry Slide ($200), 73ft Purple Crush Dry Obstacle Course ($475), 37ft Dry Obstacle Course ($260), Dry 47 Rocky Tsunami Obstacle course ($325), Dunking Booth ($275), High Voltage Wrecking Ball ($375), Whack A Mole ($275), High Voltage Joust ($375), Air Axe ($60), Mechanical Bull ($900), 24 passenger Electric Train ($300), 42" Industrial Fan ($75), 6ft Tables ($12), Chairs ($2), Generator ($95), Motor ($25), Sno Cone Machine ($85)
+- Bounce House Rentals BCS LLC: 37ft Dry Obstacle Course ($250), 73ft Purple Crush Dry Obstacle Course ($450), Dry 47 Rocky Tsunami Obstacle course ($300)
+- Freedom Fun USA (College Station / Brenham): Seasonal Bounce House ($199), Seasonal Combo ($399), Gingerbread Combo ($499), Euro Bungee Trampoline ($1800), Foam Party ($325), 3 Lane Sports Shooting Game ($299), Gaga Ball Pit ($299 drop-off and $199 DIY), Hoverball ($229), Inflatable Axe Throw ($399), Inflatable Soccer Darts ($299), Wrecking Ball ($299), Foosball ($699), Freedom Extreme Obstacle Course ($549), 16' Projecto Screen ($349 concierge, $349 drop-off, $249 DIY), 18' Backyard Screen ($399 concierge, $399 drop-off, $299 DIY), 25' Gold Series Screen ($499 concierge, $499 drop-off, $399 DIY), 32' Blockbuster Screen ($999), Skyline Screen ($2099), 24' Rock Wall ($450), Human Snow Globe ($799)
+
+64 rows were reread. Two Jump Around BCS rows were added: Bounce House 2 ($95) and Full Throttle Combo ($225). Jump Around BCS fee notes were updated on every Jump Around BCS row. After this check, no row remains on 2026-12-04.
+
+Jump Around BCS unverified rows kept their earlier checked dates. Toddler Play Zone Dry stays dated 2026-12-13. The six water items stay dated 2026-12-20. Sno Cone Machine Three Day stays dated 2026-12-21.
+
+BCS Party Rentals still did not load on 2026-12-23, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
@@ -326,11 +341,11 @@ The King Bounce House Combo product page prints "Rental $275 flat rate Dry / 250
 
 ## Jump Around BCS (collegestationbouncehouserentals.com)
 
-Readable: Event Rental Systems catalog with public prices on category and item pages. FAQ states the standard rental time is 4 hours, that setup happens before that window, that prices include setup and delivery (extra fees may apply farther out), that prices do not include sales tax, and that a $50 credit card deposit is required (refundable if canceled at least 8 days prior).
+Readable: Event Rental Systems catalog with public prices on category and item pages. FAQ, delivery area, and terms pages on 2026-12-23 state that delivery is not in the listed price: $15 inside Bryan and College Station city limits; outside, by drive time (roughly $2 per minute one way); no delivery farther than about 25 minutes from town. Setup is included. Listed prices do not include 8.25% sales tax; the full total is shown at checkout. A 25% deposit books the date, and the balance is due at delivery. There are no refunds: money already paid becomes a rain check good for one year. The listed price is a flat price for up to 4 hours. Extra hours: bounce houses and combos $15, dry slides, obstacle courses and most games $20, dunking booth $25, mechanical bull $100. Electric train is $300 for the first hour, then $200 per hour. Concrete or turf adds $15 per inflatable. Park setup adds $20 per order.
 
 Booking platform: Event Rental Systems (order-by-date / cart). Item image paths and inventory IDs on this site are labeled `bcsbounce`, which is the same catalog identifier used by Bounce House Rentals BCS LLC. The two sites list overlapping unit names but different prices, so they were recorded as separate public price lists.
 
-Service area: College Station, Bryan, Navasota, Caldwell, Iola, Bedias, Hearne, Rockdale, and beyond.
+Service area: Bryan and College Station city limits, and farther by drive time. No delivery farther than about 25 minutes from town.
 
 Blocked / unpriced: Toddler Play Zone Dry had no price on the category page; the item page loaded with $0.00 and no header, so it is unverified. A 16ft Unicorn Water Slide, Slip and slide, and 22ft Tropical slide with slip and slide were priced on item pages even when they were missing from (or incomplete on) a category grid.
 
