@@ -23,7 +23,7 @@ export const pages = [
     nav: "College Station",
     title: "Bounce house prices in College Station",
     description:
-      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 3 to Dec 22, 2026.",
+      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 6 to Dec 23, 2026.",
     eyebrow: "College Station",
     h1: "Bounce house prices in College Station",
     lede:
@@ -64,7 +64,7 @@ export const pages = [
     nav: "Bryan",
     title: "Bounce house prices in Bryan",
     description:
-      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 3 to Dec 22, 2026.",
+      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 6 to Dec 23, 2026.",
     eyebrow: "Bryan",
     h1: "Bounce house prices in Bryan",
     lede:
@@ -101,7 +101,7 @@ export const pages = [
     nav: "Water slides",
     title: "Water slide and wet inflatable prices",
     description:
-      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 6 to Dec 21, 2026.",
+      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 6 to Dec 23, 2026.",
     eyebrow: "Water slides",
     h1: "Water slide and wet inflatable prices",
     lede:
@@ -134,7 +134,7 @@ export const pages = [
     nav: "Graduation",
     title: "Graduation party rental prices",
     description:
-      "Tent, table, and chair rental prices for a graduation party in College Station and Bryan from Mission Inflatables, Koozie's Premier Party Rentals, and Jump Around BCS. Checked Dec 12 to Dec 13, 2026.",
+      "Tent, table, and chair rental prices for a graduation party in College Station and Bryan from Mission Inflatables, Koozie's Premier Party Rentals, and Jump Around BCS. Checked Dec 12 to Dec 23, 2026.",
     eyebrow: "Graduation",
     h1: "Graduation party rental prices",
     lede:
@@ -147,7 +147,7 @@ export const pages = [
       "Jump Around BCS",
     ],
     after:
-      "A graduation party total is not computed or estimated. No package price is invented. Mission Inflatables lists a 10x10 tent at $225 per day, a 20x40 tent at $650 per day, a 6' table at $14 per day, an 8' table at $16 per day, and a chair at $2.50 per day. Those Mission pages list the same amount from 1 hour through per day. Delivery fees for Mission are calculated at checkout and are separate from the item price. Tent anchoring and setup are not stated on the Mission pages in this table. Koozie's Premier Party Rentals lists a 10x10 canopy at $50. The rental window is not stated on that product page. The company site says delivery, setup, and takedown are included. Anchoring is not stated. Jump Around BCS lists a 6ft table at $12 and a chair at $2 for the standard 4 hour rental. Those prices exclude sales tax, and the FAQ states a $50 deposit. The listed price includes setup and delivery. Anchoring is not stated. Tent and canopy rows were checked on Dec 12, 2026. Mission Inflatables table and chair rows were checked on Dec 12, 2026. Jump Around BCS table and chair rows were checked on Dec 13, 2026. Each row links to the company page. Bounce House Rentals BCS LLC table and chair prices are not in this table.",
+      "A graduation party total is not computed or estimated. No package price is invented. Mission Inflatables lists a 10x10 tent at $225 per day, a 20x40 tent at $650 per day, a 6' table at $14 per day, an 8' table at $16 per day, and a chair at $2.50 per day. Those Mission pages list the same amount from 1 hour through per day. Delivery fees for Mission are calculated at checkout and are separate from the item price. Tent anchoring and setup are not stated on the Mission pages in this table. Koozie's Premier Party Rentals lists a 10x10 canopy at $50. The rental window is not stated on that product page. The company site says delivery, setup, and takedown are included. Anchoring is not stated. Jump Around BCS lists a 6ft table at $12 and a chair at $2 for up to 4 hours. Those prices exclude 8.25% sales tax. Delivery is extra: $15 inside Bryan and College Station city limits. Setup is included. A 25% deposit books the date. Anchoring is not stated. Tent and canopy rows were checked on Dec 12, 2026. Mission Inflatables table and chair rows were checked on Dec 12, 2026. Jump Around BCS table and chair rows were checked on Dec 23, 2026. Each row links to the company page. Bounce House Rentals BCS LLC table and chair prices are not in this table.",
     faqs: [
       {
         question: "Is a graduation party total listed?",
@@ -167,12 +167,12 @@ export const pages = [
       {
         question: "What does Jump Around BCS list for a table or chair?",
         answer:
-          "A 6ft table at $12 and a chair at $2 for the standard 4 hour rental. Those prices exclude sales tax, and the FAQ states a $50 deposit. The listed price includes setup and delivery. Anchoring is not stated.",
+          "A 6ft table at $12 and a chair at $2 for up to 4 hours. Those prices exclude 8.25% sales tax. Delivery is extra: $15 inside Bryan and College Station city limits. Setup is included. A 25% deposit books the date. Anchoring is not stated.",
       },
       {
         question: "When were these prices checked?",
         answer:
-          "Tent and canopy rows were checked on Dec 12, 2026. Mission Inflatables table and chair rows were checked on Dec 12, 2026. Jump Around BCS table and chair rows were checked on Dec 13, 2026. The source link on the row is the company page.",
+          "Tent and canopy rows were checked on Dec 12, 2026. Mission Inflatables table and chair rows were checked on Dec 12, 2026. Jump Around BCS table and chair rows were checked on Dec 23, 2026. The source link on the row is the company page.",
       },
       {
         question: "Why are some table and chair prices missing from this page?",
@@ -228,7 +228,7 @@ export const pages = [
     nav: "Tables and chairs",
     title: "Table and chair rental comparison",
     description:
-      "Table and chair rental prices in College Station and Bryan from each company's own website. Checked Nov 22 to Dec 14, 2026.",
+      "Table and chair rental prices in College Station and Bryan from each company's own website. Checked Nov 22 to Dec 23, 2026.",
     eyebrow: "Tables and chairs",
     h1: "Table and chair rental comparison",
     lede:
@@ -236,22 +236,22 @@ export const pages = [
     tableCaption: "Table and chair rental prices",
     categories: ["table", "chair"],
     after:
-      "Koozie's Premier Party Rentals lists no tables or chairs on its site. It lists a 10x10 canopy at $50, and that row stays on the tent page. The Backyard Jump and Freedom Fun USA do not list table or chair prices. Another inflatable company that was checked lists bounce houses only. Mission Inflatables also lists a 10x10 tent at $225 and a 20x40 tent at $650. Those stay on the tent page. Mission lists the same table and chair amount from 1 hour through per day. Delivery is calculated at checkout and is separate. Jump Around BCS uses a 4 hour standard rental. Those prices exclude sales tax, and the FAQ states a $50 deposit. The listed price includes setup and delivery. Bounce House Rentals BCS LLC does not state a rental window on the table or chair pages. For College Station Tent and Event Rentals, the rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated. BCS Party Rentals is unverified. The tables and chairs page would not load on Nov 22, 2026, so no price is filled in. A party total is not computed or estimated.",
+      "Koozie's Premier Party Rentals lists no tables or chairs on its site. It lists a 10x10 canopy at $50, and that row stays on the tent page. The Backyard Jump and Freedom Fun USA do not list table or chair prices. Another inflatable company that was checked lists bounce houses only. Mission Inflatables also lists a 10x10 tent at $225 and a 20x40 tent at $650. Those stay on the tent page. Mission lists the same table and chair amount from 1 hour through per day. Delivery is calculated at checkout and is separate. Jump Around BCS lists a flat price for up to 4 hours. Those prices exclude 8.25% sales tax. Delivery is extra: $15 inside Bryan and College Station city limits. Setup is included. A 25% deposit books the date. Bounce House Rentals BCS LLC does not state a rental window on the table or chair pages. For College Station Tent and Event Rentals, the rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated. BCS Party Rentals is unverified. The tables and chairs page would not load on Nov 22, 2026, so no price is filled in. A party total is not computed or estimated.",
     faqs: [
       {
         question: "Do prices include delivery and setup?",
         answer:
-          "It depends on the company. Jump Around BCS says the listed price includes setup and delivery. Mission Inflatables calculates delivery at checkout, separate from the item price. College Station Tent and Event Rentals says professional delivery, setup, and teardown are included. A delivery fee was not stated on those pages. Bounce House Rentals BCS LLC says they deliver and set up. A delivery fee was not stated on the item pages. Read the delivery column before you compare two prices.",
+          "It depends on the company. Jump Around BCS includes setup. Delivery is extra: $15 inside Bryan and College Station city limits. Mission Inflatables calculates delivery at checkout, separate from the item price. College Station Tent and Event Rentals says professional delivery, setup, and teardown are included. A delivery fee was not stated on those pages. Bounce House Rentals BCS LLC says they deliver and set up. A delivery fee was not stated on the item pages. Read the delivery column before you compare two prices.",
       },
       {
         question: "What is the rental window?",
         answer:
-          "Mission Inflatables lists the same price from 1 hour through per day. Jump Around BCS uses a 4 hour standard rental. College Station Tent and Event Rentals does not state a rental window on the product page. Bounce House Rentals BCS LLC does not state one on the table or chair pages. The window is on each row.",
+          "Mission Inflatables lists the same price from 1 hour through per day. Jump Around BCS lists a flat price for up to 4 hours. College Station Tent and Event Rentals does not state a rental window on the product page. Bounce House Rentals BCS LLC does not state one on the table or chair pages. The window is on each row.",
       },
       {
         question: "Is tax included?",
         answer:
-          "Jump Around BCS states that prices do not include sales tax. On the other product pages in this table, sales tax was not stated. That is not the same as tax-free.",
+          "Jump Around BCS states that listed prices do not include 8.25% sales tax. The full total is shown at checkout. On the other product pages in this table, sales tax was not stated. That is not the same as tax-free.",
       },
       {
         question: "Why are some rows unverified?",
@@ -261,7 +261,7 @@ export const pages = [
       {
         question: "Where does each price come from?",
         answer:
-          "Each price comes from that company's own public page. The source link is on the row. Mission Inflatables rows were checked on Dec 12, 2026. Jump Around BCS rows were checked on Dec 13, 2026. Bounce House Rentals BCS LLC and College Station Tent and Event Rentals rows were checked on Dec 14, 2026. BCS Party Rentals rows stay on Nov 22, 2026 because that page could not be loaded. Nothing on this page was estimated.",
+          "Each price comes from that company's own public page. The source link is on the row. Mission Inflatables rows were checked on Dec 12, 2026. Jump Around BCS rows were checked on Dec 23, 2026. Bounce House Rentals BCS LLC and College Station Tent and Event Rentals rows were checked on Dec 14, 2026. BCS Party Rentals rows stay on Nov 22, 2026 because that page could not be loaded. Nothing on this page was estimated.",
       },
     ],
   },
@@ -271,7 +271,7 @@ export const pages = [
     nav: "Concessions",
     title: "Snow cone, popcorn, and cotton candy machine rental prices",
     description:
-      "Snow cone, popcorn, and cotton candy machine rental prices for College Station and Bryan from each company's own website. Checked Dec 22, 2026.",
+      "Snow cone, popcorn, and cotton candy machine rental prices for College Station and Bryan from each company's own website. Checked Dec 22 to Dec 23, 2026.",
     eyebrow: "Concessions",
     h1: "Snow cone, popcorn, and cotton candy machine rental prices",
     lede:
@@ -290,7 +290,7 @@ export const pages = [
     ],
     status: "priced",
     after:
-      "Koozie's Premier Party Rentals lists a Snow Cone Machine at $50 without attendant, a Popcorn Machine at $50, and a Cotton Candy Machine at $100 with a trained attendant and flavors. Bounce House Rentals BCS LLC lists a Sno Cone Machine at $75 and a three day snow cone rental at $150. Jump Around BCS lists a Sno Cone Machine at $85 for 4 hours. Freedom Fun USA lists popcorn, cotton candy, and snow cone machines at $99 DIY or $150 drop-off. Mission Inflatables lists Sno Cone, Popcorn machine, and Cotton Candy Machine at $149, and a Birthday Cotton Candy Maker at $179. Mission includes supplies for 50 servings of cotton candy or popcorn, and syrup and cups for 50 snow cones. Ice is not included. Freedom Fun includes thirty 1 oz popcorn servings and bags, sugar floss for 60 servings plus cones, and one bottle of syrup and 60 paper cups. Ice is not included. The Bounce House Rentals BCS LLC and Jump Around BCS item pages do not state supplies. Freedom Fun DIY means you pick it up and return it the next day. Drop-off means they deliver, set up, and pick up the next day. Mileage fees may apply. Mission's delivery fee is calculated at checkout. Koozie's says delivery, setup, and takedown are included. Jump Around BCS includes setup and delivery in the price. More may apply farther out. Those prices exclude sales tax. Freedom Frosty is a snow machine, not a food concession, so it is not in this table. Each row was checked on Dec 22, 2026.",
+      "Koozie's Premier Party Rentals lists a Snow Cone Machine at $50 without attendant, a Popcorn Machine at $50, and a Cotton Candy Machine at $100 with a trained attendant and flavors. Bounce House Rentals BCS LLC lists a Sno Cone Machine at $75 and a three day snow cone rental at $150. Jump Around BCS lists a Sno Cone Machine at $85 for 4 hours. Freedom Fun USA lists popcorn, cotton candy, and snow cone machines at $99 DIY or $150 drop-off. Mission Inflatables lists Sno Cone, Popcorn machine, and Cotton Candy Machine at $149, and a Birthday Cotton Candy Maker at $179. Mission includes supplies for 50 servings of cotton candy or popcorn, and syrup and cups for 50 snow cones. Ice is not included. Freedom Fun includes thirty 1 oz popcorn servings and bags, sugar floss for 60 servings plus cones, and one bottle of syrup and 60 paper cups. Ice is not included. The Bounce House Rentals BCS LLC and Jump Around BCS item pages do not state supplies. Freedom Fun DIY means you pick it up and return it the next day. Drop-off means they deliver, set up, and pick up the next day. Mileage fees may apply. Mission's delivery fee is calculated at checkout. Koozie's says delivery, setup, and takedown are included. Jump Around BCS includes setup. Delivery is extra: $15 inside Bryan and College Station city limits. Those prices exclude 8.25% sales tax. Freedom Frosty is a snow machine, not a food concession, so it is not in this table. Most rows were checked on Dec 22, 2026. The Jump Around BCS Sno Cone Machine row was checked on Dec 23, 2026.",
     faqs: [
       {
         question: "What is the cheapest snow cone machine?",
@@ -310,12 +310,74 @@ export const pages = [
       {
         question: "Is delivery included?",
         answer:
-          "Mission Inflatables delivery fee is calculated at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS includes setup and delivery in the price. More may apply farther out. Those prices exclude sales tax. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply.",
+          "Mission Inflatables delivery fee is calculated at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS includes setup. Delivery is extra: $15 inside Bryan and College Station city limits. Those prices exclude 8.25% sales tax. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply.",
       },
       {
         question: "When were these prices checked?",
         answer:
-          "Each row on this page was checked on Dec 22, 2026. The source link on the row is the company page.",
+          "Most rows on this page were checked on Dec 22, 2026. The Jump Around BCS Sno Cone Machine row was checked on Dec 23, 2026. The source link on the row is the company page.",
+      },
+    ],
+  },
+  {
+    slug: "obstacle-course-rentals",
+    kind: "prices",
+    nav: "Obstacle courses",
+    title: "Obstacle course rental prices",
+    description:
+      "Obstacle course rental prices for College Station and Bryan from each company's own website. Checked Dec 23, 2026.",
+    eyebrow: "Obstacle courses",
+    h1: "Obstacle course rental prices",
+    lede:
+      "Published obstacle course prices for College Station and Bryan. Each row is one item from the company's own page.",
+    tableCaption: "Obstacle course rental prices",
+    categories: ["other"],
+    items: [
+      "Blue Lagoon",
+      "Danger Zone",
+      "52ft Fun Run",
+      "65ft Fun Run",
+      "75ft Fun Run",
+      "NINJA RUN (Brazos Fun Run)",
+      "Infantry Obstacle Course Part 1 and 2",
+      "73ft Purple Crush Dry Obstacle Course",
+      "37ft Dry Obstacle Course",
+      "Dry 47 Rocky Tsunami Obstacle course",
+      "Freedom Extreme Obstacle Course",
+    ],
+    status: "priced",
+    after:
+      "The cheapest listed price is Bounce House Rentals BCS LLC 37ft Dry Obstacle Course at $250. The rental window is not stated. Jump Around BCS lists a 37ft Dry Obstacle Course at $260 for up to 4 hours, plus delivery and tax. The longest listed course is Mission Inflatables 75ft Fun Run at $525. The 73ft Purple Crush Dry Obstacle Course is $450 at Bounce House Rentals BCS LLC and $475 at Jump Around BCS. The highest listed price is Koozie's Premier Party Rentals Infantry Obstacle Course Part 1 and 2 at $700. Size and rental window are not stated on its product page. Per Mission, 52ft Fun Run needs 62L x 23W x 26H ft, 65ft Fun Run needs 95L x 21W x 21H, 75ft Fun Run needs 105L x 20W x 23H, and NINJA RUN needs 67L x 22W x 19H. Mission lists 2 circuits for each. The Backyard Jump lists Blue Lagoon and Danger Zone as wet/dry, 47 ft long, $500 each, 1 circuit. Freedom Fun USA lists Freedom Extreme Obstacle Course at $549 for drop-off with next-day pickup. Mileage fees may apply. A host is $100 per hour. Mission Inflatables and The Backyard Jump calculate delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS delivery is not in the listed price: $15 inside Bryan and College Station city limits; outside, by drive time (roughly $2 per minute one way); no delivery farther than about 25 minutes from town. Setup is included. Listed prices do not include 8.25% sales tax. Bounce House Rentals BCS LLC does not state a delivery fee on its item pages. All 14 rows were checked on Dec 23, 2026.",
+    faqs: [
+      {
+        question: "What is the cheapest obstacle course?",
+        answer:
+          "Bounce House Rentals BCS LLC lists 37ft Dry Obstacle Course at $250. The rental window is not stated. Jump Around BCS lists a 37ft Dry Obstacle Course at $260 for up to 4 hours, plus delivery and tax.",
+      },
+      {
+        question: "Which course is the longest?",
+        answer:
+          "Mission Inflatables lists 75ft Fun Run at $525. The 73ft Purple Crush Dry Obstacle Course is $450 at Bounce House Rentals BCS LLC and $475 at Jump Around BCS.",
+      },
+      {
+        question: "What is the highest listed price?",
+        answer:
+          "Koozie's Premier Party Rentals lists Infantry Obstacle Course Part 1 and 2 at $700. Size and rental window are not stated on its product page.",
+      },
+      {
+        question: "How much space do these courses need?",
+        answer:
+          "Per Mission, 52ft Fun Run needs 62L x 23W x 26H ft, 65ft Fun Run needs 95L x 21W x 21H, 75ft Fun Run needs 105L x 20W x 23H, and NINJA RUN needs 67L x 22W x 19H. Mission lists 2 circuits for each. The Backyard Jump lists Blue Lagoon and Danger Zone as wet/dry, 47 ft long, $500 each, 1 circuit.",
+      },
+      {
+        question: "Is delivery included?",
+        answer:
+          "Mission Inflatables and The Backyard Jump calculate delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS delivery is not in the listed price: $15 inside Bryan and College Station city limits; outside, by drive time (roughly $2 per minute one way); no delivery farther than about 25 minutes from town. Setup is included. Listed prices do not include 8.25% sales tax. Bounce House Rentals BCS LLC does not state a delivery fee on its item pages. Freedom Fun USA lists $549 for drop-off with next-day pickup. Mileage fees may apply. A host is $100 per hour.",
+      },
+      {
+        question: "When were these prices checked?",
+        answer:
+          "All 14 rows on this page were checked on Dec 23, 2026. The source link on the row is the company page.",
       },
     ],
   },
@@ -325,7 +387,7 @@ export const pages = [
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 22, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 23, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:
@@ -339,7 +401,7 @@ export const pages = [
       {
         question: "Is sales tax included?",
         answer:
-          "Jump Around BCS states that prices do not include sales tax. On the other product pages reviewed, sales tax was not stated. That is not the same as tax-free.",
+          "Jump Around BCS states that listed prices do not include 8.25% sales tax. The full total is shown at checkout. On the other product pages reviewed, sales tax was not stated. That is not the same as tax-free.",
       },
       {
         question: "Why do two sites list the same unit at different prices?",
