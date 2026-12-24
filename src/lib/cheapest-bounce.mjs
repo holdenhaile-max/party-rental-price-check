@@ -110,9 +110,9 @@ export function buildCheapestBouncePage(catalog) {
       {
         question: "Are bounce houses with a slide included?",
         answer:
-          "No. This page is standard bounce houses only, with no slide attached. Combos and water slides are not in this table.",
-        href: "/water-slides",
-        linkLabel: "Water slide and wet inflatable prices",
+          "No. This page is standard bounce houses only, with no slide attached. Combos and water slides are not in this table. Combos have their own page.",
+        href: "/combo-bounce-house-rentals",
+        linkLabel: "Combo bounce house rental prices",
       },
       {
         question: "Why does one bounce house have more than one row?",

@@ -130,7 +130,7 @@ The Racing & Flight VR Bundle description still says concierge service starts at
 
 On 2026-12-06 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-06. These were the 15 oldest rows, still dated 2026-11-19, taken in file order:
 
-- Freedom Fun USA (College Station / Brenham): Winter Wonderland ($1599 drop-off, and the card still says it includes 2 hrs of snow juice), Tropical Bounce & Slide Combo ($375 drop-off), Block Party Waterslide ($499 drop-off), Freedom Slip N Slide ($299 drop-off), Water Tag ($229 drop-off and $149 DIY), Dunk Tank ($399 drop-off). Each price was read on the College Station / Brenham category page named on the row. The Water Tag card still shows Drop-Off $229 and DIY $149.
+- Freedom Fun USA (College Station / Brenham): Winter Wonderland (drop-off, and the card still said it includes 2 hrs of snow juice), Tropical Bounce & Slide Combo ($375 drop-off), Block Party Waterslide ($499 drop-off), Freedom Slip N Slide ($299 drop-off), Water Tag ($229 drop-off and $149 DIY), Dunk Tank ($399 drop-off). Each price was read on the College Station / Brenham category page named on the row. The Water Tag card still shows Drop-Off $229 and DIY $149. Winter Wonderland was later removed from the specials page on 2026-12-24.
 - Freedom Fun USA (College Station / Brenham): Jumbo Connect 4 ($69 flat rate drop-off and $69 DIY), LED Outdoor Cornhole ($50 drop-off and $50 DIY), Giant Jenga ($69 drop-off and $69 DIY). Each price was read on the College Station / Brenham yard games category page.
 - Jumpin' Jehoshaphat Inflatables: Jolly Jester's Castle ($150 for 6-8 hours and $175 for 8-12 hours). The homepage still lists those amounts.
 
@@ -298,6 +298,22 @@ On 2026-12-23 these published prices were read again on each company's own page.
 Jump Around BCS unverified rows kept their earlier checked dates. Toddler Play Zone Dry stays dated 2026-12-13. The six water items stay dated 2026-12-20. Sno Cone Machine Three Day stays dated 2026-12-21.
 
 BCS Party Rentals still did not load on 2026-12-23, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
+On 2026-12-24 these published prices were read again on each company's own page. 97 rows kept the same price, and only `checked_date` moved to 2026-12-24. Those 97 rows are all 48 Jumpin' Jehoshaphat Inflatables rows, all 50 priced combo rows, and the oldest Freedom Fun USA rows. Those groups overlap. No price on those 97 rows changed.
+
+- Jumpin' Jehoshaphat Inflatables: all 48 rows. The homepage still lists the same bounce house, water slide, and combo amounts, including Magma Fortress Dual Descent, Sovereign Citadel Slider, and Jumpin' Jehoshaphat's Kingdom at $125 dry and $225 wet for up to 4 hours.
+- Priced combo rows: all 50 priced combo rows from 8 companies. The Backyard Jump Princess Combo ($350), Mega Block Duel W/D Combo ($350), and Dino Land Duel W/D Combo ($375). The OG Combo ($350 for 1-4 hours and $400 for 5-16 hours / per day). Mission Inflatables Bouncing Angels Wet or Dry Combo Slide, CASTLE COMBO W/ POOL, Combo slide/castle, Hangout, Jungle Gym, Little Sunshine Combo, and Super Combo Castle 5-n-1 at $350, and Marshal Mayhem (dry) at $445. Koozie's Premier Party Rentals King Bounce House Combo dry ($275) and wet ($250), and Princess Bounce House Combo ($275). Jump Around BCS Dry Castle dual lane combo ($185), Red Marble Combo Dry ($160), and Full Throttle Combo ($225). Bounce House Rentals BCS LLC Dry Castle dual lane combo ($175), Full Throttle Combo Dry ($225), and Red Marble Combo Dry ($150). Freedom Fun USA Freedom Extreme Combo (Wet or Dry) ($349), Seasonal Combo ($399 starting at), Gingerbread Combo ($499 for 4 hours), and Tropical Bounce & Slide Combo ($375).
+- Freedom Fun USA (College Station / Brenham) oldest remaining rows: Large Event Foam Experiences still has no public price and stays unverified. Silent Night Snow Machine ($599), Freedom Frosty ($279 drop-off and $229 DIY), Snow Machine ($249 drop-off and $199 DIY), Santa's Workshop ($899), Incredi-Bubble Party ($449), Racing & Flight VR Bundle ($799), Princess Birthday Party ($399), Coaches Special ($1197), Field Day Games Bundle ($1699), Tropical Bounce & Slide Combo ($375), Block Party Waterslide ($499), Freedom Slip N Slide ($299), Water Tag ($229 drop-off and $149 DIY), Dunk Tank ($399), Jumbo Connect 4 ($69 drop-off and $69 DIY), LED Outdoor Cornhole ($50 drop-off and $50 DIY), and Giant Jenga ($69 drop-off and $69 DIY).
+
+Freedom Fun USA Winter Wonderland is no longer on the company's specials page, so that row is now unverified with a blank price. The earlier price was removed.
+
+Large Event Foam Experiences still has no public price and stays unverified. `checked_date` was set to 2026-12-24.
+
+One unverified combo, Mega Block Bounce House Combo, still returns 404 and stays off the combo bounce house page. That row stays dated 2026-12-16.
+
+BCS Party Rentals still did not load on 2026-12-24. Its two rows stay unverified, dated 2026-11-22.
+
+98 rows were changed. No other priced row changed.
 
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
