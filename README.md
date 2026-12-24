@@ -2,7 +2,7 @@
 
 Party rental prices, checked.
 
-A dated comparison of published party rental prices for College Station and Bryan, Texas. Every price comes from the company's own public page. Prices were checked Nov 22 to Dec 23, 2026. Each row keeps its own checked date. The site does not estimate a missing number.
+A dated comparison of published party rental prices for College Station and Bryan, Texas. Every price comes from the company's own public page. Prices were checked Nov 22 to Dec 24, 2026. Each row keeps its own checked date. The site does not estimate a missing number.
 
 Live site: https://holdenhaile-max.github.io/party-rental-price-check/
 
@@ -13,6 +13,7 @@ Live site: https://holdenhaile-max.github.io/party-rental-price-check/
 - Bounce house prices in Bryan
 - Cheapest backyard birthday bounce house
 - Water slide and wet inflatable prices
+- Combo bounce house rental prices
 - Graduation party rental prices
 - Tent rental prices
 - Table and chair rental comparison

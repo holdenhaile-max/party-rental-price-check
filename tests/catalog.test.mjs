@@ -59,6 +59,7 @@ test("launch pages keep the collected row counts", () => {
     "table-and-chair-rental-comparison": 15,
     "concession-machine-rentals": 16,
     "obstacle-course-rentals": 14,
+    "combo-bounce-house-rentals": 50,
   });
 });
 
@@ -93,6 +94,7 @@ test("unverified rows are the item pages that could not be confirmed", () => {
       "Slip and slide",
       "Sno Cone Machine Three Day",
       "Toddler Play Zone Dry",
+      "Winter Wonderland",
     ],
   );
   for (const item of ["6' White Rectangular Table", "Beige Folding Chairs"]) {
@@ -122,9 +124,16 @@ test("unverified rows are the item pages that could not be confirmed", () => {
   assert.equal(foam.company, "Freedom Fun USA (College Station / Brenham)");
   assert.equal(foam.price, null);
   assert.equal(foam.status, "unverified");
-  assert.equal(foam.checkedDate, "2026-12-03");
+  assert.equal(foam.checkedDate, "2026-12-24");
   assert.match(foam.notes, /custom pricing/);
   assert.match(foam.notes, /2026-12-03/);
+  const winter = rows.find((entry) => entry.item === "Winter Wonderland");
+  assert.equal(winter.company, "Freedom Fun USA (College Station / Brenham)");
+  assert.equal(winter.price, null);
+  assert.equal(winter.status, "unverified");
+  assert.equal(winter.checkedDate, "2026-12-24");
+  assert.match(winter.notes, /Not listed on the company's specials page on 2026-12-24/);
+  assert.match(winter.notes, /Earlier price removed/);
   const jumpAroundWater = [
     ["16' Tentacle Wave Waterslide", "$250"],
     ["21' Titanium Waterslide", "$350"],
@@ -163,26 +172,66 @@ test("unverified rows are the item pages that could not be confirmed", () => {
 
 const nov20Rows = [];
 
-const nov22Rows = [];
-
-const dec14Rows = [
-  { company: "Bounce House Rentals BCS LLC", item: "6ft Tables", price: 10 },
-  { company: "Bounce House Rentals BCS LLC", item: "Chairs", price: 1.5 },
-  { company: "Bounce House Rentals BCS LLC", item: "Princess Castle 3", price: 85 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 100 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 100 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 100 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 100 },
-  { company: "Bounce House Rentals BCS LLC", item: "Halloween Bounce House", price: 125 },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 125 },
-];
-
 const nov21Rows = [];
 
+const nov22Rows = [];
+
+const nov23Rows = [];
+
+const nov24Rows = [];
+
+const nov25Rows = [];
+
+const nov26Rows = [];
+
+const nov27Rows = [];
+
+const nov28Rows = [];
+
+const nov29Rows = [];
+
+const nov30Rows = [];
+
+const dec01Rows = [];
+
+const dec02Rows = [];
+
+const dec03Rows = [];
+
+const dec04Rows = [];
+
+const dec05Rows = [];
+
+const dec06Rows = [];
+
+const dec08Rows = [];
+
+const dec09Rows = [];
+
+const dec10Rows = [
+  { company: "The Backyard Jump", item: "Marble Rush Bounce House", price: 150 },
+  { company: "The Backyard Jump", item: "Emerald Bounce House", price: 175 },
+  { company: "Aggieland Bounce Houses & Beyond", item: "The Bouncer XL", price: 165 },
+  { company: "Aggieland Bounce Houses & Beyond", item: "The Bouncer XL", price: 215 },
+];
+
+const dec11Rows = [
+  { company: "The Backyard Jump", item: "Pink Castle", price: 175 },
+  { company: "The Backyard Jump", item: "Lucky Bounce House", price: 175 },
+  { company: "The Backyard Jump", item: "15 FT Blue Crush", price: 300 },
+  { company: "The Backyard Jump", item: "15 FT Purple Crush", price: 300 },
+  { company: "The Backyard Jump", item: "15 FT Tropical Inferno", price: 300 },
+  { company: "The Backyard Jump", item: "15ft Bot", price: 300 },
+  { company: "The Backyard Jump", item: "15FT Megablock Slide", price: 300 },
+  { company: "The Backyard Jump", item: "15ft Tidal Wave Dual Lane", price: 400 },
+  { company: "The Backyard Jump", item: "18 FT Desert Oasis", price: 375 },
+  { company: "The Backyard Jump", item: "18 FT Tropical Lava Rush", price: 375 },
+];
+
 const dec12Rows = [
-  { company: "Aggieland Bounce Houses & Beyond", item: "The Drop Top", price: 145, rentalWindow: "1-4 hr" },
-  { company: "Aggieland Bounce Houses & Beyond", item: "The Drop Top", price: 195, rentalWindow: "5-8 hr" },
-  { company: "Aggieland Bounce Houses & Beyond", item: "The Drop Top", price: 275, rentalWindow: "per day" },
+  { company: "Aggieland Bounce Houses & Beyond", item: "The Drop Top", price: 145 },
+  { company: "Aggieland Bounce Houses & Beyond", item: "The Drop Top", price: 195 },
+  { company: "Aggieland Bounce Houses & Beyond", item: "The Drop Top", price: 275 },
   { company: "Mission Inflatables", item: "Castle Bounce House", price: 175 },
   { company: "Mission Inflatables", item: "Mickey Park Jump (large)", price: 175 },
   { company: "Mission Inflatables", item: "Palm Tree Bounce", price: 175 },
@@ -199,9 +248,11 @@ const dec12Rows = [
 
 const dec13Rows = [
   { company: "Koozie's Premier Party Rentals", item: "Happy Birthday Bounce House", price: 135 },
-  { company: "Koozie's Premier Party Rentals", item: "Lego Master Bounce House with Basketball Hoop", price: 150 },
-  { company: "Koozie's Premier Party Rentals", item: "King Bounce House Combo (dry)", price: 275 },
-  { company: "Koozie's Premier Party Rentals", item: "King Bounce House Combo (wet)", price: 250 },
+  {
+    company: "Koozie's Premier Party Rentals",
+    item: "Lego Master Bounce House with Basketball Hoop",
+    price: 150,
+  },
   { company: "Jump Around BCS", item: "Toddler Play Zone Dry", price: null },
   { company: "Bounce House Rentals BCS LLC", item: "All American Bounce House", price: 85 },
   { company: "Bounce House Rentals BCS LLC", item: "Bounce House 2", price: 85 },
@@ -209,48 +260,35 @@ const dec13Rows = [
   { company: "Bounce House Rentals BCS LLC", item: "Princess Castle 2", price: 85 },
 ];
 
-const nov24Rows = [];
+const dec14Rows = [
+  { company: "Bounce House Rentals BCS LLC", item: "Princess Castle 3", price: 85 },
+  { company: "Bounce House Rentals BCS LLC", item: "Halloween Bounce House", price: 125 },
+  { company: "Bounce House Rentals BCS LLC", item: "6ft Tables", price: 10 },
+  { company: "Bounce House Rentals BCS LLC", item: "Chairs", price: 1.5 },
+];
 
 const dec15Rows = [
   { company: "Aggieland Bounce Houses & Beyond", item: "The OG Castle", price: 145 },
   { company: "Aggieland Bounce Houses & Beyond", item: "The OG Castle", price: 195 },
   { company: "Mission Inflatables", item: "Aggieland Jump", price: 199 },
-  { company: "Mission Inflatables", item: "Bouncing Angels Wet or Dry Combo Slide", price: 350 },
-  { company: "Mission Inflatables", item: "CASTLE COMBO W/ POOL", price: 350 },
-  { company: "Koozie's Premier Party Rentals", item: "Princess Bounce House Combo", price: 275 },
   { company: "Koozie's Premier Party Rentals", item: "Palm Tree Paradise", price: 425 },
   { company: "Koozie's Premier Party Rentals", item: "22ft Big Blue Double Lane Waterslide", price: 600 },
-  { company: "Bounce House Rentals BCS LLC", item: "Dry Castle dual lane combo", price: 175 },
 ];
 
-const nov25Rows = [];
-
 const dec16Rows = [
-  { company: "Aggieland Bounce Houses & Beyond", item: "The OG Combo", price: 350 },
-  { company: "Aggieland Bounce Houses & Beyond", item: "The OG Combo", price: 400 },
   { company: "Aggieland Bounce Houses & Beyond", item: "The Double Drop", price: 325 },
   { company: "Aggieland Bounce Houses & Beyond", item: "The Double Drop", price: 375 },
   { company: "Aggieland Bounce Houses & Beyond", item: "The Double Drop", price: 500 },
-  { company: "Mission Inflatables", item: "Combo slide/castle", price: 350 },
-  { company: "Mission Inflatables", item: "Hangout", price: 350 },
-  { company: "Mission Inflatables", item: "Jungle Gym", price: 350 },
   { company: "Koozie's Premier Party Rentals", item: "The Starburst", price: 500 },
   { company: "Koozie's Premier Party Rentals", item: "21ft Wavebender Waterslide", price: 400 },
   { company: "Koozie's Premier Party Rentals", item: "The Superman", price: 700 },
-  { company: "Bounce House Rentals BCS LLC", item: "Full Throttle Combo Dry", price: 225 },
-  { company: "Bounce House Rentals BCS LLC", item: "Red Marble Combo Dry", price: 150 },
   { company: "Bounce House Rentals BCS LLC", item: "15ft Sunrise Dry Slide", price: 165 },
   { company: "Bounce House Rentals BCS LLC", item: "16ft Double Volcano Dry Slide", price: 190 },
   { company: "Bounce House Rentals BCS LLC", item: "16ft Marble Dry Slide", price: 190 },
 ];
 
-const nov26Rows = [];
-
 const dec17Rows = [
   { company: "Aggieland Bounce Houses & Beyond", item: "Monitor", price: 100 },
-  { company: "Mission Inflatables", item: "Little Sunshine Combo", price: 350 },
-  { company: "Mission Inflatables", item: "Marshal Mayhem (dry)", price: 445 },
-  { company: "Mission Inflatables", item: "Super Combo Castle 5-n-1", price: 350 },
   { company: "Mission Inflatables", item: "15ft Flipper", price: 285 },
   { company: "Mission Inflatables", item: "15ft Fruit Roll up", price: 285 },
   { company: "Mission Inflatables", item: "15ft Island Falls", price: 285 },
@@ -263,8 +301,6 @@ const dec17Rows = [
   { company: "Mission Inflatables", item: "24ft Baja Falls with slip-n-slide", price: 750 },
   { company: "Mission Inflatables", item: "3500 generator", price: 125 },
 ];
-
-const nov27Rows = [];
 
 const dec18Rows = [
   { company: "Mission Inflatables", item: "ARENA", price: 425 },
@@ -281,8 +317,6 @@ const dec18Rows = [
   { company: "Mission Inflatables", item: "Snowball Toss dual lane", price: 300 },
   { company: "Mission Inflatables", item: "Speaker with microphone (Bluetooth)", price: 65 },
 ];
-
-const nov28Rows = [];
 
 const dec19Rows = [
   { company: "Mission Inflatables", item: "Tailgate Challenge", price: 225 },
@@ -301,14 +335,11 @@ const dec19Rows = [
   { company: "Koozie's Premier Party Rentals", item: "The Foam Party", price: 150 },
 ];
 
-const nov29Rows = [];
-
-const nov30Rows = [];
-
 const dec20Rows = [
   { company: "Koozie's Premier Party Rentals", item: "The Full Foam Experience", price: 150 },
   { company: "Koozie's Premier Party Rentals", item: "The Glowing Foam Experience", price: 150 },
 ];
+
 
 const dec20UnverifiedRows = [
   { company: "Jump Around BCS", item: "16' Tentacle Wave Waterslide", price: null },
@@ -319,8 +350,6 @@ const dec20UnverifiedRows = [
   { company: "Jump Around BCS", item: "22ft Tropical slide with slip and slide", price: null },
 ];
 
-const dec01Rows = [];
-
 const dec21Rows = [
   { company: "Bounce House Rentals BCS LLC", item: "16ft Unicorn Dry Slide", price: 190 },
   { company: "Bounce House Rentals BCS LLC", item: "18ft Double Dry Purple Crush Slide", price: 260 },
@@ -330,6 +359,7 @@ const dec21Rows = [
   { company: "Bounce House Rentals BCS LLC", item: "High Voltage Wrecking Ball", price: 350 },
   { company: "Bounce House Rentals BCS LLC", item: "Whack A Mole", price: 250 },
 ];
+
 
 const dec21UnverifiedRows = [
   { company: "Jump Around BCS", item: "Sno Cone Machine Three Day", price: null },
@@ -351,8 +381,11 @@ const dec22Rows = [
   { company: "Bounce House Rentals BCS LLC", item: "Toddler Play Zone Dry", price: 200 },
   { company: "Bounce House Rentals BCS LLC", item: "24 passenger Electric Train", price: 300 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Freedom Bounce House", price: 199 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Freedom Extreme Combo (Wet or Dry)", price: 349 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Bounce House + Nerf Laser Blasters", price: 279 },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "Bounce House + Nerf Laser Blasters",
+    price: 279,
+  },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Combo + Nerf Laser Blasters", price: 449 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Bounce House + Hoverball", price: 379 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Combo + Hoverball", price: 529 },
@@ -380,9 +413,6 @@ const dec23Rows = [
   { company: "Jump Around BCS", item: "All American Bounce House", price: 95 },
   { company: "Jump Around BCS", item: "Bounce House 2", price: 95 },
   { company: "Jump Around BCS", item: "Halloween Bounce House", price: 145 },
-  { company: "Jump Around BCS", item: "Dry Castle dual lane combo", price: 185 },
-  { company: "Jump Around BCS", item: "Red Marble Combo Dry", price: 160 },
-  { company: "Jump Around BCS", item: "Full Throttle Combo", price: 225 },
   { company: "Jump Around BCS", item: "15ft Sunrise Dry Slide", price: 165 },
   { company: "Jump Around BCS", item: "16ft Unicorn Dry Slide", price: 200 },
   { company: "Jump Around BCS", item: "18ft Double Dry Purple Crush Slide", price: 275 },
@@ -407,8 +437,6 @@ const dec23Rows = [
   { company: "Bounce House Rentals BCS LLC", item: "73ft Purple Crush Dry Obstacle Course", price: 450 },
   { company: "Bounce House Rentals BCS LLC", item: "Dry 47 Rocky Tsunami Obstacle course", price: 300 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Seasonal Bounce House", price: 199 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Seasonal Combo", price: 399 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Gingerbread Combo", price: 499 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Euro Bungee Trampoline", price: 1800 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Foam Party", price: 325 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "3 Lane Sports Shooting Game", price: 299 },
@@ -419,15 +447,49 @@ const dec23Rows = [
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Inflatable Soccer Darts", price: 299 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Wrecking Ball", price: 299 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Foosball", price: 699 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Freedom Extreme Obstacle Course", price: 549 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "16' Projecto Screen", price: 349, rentalWindow: "2.5 hours (concierge)" },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "16' Projecto Screen", price: 349, rentalWindow: "drop-off" },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "Freedom Extreme Obstacle Course",
+    price: 549,
+  },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "16' Projecto Screen",
+    price: 349,
+    rentalWindow: "2.5 hours (concierge)",
+  },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "16' Projecto Screen",
+    price: 349,
+    rentalWindow: "drop-off",
+  },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "16' Projecto Screen", price: 249 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "18' Backyard Screen", price: 399, rentalWindow: "2.5 hours (concierge)" },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "18' Backyard Screen", price: 399, rentalWindow: "flat rate (drop-off)" },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "18' Backyard Screen",
+    price: 399,
+    rentalWindow: "2.5 hours (concierge)",
+  },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "18' Backyard Screen",
+    price: 399,
+    rentalWindow: "flat rate (drop-off)",
+  },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "18' Backyard Screen", price: 299 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "25' Gold Series Screen", price: 499, rentalWindow: "2.5 hours (concierge)" },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "25' Gold Series Screen", price: 499, rentalWindow: "drop-off" },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "25' Gold Series Screen",
+    price: 499,
+    rentalWindow: "2.5 hours (concierge)",
+  },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "25' Gold Series Screen",
+    price: 499,
+    rentalWindow: "drop-off",
+  },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "25' Gold Series Screen", price: 399 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "32' Blockbuster Screen", price: 999 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Skyline Screen", price: 2099 },
@@ -435,15 +497,37 @@ const dec23Rows = [
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Human Snow Globe", price: 799 },
 ];
 
-const dec02Rows = [];
-
-const dec03Rows = [
+const dec24Rows = [
+  { company: "The Backyard Jump", item: "Princess Combo", price: 350 },
+  { company: "The Backyard Jump", item: "Mega Block Duel W/D Combo", price: 350 },
+  { company: "The Backyard Jump", item: "Dino Land Duel W/D Combo", price: 375 },
+  { company: "Aggieland Bounce Houses & Beyond", item: "The OG Combo", price: 350 },
+  { company: "Aggieland Bounce Houses & Beyond", item: "The OG Combo", price: 400 },
+  { company: "Mission Inflatables", item: "Bouncing Angels Wet or Dry Combo Slide", price: 350 },
+  { company: "Mission Inflatables", item: "CASTLE COMBO W/ POOL", price: 350 },
+  { company: "Mission Inflatables", item: "Combo slide/castle", price: 350 },
+  { company: "Mission Inflatables", item: "Hangout", price: 350 },
+  { company: "Mission Inflatables", item: "Jungle Gym", price: 350 },
+  { company: "Mission Inflatables", item: "Little Sunshine Combo", price: 350 },
+  { company: "Mission Inflatables", item: "Marshal Mayhem (dry)", price: 445 },
+  { company: "Mission Inflatables", item: "Super Combo Castle 5-n-1", price: 350 },
+  { company: "Koozie's Premier Party Rentals", item: "King Bounce House Combo (dry)", price: 275 },
+  { company: "Koozie's Premier Party Rentals", item: "King Bounce House Combo (wet)", price: 250 },
+  { company: "Koozie's Premier Party Rentals", item: "Princess Bounce House Combo", price: 275 },
+  { company: "Jump Around BCS", item: "Dry Castle dual lane combo", price: 185 },
+  { company: "Jump Around BCS", item: "Red Marble Combo Dry", price: 160 },
+  { company: "Jump Around BCS", item: "Full Throttle Combo", price: 225 },
+  { company: "Bounce House Rentals BCS LLC", item: "Dry Castle dual lane combo", price: 175 },
+  { company: "Bounce House Rentals BCS LLC", item: "Full Throttle Combo Dry", price: 225 },
+  { company: "Bounce House Rentals BCS LLC", item: "Red Marble Combo Dry", price: 150 },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "Freedom Extreme Combo (Wet or Dry)",
+    price: 349,
+  },
+  { company: "Freedom Fun USA (College Station / Brenham)", item: "Seasonal Combo", price: 399 },
+  { company: "Freedom Fun USA (College Station / Brenham)", item: "Gingerbread Combo", price: 499 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Large Event Foam Experiences", price: null },
-];
-
-const dec04Rows = [];
-
-const dec05Rows = [
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Silent Night Snow Machine", price: 599 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Freedom Frosty", price: 279 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Freedom Frosty", price: 229 },
@@ -455,10 +539,7 @@ const dec05Rows = [
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Princess Birthday Party", price: 399 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Coaches Special", price: 1197 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Field Day Games Bundle", price: 1699 },
-];
-
-const dec06Rows = [
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Winter Wonderland", price: 1599 },
+  { company: "Freedom Fun USA (College Station / Brenham)", item: "Winter Wonderland", price: null },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Tropical Bounce & Slide Combo", price: 375 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Block Party Waterslide", price: 499 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Freedom Slip N Slide", price: 299 },
@@ -471,91 +552,86 @@ const dec06Rows = [
     price: 69,
     rentalWindow: "flat rate (drop-off)",
   },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Jumbo Connect 4", price: 69, rentalWindow: "DIY" },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "Jumbo Connect 4",
+    price: 69,
+    rentalWindow: "DIY",
+  },
   {
     company: "Freedom Fun USA (College Station / Brenham)",
     item: "LED Outdoor Cornhole",
     price: 50,
     rentalWindow: "drop-off",
   },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "LED Outdoor Cornhole", price: 50, rentalWindow: "DIY" },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Giant Jenga", price: 69, rentalWindow: "drop-off" },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Giant Jenga", price: 69, rentalWindow: "DIY" },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "LED Outdoor Cornhole",
+    price: 50,
+    rentalWindow: "DIY",
+  },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "Giant Jenga",
+    price: 69,
+    rentalWindow: "drop-off",
+  },
+  {
+    company: "Freedom Fun USA (College Station / Brenham)",
+    item: "Giant Jenga",
+    price: 69,
+    rentalWindow: "DIY",
+  },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 100 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 125 },
   { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 150 },
   { company: "Jumpin' Jehoshaphat Inflatables", item: "Jolly Jester's Castle", price: 175 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 100 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 125 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 150 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 175 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 100 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 125 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 150 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 175 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 100 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 125 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 150 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 175 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Palm Tree Falls", price: 250 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Palm Tree Falls", price: 300 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Palm Tree Falls", price: 350 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Palm Tree Falls", price: 375 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Lone Star Drop", price: 225 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Lone Star Drop", price: 275 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Lone Star Drop", price: 325 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Lone Star Drop", price: 350 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 225 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 250 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 275 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 300 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 125 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 150 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 175 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 200 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 225 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 250 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 275 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 300 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 125 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 150 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 175 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 200 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 225 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 250 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 275 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 300 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 125 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 150 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 175 },
+  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 200 },
 ];
 
-const dec08Rows = [
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 125, rentalWindow: "4-6 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 150, rentalWindow: "6-8 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Royal Bounce Palace", price: 175, rentalWindow: "8-12 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 125, rentalWindow: "4-6 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 150, rentalWindow: "6-8 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Fairy Tale Castle", price: 175, rentalWindow: "8-12 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 125, rentalWindow: "4-6 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 150, rentalWindow: "6-8 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Rocket Blast Bounce", price: 175, rentalWindow: "8-12 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Palm Tree Falls", price: 250, rentalWindow: "up to 4 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Palm Tree Falls", price: 300, rentalWindow: "4-6 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Palm Tree Falls", price: 350, rentalWindow: "6-8 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Palm Tree Falls", price: 375, rentalWindow: "8-12 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Lone Star Drop", price: 225, rentalWindow: "up to 4 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Lone Star Drop", price: 275, rentalWindow: "4-6 hours" },
-];
-
-const dec09Rows = [
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Lone Star Drop", price: 325, rentalWindow: "6-8 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Lone Star Drop", price: 350, rentalWindow: "8-12 hours" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 225, rentalWindow: "up to 4 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 250, rentalWindow: "4-6 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 275, rentalWindow: "6-8 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 300, rentalWindow: "8-12 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 125, rentalWindow: "up to 4 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 150, rentalWindow: "4-6 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 175, rentalWindow: "6-8 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Magma Fortress Dual Descent", price: 200, rentalWindow: "8-12 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 225, rentalWindow: "up to 4 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 250, rentalWindow: "4-6 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 275, rentalWindow: "6-8 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 300, rentalWindow: "8-12 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 125, rentalWindow: "up to 4 hours (dry)" },
-];
-
-const dec10Rows = [
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 150, rentalWindow: "4-6 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 175, rentalWindow: "6-8 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Sovereign Citadel Slider", price: 200, rentalWindow: "8-12 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 225, rentalWindow: "up to 4 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 250, rentalWindow: "4-6 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 275, rentalWindow: "6-8 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 300, rentalWindow: "8-12 hours (wet)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 125, rentalWindow: "up to 4 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 150, rentalWindow: "4-6 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 175, rentalWindow: "6-8 hours (dry)" },
-  { company: "Jumpin' Jehoshaphat Inflatables", item: "Jumpin' Jehoshaphat's Kingdom", price: 200, rentalWindow: "8-12 hours (dry)" },
-  { company: "The Backyard Jump", item: "Marble Rush Bounce House", price: 150 },
-  { company: "Aggieland Bounce Houses & Beyond", item: "The Bouncer XL", price: 165, rentalWindow: "1-4 hr" },
-  { company: "Aggieland Bounce Houses & Beyond", item: "The Bouncer XL", price: 215, rentalWindow: "5-16 hr / per day" },
-  { company: "The Backyard Jump", item: "Emerald Bounce House", price: 175 },
-];
-
-const dec11Rows = [
-  { company: "The Backyard Jump", item: "Pink Castle", price: 175 },
-  { company: "The Backyard Jump", item: "Lucky Bounce House", price: 175 },
-  { company: "The Backyard Jump", item: "Princess Combo", price: 350 },
-  { company: "The Backyard Jump", item: "Mega Block Duel W/D Combo", price: 350 },
-  { company: "The Backyard Jump", item: "Dino Land Duel W/D Combo", price: 375 },
-  { company: "The Backyard Jump", item: "15 FT Blue Crush", price: 300 },
-  { company: "The Backyard Jump", item: "15 FT Purple Crush", price: 300 },
-  { company: "The Backyard Jump", item: "15 FT Tropical Inferno", price: 300 },
-  { company: "The Backyard Jump", item: "15ft Bot", price: 300 },
-  { company: "The Backyard Jump", item: "15FT Megablock Slide", price: 300 },
-  { company: "The Backyard Jump", item: "15ft Tidal Wave Dual Lane", price: 400 },
-  { company: "The Backyard Jump", item: "18 FT Desert Oasis", price: 375 },
-  { company: "The Backyard Jump", item: "18 FT Tropical Lava Rush", price: 375 },
-];
-
-const nov23Rows = [];
 
 function samePrice(row, expected) {
   return (
@@ -588,7 +664,7 @@ function assertChecked(expectedRows, date) {
   }
 }
 
-test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22, and 2026-12-23", () => {
+test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22, 2026-12-23, and 2026-12-24", () => {
   assert.equal(nov20Rows.length, 0);
   assert.equal(nov21Rows.length, 0);
   assert.equal(nov22Rows.length, 0);
@@ -602,28 +678,29 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assert.equal(nov30Rows.length, 0);
   assert.equal(dec01Rows.length, 0);
   assert.equal(dec02Rows.length, 0);
-  assert.equal(dec03Rows.length, 1);
+  assert.equal(dec03Rows.length, 0);
   assert.equal(dec04Rows.length, 0);
-  assert.equal(dec05Rows.length, 11);
-  assert.equal(dec06Rows.length, 15);
-  assert.equal(dec08Rows.length, 15);
-  assert.equal(dec09Rows.length, 15);
-  assert.equal(dec10Rows.length, 15);
-  assert.equal(dec11Rows.length, 13);
+  assert.equal(dec05Rows.length, 0);
+  assert.equal(dec06Rows.length, 0);
+  assert.equal(dec08Rows.length, 0);
+  assert.equal(dec09Rows.length, 0);
+  assert.equal(dec10Rows.length, 4);
+  assert.equal(dec11Rows.length, 10);
   assert.equal(dec12Rows.length, 15);
-  assert.equal(dec13Rows.length, 9);
-  assert.equal(dec14Rows.length, 9);
-  assert.equal(dec15Rows.length, 9);
-  assert.equal(dec16Rows.length, 16);
-  assert.equal(dec17Rows.length, 15);
+  assert.equal(dec13Rows.length, 7);
+  assert.equal(dec14Rows.length, 4);
+  assert.equal(dec15Rows.length, 5);
+  assert.equal(dec16Rows.length, 9);
+  assert.equal(dec17Rows.length, 12);
   assert.equal(dec18Rows.length, 13);
   assert.equal(dec19Rows.length, 14);
   assert.equal(dec20Rows.length, 2);
   assert.equal(dec20UnverifiedRows.length, 6);
   assert.equal(dec21Rows.length, 7);
   assert.equal(dec21UnverifiedRows.length, 1);
-  assert.equal(dec22Rows.length, 28);
-  assert.equal(dec23Rows.length, 66);
+  assert.equal(dec22Rows.length, 27);
+  assert.equal(dec23Rows.length, 61);
+  assert.equal(dec24Rows.length, 98);
   assertChecked(nov20Rows, "2026-11-20");
   assertChecked(nov21Rows, "2026-11-21");
   assertChecked(nov22Rows, "2026-11-22");
@@ -659,9 +736,10 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assertChecked(dec21UnverifiedRows, "2026-12-21");
   assertChecked(dec22Rows, "2026-12-22");
   assertChecked(dec23Rows, "2026-12-23");
+  assertChecked(dec24Rows, "2026-12-24");
 
   const touched = catalog.prices.filter((row) =>
-    [...nov20Rows, ...nov21Rows, ...nov22Rows, ...nov23Rows, ...nov24Rows, ...nov25Rows, ...nov26Rows, ...nov27Rows, ...nov28Rows, ...nov29Rows, ...nov30Rows, ...dec01Rows, ...dec02Rows, ...dec03Rows, ...dec04Rows, ...dec05Rows, ...dec06Rows, ...dec08Rows, ...dec09Rows, ...dec10Rows, ...dec11Rows, ...dec12Rows, ...dec13Rows, ...dec14Rows, ...dec15Rows, ...dec16Rows, ...dec17Rows, ...dec18Rows, ...dec19Rows, ...dec20Rows, ...dec20UnverifiedRows, ...dec21Rows, ...dec21UnverifiedRows, ...dec22Rows, ...dec23Rows].some((expected) =>
+    [...nov20Rows, ...nov21Rows, ...nov22Rows, ...nov23Rows, ...nov24Rows, ...nov25Rows, ...nov26Rows, ...nov27Rows, ...nov28Rows, ...nov29Rows, ...nov30Rows, ...dec01Rows, ...dec02Rows, ...dec03Rows, ...dec04Rows, ...dec05Rows, ...dec06Rows, ...dec08Rows, ...dec09Rows, ...dec10Rows, ...dec11Rows, ...dec12Rows, ...dec13Rows, ...dec14Rows, ...dec15Rows, ...dec16Rows, ...dec17Rows, ...dec18Rows, ...dec19Rows, ...dec20Rows, ...dec20UnverifiedRows, ...dec21Rows, ...dec21UnverifiedRows, ...dec22Rows, ...dec23Rows, ...dec24Rows].some((expected) =>
       samePrice(row, expected),
     ),
   );
@@ -697,13 +775,18 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-01"), false);
   assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-02"), false);
   assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-04"), false);
-  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-03").length, 1);
+  assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-03"), false);
+  assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-05"), false);
+  assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-06"), false);
+  assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-08"), false);
+  assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-09"), false);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-18").length, 13);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-19").length, 14);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-20").length, 8);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-21").length, 8);
-  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-22").length, 28);
-  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-23").length, 66);
+  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-22").length, 27);
+  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-23").length, 61);
+  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-24").length, 98);
 
   const crush = catalog.prices.find(
     (row) => row.company === "Jump Around BCS" && row.item === "18ft Double Dry Purple Crush Slide",
@@ -1015,9 +1098,12 @@ test("site copy does not claim every price was read only on Nov 19", () => {
     assert.equal(text.includes("\u2014"), false, name);
     assert.equal(text.includes("\u2013"), false, name);
   }
-  assert.equal(home.includes("Nov 22 to Dec 23, 2026"), true);
-  assert.equal(about.includes("Nov 22 to Dec 23, 2026"), true);
-  assert.equal(readme.includes("Nov 22 to Dec 23, 2026"), true);
+  assert.equal(home.includes("Nov 22 to Dec 24, 2026"), true);
+  assert.equal(about.includes("Nov 22 to Dec 24, 2026"), true);
+  assert.equal(readme.includes("Nov 22 to Dec 24, 2026"), true);
+  assert.equal(home.includes("Nov 22 to Dec 23, 2026"), false);
+  assert.equal(about.includes("Nov 22 to Dec 23, 2026"), false);
+  assert.equal(readme.includes("Nov 22 to Dec 23, 2026"), false);
   assert.equal(home.includes("Nov 22 to Dec 22, 2026"), false);
   assert.equal(about.includes("Nov 22 to Dec 22, 2026"), false);
   assert.equal(readme.includes("Nov 22 to Dec 22, 2026"), false);
@@ -1122,6 +1208,7 @@ test("site copy does not claim every price was read only on Nov 19", () => {
   assert.equal(readme.includes("Table and chair rental comparison"), true);
   assert.equal(readme.includes("Snow cone, popcorn, and cotton candy machine rental prices"), true);
   assert.equal(readme.includes("Obstacle course rental prices"), true);
+  assert.equal(readme.includes("Combo bounce house rental prices"), true);
   assert.equal(readme.includes("Cheapest backyard birthday bounce house"), true);
   assert.equal(/Coming soon[\s\S]*graduation party rentals/i.test(readme), false);
   assert.equal(/Coming soon[\s\S]*tent rental prices/i.test(readme), false);
@@ -1163,6 +1250,7 @@ test("site copy does not claim every price was read only on Nov 19", () => {
   assert.equal(notes.includes("2026-12-21"), true);
   assert.equal(notes.includes("2026-12-22"), true);
   assert.equal(notes.includes("2026-12-23"), true);
+  assert.equal(notes.includes("2026-12-24"), true);
   assert.equal(notes.includes("36' L x 16' W x 18' H"), true);
   assert.equal(notes.includes("could not be loaded"), true);
   assert.equal(notes.includes("Page not found on 2026-11-24"), true);
@@ -1198,7 +1286,7 @@ test("cheapest backyard bounce house page is derived from priced bounce houses",
   assert.equal(rows.length, 49);
   assert.equal(rows.every((row) => row.category === "bounce house" && row.status === "priced" && row.price > 0), true);
   const span = checkedSpan(rows.map((row) => row.checkedDate));
-  assert.equal(span, "Dec 6 to Dec 23, 2026");
+  assert.equal(span, "Dec 10 to Dec 24, 2026");
   assert.equal(page.description.includes(span), true);
   assert.equal(page.description.includes("where stated"), true);
 
@@ -1266,7 +1354,7 @@ test("cheapest backyard bounce house page is derived from priced bounce houses",
   const helperSource = readFileSync(new URL("../src/lib/cheapest-bounce.mjs", import.meta.url), "utf8");
   assert.equal(helperSource.includes("$85"), false);
   assert.equal(pagesSource.includes("buildCheapestBouncePage(catalog)"), true);
-  assert.equal(pagesSource.includes("Jumpin' Jehoshaphat"), false);
+  assert.equal(helperSource.includes("Jumpin' Jehoshaphat"), false);
 });
 
 test("Nov 23 recheck is the priced bounce houses still dated Nov 19 among the 15 cheapest", () => {
@@ -1278,17 +1366,17 @@ test("Nov 23 recheck is the priced bounce houses still dated Nov 19 among the 15
     .map((item) => item.row);
   assert.equal(priced.length, 15);
   const refreshed = priced.filter((row) => dec14Rows.some((expected) => samePrice(row, expected)));
-  assert.equal(refreshed.length, 6);
+  assert.equal(refreshed.length, 2);
   assert.equal(refreshed.every((row) => row.checkedDate === "2026-12-14"), true);
   const earlier = priced.filter((row) => !refreshed.includes(row));
-  assert.equal(earlier.length, 9);
-  assert.equal(earlier.every((row) => row.checkedDate === "2026-12-13" || row.checkedDate === "2026-12-23"), true);
+  assert.equal(earlier.length, 13);
+  assert.equal(earlier.every((row) => row.checkedDate === "2026-12-13" || row.checkedDate === "2026-12-23" || row.checkedDate === "2026-12-24"), true);
   for (const row of priced) {
     assert.equal(row.price === 85 || row.price === 95 || row.price === 100 || row.price === 125, true);
   }
   const span = checkedSpan(catalog.prices.map((row) => row.checkedDate));
-  assert.equal(span, "Nov 22 to Dec 23, 2026");
-  assert.equal(catalog.checkedDate, "2026-12-23");
+  assert.equal(span, "Nov 22 to Dec 24, 2026");
+  assert.equal(catalog.checkedDate, "2026-12-24");
   assert.equal(catalog.checkedLabel, `Checked ${span}`);
 });
 
@@ -1482,6 +1570,87 @@ test("obstacle course page lists the 14 priced rows from 6 companies", () => {
   assert.equal(Math.max(...rows.map((row) => row.price)), 700);
   assert.equal(rows.every((row) => row.status === "priced" && row.checkedDate === "2026-12-23"), true);
   assert.equal(rows.every((row) => row.sourceUrl.startsWith("https://")), true);
+});
+
+test("combo page lists the 50 priced combo rows from 8 companies", () => {
+  const page = pages.find((entry) => entry.slug === "combo-bounce-house-rentals");
+  assert.ok(page);
+  assert.equal(page.kind, "prices");
+  assert.equal(page.nav, "Combos");
+  assert.equal(page.title, "Combo bounce house rental prices");
+  assert.equal(page.h1, "Combo bounce house rental prices");
+  assert.equal(page.city, undefined);
+  assert.equal(page.companies, undefined);
+  assert.deepEqual(page.categories, ["combo"]);
+  assert.equal(page.status, "priced");
+  assert.ok(page.description.includes("Checked Dec 24, 2026"));
+  assert.ok(page.lede);
+  assert.ok(page.after);
+  assert.ok(Array.isArray(page.faqs) && page.faqs.length >= 4 && page.faqs.length <= 6);
+
+  const blob = [
+    page.title,
+    page.description,
+    page.h1,
+    page.lede,
+    page.tableCaption,
+    page.after,
+    ...page.faqs.flatMap((faq) => [faq.question, faq.answer]),
+  ].join("\n");
+  for (const phrase of [
+    "bounce house with a slide attached",
+    "$125 for up to 4 hours dry",
+    "Magma Fortress Dual Descent",
+    "Sovereign Citadel Slider",
+    "Jumpin' Jehoshaphat's Kingdom",
+    "$225 wet for up to 4 hours",
+    "Longer windows",
+    "Gingerbread Combo at $499 for 4 hours",
+    "$275 dry and $250 wet",
+    "as published",
+    "compare the window, not just the price",
+    "Seasonal Combo is a starting at price",
+    "Size is not listed",
+    "calculate delivery at checkout",
+    "delivery, setup, and takedown are included",
+    "$15 inside Bryan and College Station city limits",
+    "Mileage fees may apply",
+    "does not state a delivery fee",
+    "does not state a rental window",
+    "Dec 24, 2026",
+    "50",
+  ]) {
+    assert.equal(blob.includes(phrase), true, phrase);
+  }
+  assert.equal(blob.includes("\u2014"), false);
+  assert.equal(blob.includes("\u2013"), false);
+  assert.equal(/Aggie/i.test(blob), false);
+  assert.equal(blob.includes("Mega Block Bounce House Combo"), false);
+  assert.equal(comingSoon.includes("Combo bounce house rental prices"), false);
+
+  const rows = filterPrices(catalog.prices, catalog.companies, {
+    categories: page.categories,
+    city: page.city,
+    companies: page.companies,
+    items: page.items,
+    status: page.status,
+  });
+  assert.equal(rows.length, 50);
+  assert.equal(new Set(rows.map((row) => row.company)).size, 8);
+  assert.equal(Math.min(...rows.map((row) => row.price)), 125);
+  assert.equal(Math.max(...rows.map((row) => row.price)), 499);
+  assert.equal(rows.every((row) => row.status === "priced" && row.category === "combo" && row.checkedDate === "2026-12-24"), true);
+  assert.equal(rows.some((row) => row.item === "Mega Block Bounce House Combo"), false);
+  assert.equal(rows.every((row) => row.sourceUrl.startsWith("https://")), true);
+
+  const collegeStation = pages.find((entry) => entry.slug === "bounce-houses-college-station");
+  const water = pages.find((entry) => entry.slug === "water-slides");
+  const cheapest = pages.find((entry) => entry.slug === "cheapest-backyard-birthday-bounce-house");
+  assert.equal(collegeStation.after.includes("Combos are not in this table"), true);
+  assert.equal(collegeStation.faqs.some((faq) => faq.href === "/combo-bounce-house-rentals"), true);
+  assert.equal(water.lede.includes("is not in this table"), true);
+  assert.equal(water.faqs.some((faq) => faq.href === "/combo-bounce-house-rentals"), true);
+  assert.equal(cheapest.faqs.some((faq) => faq.href === "/combo-bounce-house-rentals"), true);
 });
 
 test("internal links keep the GitHub Pages base path", () => {

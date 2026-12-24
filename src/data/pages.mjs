@@ -23,7 +23,7 @@ export const pages = [
     nav: "College Station",
     title: "Bounce house prices in College Station",
     description:
-      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 6 to Dec 23, 2026.",
+      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 10 to Dec 24, 2026.",
     eyebrow: "College Station",
     h1: "Bounce house prices in College Station",
     lede:
@@ -32,7 +32,7 @@ export const pages = [
     categories: ["bounce house"],
     city: "college-station",
     after:
-      "A combo is a bounce house with a slide attached. Combos are not in this table. Water slides and wet inflatables have their own page.",
+      "A combo is a bounce house with a slide attached. Combos are not in this table. Combo bounce house prices have their own page. Water slides and wet inflatables have their own page.",
     faqs: [
       {
         question: "Do these prices include delivery?",
@@ -47,9 +47,9 @@ export const pages = [
       {
         question: "Are slide combos in this list?",
         answer:
-          "No. This page is bounce houses only. Water slides and wet inflatables are on their own page.",
-        href: "/water-slides",
-        linkLabel: "Water slide and wet inflatable prices",
+          "No. This page is bounce houses only. Combos have their own page. Water slides and wet inflatables are on their own page.",
+        href: "/combo-bounce-house-rentals",
+        linkLabel: "Combo bounce house rental prices",
       },
       {
         question: "What does Unverified mean?",
@@ -64,7 +64,7 @@ export const pages = [
     nav: "Bryan",
     title: "Bounce house prices in Bryan",
     description:
-      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 6 to Dec 23, 2026.",
+      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 10 to Dec 24, 2026.",
     eyebrow: "Bryan",
     h1: "Bounce house prices in Bryan",
     lede:
@@ -101,11 +101,11 @@ export const pages = [
     nav: "Water slides",
     title: "Water slide and wet inflatable prices",
     description:
-      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 6 to Dec 23, 2026.",
+      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 11 to Dec 24, 2026.",
     eyebrow: "Water slides",
     h1: "Water slide and wet inflatable prices",
     lede:
-      "Water slides and wet inflatables with a public price. A dry bounce house is on the city pages. A bounce house with an attached slide is a combo and is not in this table.",
+      "Water slides and wet inflatables with a public price. A dry bounce house is on the city pages. A bounce house with an attached slide is a combo and is not in this table. Combos have their own page.",
     tableCaption: "Water slide and wet inflatable prices",
     categories: ["water slide", "wet inflatable"],
     after:
@@ -114,7 +114,9 @@ export const pages = [
       {
         question: "Are combo units in this table?",
         answer:
-          "No. Combos (a bounce house with a slide, including wet or dry combos) are a different category. This page is water slides and wet inflatables only.",
+          "No. Combos (a bounce house with a slide, including wet or dry combos) are a different category. This page is water slides and wet inflatables only. Combos have their own page.",
+        href: "/combo-bounce-house-rentals",
+        linkLabel: "Combo bounce house rental prices",
       },
       {
         question: "Can I get these in Bryan and in College Station?",
@@ -125,6 +127,55 @@ export const pages = [
         question: "Why does the same slide appear more than once?",
         answer:
           "Some companies publish a price for each length of time. Each length is its own row. Sort by price, then check the rental window.",
+      },
+    ],
+  },
+  {
+    slug: "combo-bounce-house-rentals",
+    kind: "prices",
+    nav: "Combos",
+    title: "Combo bounce house rental prices",
+    description:
+      "Combo bounce house rental prices for College Station and Bryan from each company's own website. A combo is a bounce house with a slide attached. Checked Dec 24, 2026.",
+    eyebrow: "Combos",
+    h1: "Combo bounce house rental prices",
+    lede:
+      "A combo is a bounce house with a slide attached. This table lists published combo prices from 8 companies. Each row is one published price and one rental window.",
+    tableCaption: "Combo bounce house rental prices",
+    categories: ["combo"],
+    status: "priced",
+    after:
+      "The lowest price is $125 for up to 4 hours dry at Jumpin' Jehoshaphat Inflatables. That amount is listed for Magma Fortress Dual Descent, Sovereign Citadel Slider, and Jumpin' Jehoshaphat's Kingdom. The same three units are $225 wet for up to 4 hours. Longer windows on those units cost more. The highest listed price is Freedom Fun USA Gingerbread Combo at $499 for 4 hours. Koozie's Premier Party Rentals lists King Bounce House Combo at $275 dry and $250 wet, as published. Rental windows differ, so compare the window, not just the price. Freedom Fun USA Seasonal Combo is a starting at price. Size is not listed on that row. Some other rows also leave size, rental window, or delivery unstated. The Backyard Jump and Mission Inflatables calculate delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS lists delivery as extra: $15 inside Bryan and College Station city limits. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply. Bounce House Rentals BCS LLC does not state a delivery fee on the item pages. Jumpin' Jehoshaphat Inflatables does not state a delivery fee on the homepage. All 50 rows were checked on Dec 24, 2026.",
+    faqs: [
+      {
+        question: "What is the lowest combo price?",
+        answer:
+          "The lowest price is $125 for up to 4 hours dry at Jumpin' Jehoshaphat Inflatables. Magma Fortress Dual Descent, Sovereign Citadel Slider, and Jumpin' Jehoshaphat's Kingdom list that amount. The same three units are $225 wet for up to 4 hours. Longer windows cost more: $150 dry or $250 wet for 4-6 hours, $175 dry or $275 wet for 6-8 hours, and $200 dry or $300 wet for 8-12 hours. Size is not listed on those rows. Delivery is not stated on the homepage.",
+      },
+      {
+        question: "What is the highest listed combo price?",
+        answer:
+          "Freedom Fun USA lists Gingerbread Combo at $499 for 4 hours. Drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply. Seasonal Combo is a starting at price of $399. Size is not listed on the Seasonal Combo row.",
+      },
+      {
+        question: "Why is the wet King Bounce House Combo cheaper than the dry one?",
+        answer:
+          "Koozie's Premier Party Rentals lists King Bounce House Combo at $275 dry and $250 wet, as published. Both rows use a flat rate. The company site says delivery, setup, and takedown are included.",
+      },
+      {
+        question: "Do these prices include delivery?",
+        answer:
+          "Some do, and some do not. The Backyard Jump and Mission Inflatables calculate delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS lists delivery as extra: $15 inside Bryan and College Station city limits. Those Jump Around BCS prices do not include 8.25% sales tax. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply. Bounce House Rentals BCS LLC does not state a delivery fee on the item pages. Jumpin' Jehoshaphat Inflatables does not state a delivery fee. Read the delivery column on the row.",
+      },
+      {
+        question: "Why should I compare the rental window?",
+        answer:
+          "Rental windows differ, so compare the window, not just the price. Jump Around BCS lists a flat price for up to 4 hours. The Backyard Jump lists the same amount from 1 hour through per day. Bounce House Rentals BCS LLC does not state a rental window on the combo item pages. Koozie's Premier Party Rentals does not state a rental window on the Princess Bounce House Combo page. Jumpin' Jehoshaphat Inflatables lists separate prices for up to 4 hours, 4-6 hours, 6-8 hours, and 8-12 hours.",
+      },
+      {
+        question: "When were these prices checked?",
+        answer:
+          "All 50 rows on this page were checked on Dec 24, 2026. The source link on the row is the company page.",
       },
     ],
   },
@@ -387,7 +438,7 @@ export const pages = [
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 23, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 24, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:
