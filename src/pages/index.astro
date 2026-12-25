@@ -5,7 +5,8 @@ import { comingSoon, pages } from "../data/pages.mjs";
 import catalog from "../data/catalog.json";
 import { absoluteUrl, href } from "../lib/paths";
 
-const listedCompanies = catalog.companies.filter((company) => company.publicPrices === "listed");
+const pricedRows = catalog.prices.filter((row) => row.status === "priced");
+const pricedCompanies = new Set(pricedRows.map((row) => row.company));
 const homeFaqs = [
   {
     question: "Who is this for?",
@@ -66,7 +67,7 @@ const jsonLd = [
     </div>
     <aside class="notice">
       <p>
-        <strong>{catalog.prices.length} published prices</strong> from {listedCompanies.length} companies,
+        <strong>{pricedRows.length} published prices</strong> from {pricedCompanies.size} companies,
         checked Nov 22 to Dec 25, 2026. Each row shows its own day. A price can change after the day
         on that row. Call the company before you book.
       </p>
