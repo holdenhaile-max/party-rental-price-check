@@ -1118,6 +1118,16 @@ test("site copy does not claim every price was read only on Nov 19", () => {
   assert.equal(home.includes("Nov 22 to Dec 25, 2026"), true);
   assert.equal(about.includes("Nov 22 to Dec 25, 2026"), true);
   assert.equal(readme.includes("Nov 22 to Dec 25, 2026"), true);
+  const pricedRows = catalog.prices.filter((row) => row.status === "priced");
+  const pricedCompanies = new Set(pricedRows.map((row) => row.company));
+  assert.equal(pricedRows.length, 290);
+  assert.equal(pricedCompanies.size, 9);
+  assert.equal(home.includes("pricedRows.length"), true);
+  assert.equal(home.includes("pricedCompanies.size"), true);
+  assert.equal(home.includes("catalog.prices.length"), false);
+  assert.equal(home.includes("304 published prices"), false);
+  assert.equal(about.includes("304 published prices"), false);
+  assert.equal(readme.includes("304 published prices"), false);
   assert.equal(home.includes("Nov 22 to Dec 24, 2026"), false);
   assert.equal(about.includes("Nov 22 to Dec 24, 2026"), false);
   assert.equal(readme.includes("Nov 22 to Dec 24, 2026"), false);
