@@ -23,7 +23,7 @@ export const pages = [
     nav: "College Station",
     title: "Bounce house prices in College Station",
     description:
-      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 10 to Dec 24, 2026.",
+      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 12 to Dec 25, 2026.",
     eyebrow: "College Station",
     h1: "Bounce house prices in College Station",
     lede:
@@ -64,7 +64,7 @@ export const pages = [
     nav: "Bryan",
     title: "Bounce house prices in Bryan",
     description:
-      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 10 to Dec 24, 2026.",
+      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 12 to Dec 25, 2026.",
     eyebrow: "Bryan",
     h1: "Bounce house prices in Bryan",
     lede:
@@ -101,7 +101,7 @@ export const pages = [
     nav: "Water slides",
     title: "Water slide and wet inflatable prices",
     description:
-      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 11 to Dec 24, 2026.",
+      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 15 to Dec 25, 2026.",
     eyebrow: "Water slides",
     h1: "Water slide and wet inflatable prices",
     lede:
@@ -433,12 +433,94 @@ export const pages = [
     ],
   },
   {
+    slug: "party-game-rentals",
+    kind: "prices",
+    nav: "Party games",
+    title: "Dunk tank, mechanical bull, and party game rental prices",
+    description:
+      "Dunk tank, mechanical bull, and party game rental prices for College Station and Bryan from each company's own website. Checked Dec 25, 2026.",
+    eyebrow: "Party games",
+    h1: "Dunk tank, mechanical bull, and party game rental prices",
+    lede:
+      "Published dunk tank, mechanical bull, and party game prices for College Station and Bryan. Each row is one item from the company's own page.",
+    tableCaption: "Dunk tank, mechanical bull, and party game rental prices",
+    categories: ["other", "wet inflatable"],
+    items: [
+      "ARENA",
+      "Basketball game",
+      "Battle Axe dual lane",
+      "Bungee Run",
+      "Dunk Tank",
+      "Four in a row",
+      "M.I. Gaming Experience",
+      "Snowball Toss dual lane",
+      "Tailgate Challenge",
+      "VELCRO WALL",
+      "World of Sports",
+      "Football Toss",
+      "Cornhole and Washer Rental",
+      "Dunking Booth",
+      "High Voltage Wrecking Ball",
+      "Whack A Mole",
+      "High Voltage Joust",
+      "Air Axe",
+      "Mechanical Bull",
+      "Euro Bungee Trampoline",
+      "3 Lane Sports Shooting Game",
+      "Gaga Ball Pit",
+      "Hoverball",
+      "Inflatable Axe Throw",
+      "Inflatable Soccer Darts",
+      "Wrecking Ball",
+      "Foosball",
+      "24' Rock Wall",
+      "Jumbo Connect 4",
+      "LED Outdoor Cornhole",
+      "Giant Jenga",
+    ],
+    status: "priced",
+    after:
+      "The cheapest listed dunk tank is Bounce House Rentals BCS LLC Dunking Booth at $250. The rental window is not stated. Jump Around BCS lists Dunking Booth at $275 for up to 4 hours, with extra hours $25 each. Freedom Fun USA lists Dunk Tank at $399 for drop-off with next-day pickup. Mission Inflatables lists Dunk Tank at $400. Size is 12x11x14 on the Mission row. Mechanical Bull is $900 at Jump Around BCS for up to 4 hours, with extra hours $100 each, and $900 at Bounce House Rentals BCS LLC. The Bounce House Rentals BCS LLC rental window is not stated. Freedom Fun USA lists 24' Rock Wall starting at $450 per hour with a 2 hour minimum. The hourly rate does not include delivery and travel fees. Size is 30x30 feet recommended. Freedom Fun USA lists Euro Bungee Trampoline starting at $1800 for 2 hours, with a $300 hourly add-on. Size is 40x40 ft recommended. The lowest listed prices on this page are $50: Bounce House Rentals BCS LLC Air Axe, and Freedom Fun USA LED Outdoor Cornhole at $50 drop-off and $50 DIY. Freedom Fun USA lists Jumbo Connect 4 and Giant Jenga at $69 drop-off and $69 DIY. Koozie's Premier Party Rentals lists Cornhole and Washer Rental at $100 daily. Size is not listed on that row. Mission Inflatables lists Four in a row at $85. Jump Around BCS lists Air Axe at $60 for up to 4 hours, with extra hours $20 each. Mission Inflatables lists the same amount from 1 hour through per day. Jump Around BCS lists a flat price for up to 4 hours. Extra hours are $20 each on High Voltage Wrecking Ball, Whack A Mole, High Voltage Joust, and Air Axe. Bounce House Rentals BCS LLC does not state a rental window on these item pages. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply. DIY means you pick it up and return it. Mission Inflatables calculates delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS setup is included. Delivery is extra: $15 inside Bryan and College Station city limits. Those prices do not include 8.25% sales tax. Bounce House Rentals BCS LLC says they deliver and set up. A delivery fee was not stated on the item pages. All 42 rows were checked on Dec 25, 2026.",
+    faqs: [
+      {
+        question: "What is the cheapest dunk tank?",
+        answer:
+          "Bounce House Rentals BCS LLC lists Dunking Booth at $250. The rental window is not stated. Jump Around BCS lists Dunking Booth at $275 for up to 4 hours, with extra hours $25 each. Freedom Fun USA lists Dunk Tank at $399 for drop-off with next-day pickup. Mission Inflatables lists Dunk Tank at $400. Size is 12x11x14 on the Mission row.",
+      },
+      {
+        question: "How much does a mechanical bull cost?",
+        answer:
+          "Mechanical Bull is $900 at Jump Around BCS for up to 4 hours, with extra hours $100 each. Bounce House Rentals BCS LLC also lists Mechanical Bull at $900. The rental window is not stated on that item page. Size is not listed on either row.",
+      },
+      {
+        question: "What are the cheapest yard games?",
+        answer:
+          "Freedom Fun USA lists LED Outdoor Cornhole at $50 drop-off and $50 DIY. Size is 10x15 ft. Jumbo Connect 4 and Giant Jenga are $69 drop-off and $69 DIY. Size is 1x3 ft on those rows. Koozie's Premier Party Rentals lists Cornhole and Washer Rental at $100 daily. Size is not listed on that row. The lowest listed prices on this page are $50: LED Outdoor Cornhole, and Bounce House Rentals BCS LLC Air Axe. The Air Axe rental window is not stated.",
+      },
+      {
+        question: "Which prices are hourly or have a minimum?",
+        answer:
+          "Freedom Fun USA lists 24' Rock Wall starting at $450 per hour with a 2 hour minimum. The hourly rate does not include delivery and travel fees. Euro Bungee Trampoline is listed starting at $1800 for 2 hours, with a $300 hourly add-on. Jump Around BCS lists a flat price for up to 4 hours. Extra hours are $20 each on High Voltage Wrecking Ball, Whack A Mole, High Voltage Joust, and Air Axe, $25 each on Dunking Booth, and $100 each on Mechanical Bull. Mission Inflatables lists the same amount from 1 hour through per day. Koozie's Premier Party Rentals lists Cornhole and Washer Rental as daily. Bounce House Rentals BCS LLC does not state a rental window on these item pages.",
+      },
+      {
+        question: "Is delivery included?",
+        answer:
+          "Some prices include delivery, and some do not. Mission Inflatables calculates delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS setup is included. Delivery is extra: $15 inside Bryan and College Station city limits. Those prices do not include 8.25% sales tax. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply. DIY means you pick it up and return it. The 24' Rock Wall hourly rate does not include delivery and travel fees. Bounce House Rentals BCS LLC says they deliver and set up. A delivery fee was not stated on the item pages.",
+      },
+      {
+        question: "When were these prices checked?",
+        answer:
+          "All 42 rows on this page were checked on Dec 25, 2026. The source link on the row is the company page.",
+      },
+    ],
+  },
+  {
     slug: "whats-included",
     kind: "companies",
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 24, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 25, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:

@@ -315,6 +315,20 @@ BCS Party Rentals still did not load on 2026-12-24. Its two rows stay unverified
 
 98 rows were changed. No other priced row changed.
 
+On 2026-12-25 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-25. Lucky Bounce House and 15 FT Purple Crush were confirmed on the listing page named in their source_url.
+
+- The Backyard Jump: Marble Rush Bounce House ($150), Emerald Bounce House ($175), Pink Castle ($175), Lucky Bounce House ($175), 15 FT Blue Crush ($300), 15 FT Purple Crush ($300), 15 FT Tropical Inferno ($300), 15ft Bot ($300), 15FT Megablock Slide ($300), 15ft Tidal Wave Dual Lane ($400), 18 FT Desert Oasis ($375), and 18 FT Tropical Lava Rush ($375). Each product page still lists that amount from 1 hour through per day. Lucky Bounce House was confirmed on the bounce-house listing page. 15 FT Purple Crush was confirmed on the all-inventory listing page.
+- Aggieland Bounce Houses & Beyond: The Bouncer XL ($165 for 1-4 hours and $215 for 5-16 hours / per day) and The Drop Top ($145 for 1-4 hours, $195 for 5-8 hours, and $275 per day). The product pages still list those amounts.
+- Mission Inflatables: Castle Bounce House ($175), Mickey Park Jump (large) ($175), Palm Tree Bounce ($175), Pretty Princess ($175), ARENA ($425), Basketball game ($185), Battle Axe dual lane ($300), Bungee Run ($585), Dunk Tank ($400), Four in a row ($85), M.I. Gaming Experience ($500), Snowball Toss dual lane ($300), Tailgate Challenge ($225), VELCRO WALL ($485), World of Sports ($550), and Football Toss ($285). Each product page still lists that amount from 1 hour through per day.
+- Koozie's Premier Party Rentals: Cornhole and Washer Rental ($100 daily). The product page still lists that amount.
+- Jump Around BCS: Dunking Booth ($275), High Voltage Wrecking Ball ($375), Whack A Mole ($275), High Voltage Joust ($375), Air Axe ($60), and Mechanical Bull ($900). Each item page still shows that amount for up to 4 hours.
+- Bounce House Rentals BCS LLC: Dunking Booth ($250), Air Axe ($50), High Voltage Joust ($350), High Voltage Wrecking Ball ($350), Whack A Mole ($250), and Mechanical Bull ($900). Each item page still shows that amount. The rental window is still not stated on the public item or FAQ pages.
+- Freedom Fun USA (College Station / Brenham): Euro Bungee Trampoline ($1800 for 2 hours, with a $300 additional hour), 3 Lane Sports Shooting Game ($299 drop-off), Gaga Ball Pit ($299 drop-off and $199 DIY), Hoverball ($229 drop-off), Inflatable Axe Throw ($399 drop-off), Inflatable Soccer Darts ($299 drop-off), Wrecking Ball ($299 drop-off), Foosball ($699, pin labeled Delivery), 24' Rock Wall ($450 per hour concierge), Field Day Games Bundle ($1699 for 4 hours drop-off), Dunk Tank ($399 drop-off), Jumbo Connect 4 ($69 drop-off and $69 DIY), LED Outdoor Cornhole ($50 drop-off and $50 DIY), and Giant Jenga ($69 drop-off and $69 DIY). Each price was read on the College Station / Brenham category page named on the row.
+
+64 rows were reread. No prices changed. No priced row became unverified. After this check, no row remains on 2026-12-10 or 2026-12-11.
+
+BCS Party Rentals still did not load on 2026-12-25, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
