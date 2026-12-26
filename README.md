@@ -2,7 +2,7 @@
 
 Party rental prices, checked.
 
-A dated comparison of published party rental prices for College Station and Bryan, Texas. Every price comes from the company's own public page. Prices were checked Nov 22 to Dec 25, 2026. Each row keeps its own checked date. The site does not estimate a missing number.
+A dated comparison of published party rental prices for College Station and Bryan, Texas. Every price comes from the company's own public page. Prices were checked Nov 22 to Dec 26, 2026. Each row keeps its own checked date. The site does not estimate a missing number.
 
 Live site: https://holdenhaile-max.github.io/party-rental-price-check/
 
@@ -20,6 +20,7 @@ Live site: https://holdenhaile-max.github.io/party-rental-price-check/
 - Snow cone, popcorn, and cotton candy machine rental prices
 - Obstacle course rental prices
 - Dunk tank, mechanical bull, and party game rental prices
+- Foam party rental prices
 - What's included: delivery, setup, time window, and fees
 - About
 

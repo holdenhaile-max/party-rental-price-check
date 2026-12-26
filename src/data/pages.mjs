@@ -23,7 +23,7 @@ export const pages = [
     nav: "College Station",
     title: "Bounce house prices in College Station",
     description:
-      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 12 to Dec 25, 2026.",
+      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 22 to Dec 26, 2026.",
     eyebrow: "College Station",
     h1: "Bounce house prices in College Station",
     lede:
@@ -64,7 +64,7 @@ export const pages = [
     nav: "Bryan",
     title: "Bounce house prices in Bryan",
     description:
-      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 12 to Dec 25, 2026.",
+      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 22 to Dec 26, 2026.",
     eyebrow: "Bryan",
     h1: "Bounce house prices in Bryan",
     lede:
@@ -101,7 +101,7 @@ export const pages = [
     nav: "Water slides",
     title: "Water slide and wet inflatable prices",
     description:
-      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 15 to Dec 25, 2026.",
+      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 16 to Dec 26, 2026.",
     eyebrow: "Water slides",
     h1: "Water slide and wet inflatable prices",
     lede:
@@ -185,7 +185,7 @@ export const pages = [
     nav: "Graduation",
     title: "Graduation party rental prices",
     description:
-      "Tent, table, and chair rental prices for a graduation party in College Station and Bryan from Mission Inflatables, Koozie's Premier Party Rentals, and Jump Around BCS. Checked Dec 12 to Dec 23, 2026.",
+      "Tent, table, and chair rental prices for a graduation party in College Station and Bryan from Mission Inflatables, Koozie's Premier Party Rentals, and Jump Around BCS. Checked Dec 23 to Dec 26, 2026.",
     eyebrow: "Graduation",
     h1: "Graduation party rental prices",
     lede:
@@ -198,7 +198,7 @@ export const pages = [
       "Jump Around BCS",
     ],
     after:
-      "A graduation party total is not computed or estimated. No package price is invented. Mission Inflatables lists a 10x10 tent at $225 per day, a 20x40 tent at $650 per day, a 6' table at $14 per day, an 8' table at $16 per day, and a chair at $2.50 per day. Those Mission pages list the same amount from 1 hour through per day. Delivery fees for Mission are calculated at checkout and are separate from the item price. Tent anchoring and setup are not stated on the Mission pages in this table. Koozie's Premier Party Rentals lists a 10x10 canopy at $50. The rental window is not stated on that product page. The company site says delivery, setup, and takedown are included. Anchoring is not stated. Jump Around BCS lists a 6ft table at $12 and a chair at $2 for up to 4 hours. Those prices exclude 8.25% sales tax. Delivery is extra: $15 inside Bryan and College Station city limits. Setup is included. A 25% deposit books the date. Anchoring is not stated. Tent and canopy rows were checked on Dec 12, 2026. Mission Inflatables table and chair rows were checked on Dec 12, 2026. Jump Around BCS table and chair rows were checked on Dec 23, 2026. Each row links to the company page. Bounce House Rentals BCS LLC table and chair prices are not in this table.",
+      "A graduation party total is not computed or estimated. No package price is invented. Mission Inflatables lists a 10x10 tent at $225 per day, a 20x40 tent at $650 per day, a 6' table at $14 per day, an 8' table at $16 per day, and a chair at $2.50 per day. Those Mission pages list the same amount from 1 hour through per day. Delivery fees for Mission are calculated at checkout and are separate from the item price. Tent anchoring and setup are not stated on the Mission pages in this table. Koozie's Premier Party Rentals lists a 10x10 canopy at $50. The rental window is not stated on that product page. The company site says delivery, setup, and takedown are included. Anchoring is not stated. Jump Around BCS lists a 6ft table at $12 and a chair at $2 for up to 4 hours. Those prices exclude 8.25% sales tax. Delivery is extra: $15 inside Bryan and College Station city limits. Setup is included. A 25% deposit books the date. Anchoring is not stated. Tent and canopy rows were checked on Dec 26, 2026. Mission Inflatables table and chair rows were checked on Dec 26, 2026. Jump Around BCS table and chair rows were checked on Dec 23, 2026. Each row links to the company page. Bounce House Rentals BCS LLC table and chair prices are not in this table.",
     faqs: [
       {
         question: "Is a graduation party total listed?",
@@ -223,7 +223,7 @@ export const pages = [
       {
         question: "When were these prices checked?",
         answer:
-          "Tent and canopy rows were checked on Dec 12, 2026. Mission Inflatables table and chair rows were checked on Dec 12, 2026. Jump Around BCS table and chair rows were checked on Dec 23, 2026. The source link on the row is the company page.",
+          "Tent and canopy rows were checked on Dec 26, 2026. Mission Inflatables table and chair rows were checked on Dec 26, 2026. Jump Around BCS table and chair rows were checked on Dec 23, 2026. The source link on the row is the company page.",
       },
       {
         question: "Why are some table and chair prices missing from this page?",
@@ -240,7 +240,7 @@ export const pages = [
     nav: "Tents",
     title: "Tent rental prices",
     description:
-      "Tent rental prices from Mission Inflatables and Koozie's Premier Party Rentals. Only two of the companies we checked publish tent prices. Checked Dec 12, 2026.",
+      "Tent rental prices from Mission Inflatables and Koozie's Premier Party Rentals. Only two of the companies we checked publish tent prices. Checked Dec 26, 2026.",
     eyebrow: "Tents",
     h1: "Tent rental prices",
     lede:
@@ -269,7 +269,7 @@ export const pages = [
       {
         question: "When were these prices checked?",
         answer:
-          "Each row on this page was checked on Dec 12, 2026. The source link on the row is the company page. The prices were unchanged from the earlier check.",
+          "Each row on this page was checked on Dec 26, 2026. The source link on the row is the company page. The prices were unchanged from the earlier check.",
       },
     ],
   },
@@ -279,7 +279,7 @@ export const pages = [
     nav: "Tables and chairs",
     title: "Table and chair rental comparison",
     description:
-      "Table and chair rental prices in College Station and Bryan from each company's own website. Checked Nov 22 to Dec 23, 2026.",
+      "Table and chair rental prices in College Station and Bryan from each company's own website. Checked Nov 22 to Dec 26, 2026.",
     eyebrow: "Tables and chairs",
     h1: "Table and chair rental comparison",
     lede:
@@ -312,7 +312,7 @@ export const pages = [
       {
         question: "Where does each price come from?",
         answer:
-          "Each price comes from that company's own public page. The source link is on the row. Mission Inflatables rows were checked on Dec 12, 2026. Jump Around BCS rows were checked on Dec 23, 2026. Bounce House Rentals BCS LLC and College Station Tent and Event Rentals rows were checked on Dec 14, 2026. BCS Party Rentals rows stay on Nov 22, 2026 because that page could not be loaded. Nothing on this page was estimated.",
+          "Each price comes from that company's own public page. The source link is on the row. Mission Inflatables rows were checked on Dec 26, 2026. Jump Around BCS rows were checked on Dec 23, 2026. Bounce House Rentals BCS LLC and College Station Tent and Event Rentals rows were checked on Dec 26, 2026. BCS Party Rentals rows stay on Nov 22, 2026 because that page could not be loaded. Nothing on this page was estimated.",
       },
     ],
   },
@@ -515,12 +515,66 @@ export const pages = [
     ],
   },
   {
+    slug: "foam-party-rentals",
+    kind: "prices",
+    nav: "Foam parties",
+    title: "Foam party rental prices",
+    description:
+      "Foam party rental prices for College Station and Bryan from each company's own website. Checked Dec 26, 2026.",
+    eyebrow: "Foam parties",
+    h1: "Foam party rental prices in College Station and Bryan",
+    lede:
+      "Published foam party prices for College Station and Bryan. Each row is one item and one rental window from the company's own page.",
+    tableCaption: "Foam party rental prices",
+    categories: ["other"],
+    items: [
+      "Foam Daddy Foam Machine",
+      "The Foam Party",
+      "The Full Foam Experience",
+      "The Glowing Foam Experience",
+      "Bounce House + Bubble Party",
+      "Combo + Bubble Party",
+      "Foam Party",
+      "Incredi-Bubble Party",
+    ],
+    status: "priced",
+    after:
+      "The lowest listed foam party prices are $150: Koozie's The Foam Party for 45 min, The Full Foam Experience for 1 hour, and The Glowing Foam Experience for 1 hour. Freedom Fun USA lists Foam Party at $325 for 1 hour. Bounce House + Bubble Party starts at $449 and Combo + Bubble Party starts at $599. Those two rows are bubble parties, not foam parties. All 8 rows were checked on Dec 26, 2026.",
+    faqs: [
+      {
+        question: "What is the cheapest foam party?",
+        answer:
+          "Koozie's Premier Party Rentals lists The Foam Party at $150 for 45 min, The Full Foam Experience at $150 for 1 hour, and The Glowing Foam Experience at $150 for 1 hour. Foam Daddy Foam Machine is $280 for the first hour. Freedom Fun USA lists Foam Party at $325 for 1 hour. Rental windows differ, so compare the window with the price.",
+      },
+      {
+        question: "How much does a longer party cost?",
+        answer:
+          "Koozie's lists $110/hr extended play on The Foam Party and The Full Foam Experience. The Glowing Foam Experience is $150 for every added hour. Foam Daddy Foam Machine is $120 every hour after the first hour. Freedom Fun USA lists $75 each additional 30 minutes on Foam Party and Incredi-Bubble Party.",
+      },
+      {
+        question: "What is included?",
+        answer:
+          "Koozie's says delivery, setup, and takedown are included. Colored foam is available on request. Prices can change with holidays and special requirements. The Foam Party includes trained staff and a maximum 15 people. The Full Foam Experience includes a 20 x 20 foam area, a trained staff member, a sound system, and a foam barrier. The page describes it as popular for large groups of 20 plus people. The Glowing Foam Experience includes trained staff, black lighting, and UV glow foam. The page recommends starting at least one hour after dark. Foam Daddy Foam Machine covers 30 x 30 ft, with foam up to 4 ft high, and comes with a submersible pump and 1 gallon of gel. That page does not mention a staff member. Freedom Fun USA Foam Party is hosted, and delivery and setup are included. Glow foam upgrade starts at $100, evening only. Mileage fees may apply. Freedom Fun USA quotes large events with custom pricing and no public price.",
+      },
+      {
+        question: "Is a bubble party the same as a foam party?",
+        answer:
+          "No. Freedom Fun USA Bounce House + Bubble Party starts at $449 and Combo + Bubble Party starts at $599. Those are bubble parties, not foam parties. Each is 1 hour with a Bubble Coach, and the bounce house or combo is kept all day. Incredi-Bubble Party is $449 for 1 hour, with a 30 x 30 ft area, a foam cannon plus a bubble machine, and an operator.",
+      },
+      {
+        question: "When were these prices checked?",
+        answer:
+          "All 8 rows on this page were checked on Dec 26, 2026. The source link on the row is the company page.",
+      },
+    ],
+  },
+  {
     slug: "whats-included",
     kind: "companies",
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 25, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 26, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:

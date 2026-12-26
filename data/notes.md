@@ -329,6 +329,20 @@ On 2026-12-25 these published prices were read again on each company's own page 
 
 BCS Party Rentals still did not load on 2026-12-25, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-26 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-26. Jump Around BCS Toddler Play Zone Dry stayed unverified. Its item page returned 404 on 2026-12-26, and the item is absent from the rentals list and sitemap. The notes on that row were updated. The price stayed blank.
+
+- Mission Inflatables: Super castle ($175), 20x40 Tent ($650), TENT 10 x 10 ($225), 6' Tables ($14), 8' Table ($16), Chairs ($2.50). Each product page still lists that amount from 1 hour through per day. High Density Fog still shows $0.00, so the price stays blank and the row stays unverified. Aggieland Jump ($199).
+- Koozie's Premier Party Rentals: Canopy ($50), Happy Birthday Bounce House ($135), Lego Master Bounce House with Basketball Hoop ($150), Palm Tree Paradise ($425), 22ft Big Blue Double Lane Waterslide ($600), Foam Daddy Foam Machine ($280), The Foam Party ($150), The Full Foam Experience ($150), The Glowing Foam Experience ($150).
+- Jump Around BCS: Toddler Play Zone Dry stayed unverified with a blank price.
+- Bounce House Rentals BCS LLC: All American Bounce House ($85), Bounce House 2 ($85), Lava Bounce House ($85), Princess Castle 2 ($85), Princess Castle 3 ($85), Halloween Bounce House ($125), 6ft Tables ($10), Chairs ($1.50).
+- College Station Tent and Event Rentals: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), 30'' Cocktail Table ($12).
+- Aggieland Bounce Houses & Beyond: The OG Castle ($145 for 1-4 hours and $195 for 5-16 hours / per day).
+- Freedom Fun USA (College Station / Brenham): Bounce House + Bubble Party ($449 starting at), Combo + Bubble Party ($599 starting at), Foam Party ($325), Incredi-Bubble Party ($449).
+
+38 rows were reread. No prices changed. One unverified row stayed unverified.
+
+BCS Party Rentals still did not load on 2026-12-26, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.
@@ -377,7 +391,7 @@ Booking platform: Event Rental Systems (order-by-date / cart). Item image paths 
 
 Service area: Bryan and College Station city limits, and farther by drive time. No delivery farther than about 25 minutes from town.
 
-Blocked / unpriced: Toddler Play Zone Dry had no price on the category page; the item page loaded with $0.00 and no header, so it is unverified. A 16ft Unicorn Water Slide, Slip and slide, and 22ft Tropical slide with slip and slide were priced on item pages even when they were missing from (or incomplete on) a category grid.
+Blocked / unpriced: Toddler Play Zone Dry had no price on the category page; the item page loaded with $0.00 and no header, so it is unverified. On 2026-12-26 the item page returned 404, and the item is absent from the rentals list and sitemap. The row stays unverified with a blank price. A 16ft Unicorn Water Slide, Slip and slide, and 22ft Tropical slide with slip and slide were priced on item pages even when they were missing from (or incomplete on) a category grid.
 
 ## Freedom Fun USA, College Station / Brenham (freedomfunusa.com)
 
