@@ -183,6 +183,11 @@ img {
     background: transparent;
     border: 0;
     max-width: 100%;
+    gap: 0.3rem 0.7rem;
+  }
+
+  .site-menu a {
+    font-size: 0.92rem;
   }
 }
 
