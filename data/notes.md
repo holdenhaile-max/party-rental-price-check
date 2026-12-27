@@ -343,6 +343,32 @@ On 2026-12-26 these published prices were read again on each company's own page 
 
 BCS Party Rentals still did not load on 2026-12-26, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-27 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-27:
+
+- Aggieland Bounce Houses & Beyond: The Double Drop ($325 for 1-4 hours, $375 for 5-8 hours, and $500 per day), Monitor ($100 per hour)
+- Mission Inflatables: 15ft Flipper ($285), 15ft Fruit Roll up ($285), 15ft Island Falls ($285), 15ft Sunset Falls with pool ($285), 15ft Twin Island Falls ($425), 18ft Twin Blue Lagoon ($550), 20ft Lava Lane ($485), 20ft Palm Splash ($485), 22ft Island Falls ($525), 24ft Baja Falls with slip-n-slide ($750), 3500 generator ($125), Christmas Snow Globe ($400), Hosts ($80), LARGE EVENT GENERATORS 10 RENTALS ($575), PATIO HEATER ($165), Speaker with microphone (Bluetooth) ($65)
+- Koozie's Premier Party Rentals: The Starburst ($500), 21ft Wavebender Waterslide ($400), The Superman ($700), 18ft Dolphin Waterslide Wet/Dry ($375), 18ft Lil Red Waterslide Wet/Dry ($375), 18ft Pirate Ship Waterslide Wet/Dry ($400), Foam Squares ($50), Tarps ($20), Generator ($100), Sand bags ($5 per bag)
+- Bounce House Rentals BCS LLC: 15ft Sunrise Dry Slide ($165), 16ft Double Volcano Dry Slide ($190), 16ft Marble Dry Slide ($190)
+
+34 rows were reread. No prices changed.
+
+Aggieland Bounce Houses & Beyond Mega Block Bounce House Combo stays unverified. The category listing still says from $350.00, and the product page still returns 404. The row was kept as is apart from `checked_date`, which was set to 2026-12-27.
+
+Koozie's Premier Party Rentals 21ft Wavebender Waterslide stays at $400. The product page text says "Rental $400 (wet only)" while the cart price on the same page shows $300. That difference is in the row notes so readers can ask.
+
+BCS Party Rentals still did not load on 2026-12-27, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
+On 2026-12-27, 27 bounce house rows were added from six Waco companies, read from each company's own public pages:
+
+- Waco Bounce House Rentals: Marble Castle ($160), Tropical Bounce House ($160), Bluey Bounce House ($160), Happy Birthday Bounce House ($160), Sports Bounce House ($160), Princess Bounce House ($160), XL Bounce House ($235), White Wedding Bounce House ($345). The category page lists 31 bounce houses, 28 of them at $160. This site shows a selection of 8.
+- G Boss Party Rentalz: Dino ($140), Classic 2.0 Bounce House ($150), Unicorn Bounce House ($150), Disney Princess Bounce House ($160), Babyshark Bounce House ($175), Cocomelon Bounce House ($175), Chic Bouncer ($500 for 1-5 hr and $600 for 6 hr through per day)
+- Bounce About Rentals: Palm Tree ($100 for 12 hours), Sports ($100 for 12 hours), Amazing Man ($170 for 12 hours)
+- JumParty Inflatables: Dazzling Princess Castle ($130), Sports Bounce House ($130). Saturday rentals only.
+- Lonestar Jumps: Blue/White Bounce House ($150), Fiesta Bouncer ($150)
+- Sundance Events: Marble Rush Bounce House ($175), Justice League Licensed Bounce House ($175), Dream Castle Bounce House ($175), Modular Castle Bounce House ($175). Based in Arlington. Order minimum amount not stated.
+
+Koozie's Premier Party Rentals states no mileage fees to Waco, so its existing bounce house rows Happy Birthday Bounce House ($135) and Lego Master Bounce House with Basketball Hoop ($150) are also listed on the Waco bounce house page. Those two rows keep their 2026-12-26 checked date.
+
 College Station Tent and Event Rentals was added from its own site on 2026-11-22: White Metal Folding Chair ($2.25), White Resin Folding Chair ($3.50), 6' Plastic Table ($12), 8' Plastic Table ($12), 5' Round Table ($12), and 30'' Cocktail Table ($12). The rental window is not stated on the product page. The homepage says professional delivery, setup, and teardown are included. A delivery fee, tax, and deposit are not stated.
 
 BCS Party Rentals: the tables and chairs page would not load on 2026-11-22 (HTTP 500 / no connection). 6' White Rectangular Table and Beige Folding Chairs were added as unverified rows with a blank price. No price was written for them.

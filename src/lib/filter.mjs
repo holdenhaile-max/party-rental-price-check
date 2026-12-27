@@ -1,3 +1,21 @@
+export const COLLEGE_STATION_OR_BRYAN = ["college-station", "bryan"];
+
+/**
+ * @param {{ serves?: string[] } | undefined} company
+ * @param {string[]} cities
+ */
+export function companyServesAny(company, cities) {
+  return cities.some((city) => company?.serves?.includes(city));
+}
+
+/**
+ * Companies that serve College Station or Bryan. Waco-only companies stay out.
+ * @param {Array<{ name: string, serves?: string[] }>} companies
+ */
+export function collegeStationOrBryanCompanies(companies) {
+  return companies.filter((company) => companyServesAny(company, COLLEGE_STATION_OR_BRYAN));
+}
+
 /**
  * @param {Array<{ category: string, company: string, item?: string, status?: string }>} prices
  * @param {Array<{ name: string, serves: string[] }>} companies
@@ -12,9 +30,11 @@ export function filterPrices(prices, companies, query = {}) {
     if (items && !items.has(row.item)) return false;
     if (query.status && row.status !== query.status) return false;
     if (allowed && !allowed.has(row.company)) return false;
+    const company = byName.get(row.company);
     if (query.city) {
-      const company = byName.get(row.company);
       if (!company?.serves?.includes(query.city)) return false;
+    } else if (!companyServesAny(company, COLLEGE_STATION_OR_BRYAN)) {
+      return false;
     }
     return true;
   });

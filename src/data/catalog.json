@@ -1,6 +1,6 @@
 {
-  "checkedDate": "2026-12-26",
-  "checkedLabel": "Checked Nov 22 to Dec 26, 2026",
+  "checkedDate": "2026-12-27",
+  "checkedLabel": "Checked Nov 22 to Dec 27, 2026",
   "companies": [
     {
       "id": "the-backyard-jump",
@@ -41,7 +41,8 @@
       "booking": "Product pages with an instant quote and cart. The all-rentals page says the team follows up within 24 hours to confirm the booking and the price.",
       "serves": [
         "college-station",
-        "bryan"
+        "bryan",
+        "waco"
       ],
       "serviceArea": "No mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. The homepage also lists Bryan.",
       "delivery": "The company site says delivery, setup, and takedown are included, with no mileage fees in the towns named above.",
@@ -215,6 +216,96 @@
       "timeWindow": "Not listed.",
       "fees": "Not listed. The tables and chairs page would not load on Nov 22, 2026, so no price was confirmed.",
       "publicPrices": "unavailable"
+    },
+    {
+      "id": "waco-bounce-house-rentals",
+      "name": "Waco Bounce House Rentals",
+      "website": "https://www.wacobouncehouserentals.com/",
+      "booking": "Not listed.",
+      "serves": [
+        "waco"
+      ],
+      "serviceArea": "Waco. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout.",
+      "delivery": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout.",
+      "setup": "Company site says delivery, setup, and takedown are included.",
+      "timeWindow": "Your event window, picked when you book (base rate).",
+      "fees": "30% deposit at booking. Taxes not included.",
+      "publicPrices": "listed"
+    },
+    {
+      "id": "g-boss-party-rentalz",
+      "name": "G Boss Party Rentalz",
+      "website": "https://gbosspartyrentalz.com/",
+      "booking": "Not listed.",
+      "serves": [
+        "waco"
+      ],
+      "serviceArea": "Waco and surrounding areas.",
+      "delivery": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "setup": "Not listed.",
+      "timeWindow": "Most listed bounce houses show the same price from 1 hour through per day. Chic Bouncer is listed at $500 for 1-5 hr and $600 for 6 hr through per day.",
+      "fees": "Delivery fees are calculated at checkout. Tax and deposit: Not listed.",
+      "publicPrices": "listed"
+    },
+    {
+      "id": "bounce-about-rentals",
+      "name": "Bounce About Rentals",
+      "website": "https://www.bounceaboutrentals.com/",
+      "booking": "Not listed.",
+      "serves": [
+        "waco"
+      ],
+      "serviceArea": "Serves Waco and surrounding areas. The site gives the distance as 20, 30, and 50 miles on different pages.",
+      "delivery": "Not listed. Delivery fee is not stated on the pages reviewed.",
+      "setup": "Not listed.",
+      "timeWindow": "12 hr.",
+      "fees": "Delivery fee, tax, and deposit are not stated on the pages reviewed.",
+      "publicPrices": "listed"
+    },
+    {
+      "id": "jumparty-inflatables",
+      "name": "JumParty Inflatables",
+      "website": "https://www.jumpartyinflatables.com/",
+      "booking": "$20 deposit to book online. Deposits are non-refundable except for bad weather.",
+      "serves": [
+        "waco"
+      ],
+      "serviceArea": "Waco and nearby towns.",
+      "delivery": "Set-up and pick-up in Waco and nearby towns. Call for delivery details.",
+      "setup": "Set-up and pick-up in Waco and nearby towns.",
+      "timeWindow": "12 hr. Saturday rentals only. Delivered before start time, picked up next day.",
+      "fees": "$20 deposit to book online. Deposits are non-refundable except for bad weather.",
+      "publicPrices": "listed"
+    },
+    {
+      "id": "lonestar-jumps",
+      "name": "Lonestar Jumps",
+      "website": "https://www.lonestarjumps.com/",
+      "booking": "Not listed.",
+      "serves": [
+        "waco"
+      ],
+      "serviceArea": "Waco and surrounding areas.",
+      "delivery": "Delivery, setup, and takedown offered in Waco and surrounding areas. No delivery fee is stated on the item pages reviewed.",
+      "setup": "Delivery, setup, and takedown offered in Waco and surrounding areas.",
+      "timeWindow": "Not listed. The rental window is not stated on the item page.",
+      "fees": "No delivery fee, tax, or deposit is stated on the item pages reviewed.",
+      "publicPrices": "listed"
+    },
+    {
+      "id": "sundance-events",
+      "name": "Sundance Events",
+      "website": "https://www.sundanceeventstx.com/",
+      "booking": "Not listed.",
+      "serves": [
+        "waco"
+      ],
+      "serviceArea": "Based in Arlington and delivers to Waco.",
+      "delivery": "Based in Arlington and delivers to Waco. Site says prices include setup and delivery, with possible extra fees for areas farther out.",
+      "setup": "Site says prices include setup and delivery.",
+      "timeWindow": "Not listed. The rental window is not stated on the Waco page.",
+      "fees": "Order minimum, amount not stated. Sales tax not included. Possible extra fees for areas farther out.",
+      "publicPrices": "listed"
     }
   ],
   "prices": [
@@ -564,7 +655,7 @@
       "feeNotes": "Free delivery in Bryan/College Station. Delivery fee charged for areas greater than 15 miles outside of BCS. Unit delivered cleaned and sanitized. Extension cord, blower, stakes, and tarp included.",
       "serviceArea": "both",
       "sourceUrl": "https://aggielandbouncers.com/rentals/slides-combos/mega-block-bounce-house-combo/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "unverified",
       "notes": "Price and size from the Slides & Combos category listing. The product URL returned 404 on 2026-11-19, so duration tiers could not be confirmed. Page not found on 2026-11-24. Listing price was rechecked 2026-12-16 and the product URL still returned 404."
     },
@@ -606,7 +697,7 @@
       "feeNotes": "Free delivery in Bryan/College Station. Delivery fee charged for areas greater than 15 miles outside of BCS. Unit delivered cleaned and sanitized. Extension cord, blower, stakes, and tarp included.",
       "serviceArea": "both",
       "sourceUrl": "https://aggielandbouncers.com/rentals/water-rides/the-og-slide/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "Listed as The OG Slide in the URL; on-page product name is The Double Drop. Described as a bump-style slide best suited for ages 8+."
     },
@@ -620,7 +711,7 @@
       "feeNotes": "Free delivery in Bryan/College Station. Delivery fee charged for areas greater than 15 miles outside of BCS. Unit delivered cleaned and sanitized. Extension cord, blower, stakes, and tarp included.",
       "serviceArea": "both",
       "sourceUrl": "https://aggielandbouncers.com/rentals/water-rides/the-og-slide/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -634,7 +725,7 @@
       "feeNotes": "Free delivery in Bryan/College Station. Delivery fee charged for areas greater than 15 miles outside of BCS. Unit delivered cleaned and sanitized. Extension cord, blower, stakes, and tarp included.",
       "serviceArea": "both",
       "sourceUrl": "https://aggielandbouncers.com/rentals/water-rides/the-og-slide/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -648,7 +739,7 @@
       "feeNotes": "Free delivery in Bryan/College Station. Delivery fee charged for areas greater than 15 miles outside of BCS. Unit delivered cleaned and sanitized. Extension cord, blower, stakes, and tarp included.",
       "serviceArea": "both",
       "sourceUrl": "https://aggielandbouncers.com/rentals/staffing/monitor/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "Staffing, not equipment. Product page also lists $400 for 4 hours, $500 for 5 hours, $800 for 8 hours, and $2400 per day."
     },
@@ -858,7 +949,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/water-slides-wet-and-dry/15ft-flipper-2/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -872,7 +963,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/water-slides-wet-and-dry/15-ft-fruit-roll-up/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -886,7 +977,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/all-inventory/15-ft-sunset-falls/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "Visible listing name is 15ft Island Falls; the product URL slug is 15-ft-sunset-falls. Size comes from the listing data attached to this card."
     },
@@ -900,7 +991,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/water-slides-wet-and-dry/15ft-sunset-falls-with-pool/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -914,7 +1005,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/all-inventory/15-ft-island-falls/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "Visible listing name is 15ft Twin Island Falls; the product URL slug is 15-ft-island-falls."
     },
@@ -928,7 +1019,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/water-slides-wet-and-dry/18ft-twin-blue-lagoon/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -942,7 +1033,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/water-slides-wet-and-dry/20ft-lava-lane/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -956,7 +1047,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/water-slides-wet-and-dry/20ft-palm-splash/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -970,7 +1061,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/water-slides-wet-and-dry/22ft-island-falls/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -984,7 +1075,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/water-slides-wet-and-dry/24ft-baja-falls-with-slip-n-slide/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1068,7 +1159,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/generators-and-heaters/3500-ultra-quiet-generator/",
-      "checkedDate": "2026-12-17",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1194,7 +1285,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/all-inventory/christmas-snow-globe/",
-      "checkedDate": "2026-12-18",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1250,7 +1341,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/staff/hosts/",
-      "checkedDate": "2026-12-18",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "Staffing, not equipment. Listing price 'from $80.00'."
     },
@@ -1264,7 +1355,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/all-inventory/large-event-generators-10-rentals/",
-      "checkedDate": "2026-12-18",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1306,7 +1397,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/all-inventory/patio-heater/",
-      "checkedDate": "2026-12-18",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1362,7 +1453,7 @@
       "feeNotes": "Professional delivery to College Station and surrounding areas; delivery fees calculated at checkout. FAQ: standard rental is usually for the day; overnight or multi-day available for an additional charge if the equipment is in a secure location. Rain reschedule free with 24-hour notice. Serves the greater Brazos Valley, including Franklin, Iola, Bryan, College Station, Navasota, Caldwell, Brenham, Hearne, Huntsville, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://missioninflatablesllc.com/rentals/interactive-fun-for-everyone/speaker-with-microphone-bluetooth/",
-      "checkedDate": "2026-12-18",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1544,7 +1635,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/22ft-double-lane-waterslide/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "On-page name is The Starburst; URL slug is 22ft-double-lane-waterslide. Rental $500 Wet/Dry. Described as a 21ft / 22ft double lane slide."
     },
@@ -1558,9 +1649,9 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/21ft-wavebender-waterslide/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
-      "notes": "Product page: Rental $400 (wet only)."
+      "notes": "Product page text says \"Rental $400 (wet only)\". The cart price on the same page shows $300. Ask the company which amount applies."
     },
     {
       "company": "Koozie's Premier Party Rentals",
@@ -1572,7 +1663,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/the-superman/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "Described as a 25ft Slip N Slide waterslide, the biggest in their fleet."
     },
@@ -1586,7 +1677,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/18ft-dolphin-waterslide-wet-dry/",
-      "checkedDate": "2026-12-19",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1600,7 +1691,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/18ft-lil-red-waterslide-wet-dry/",
-      "checkedDate": "2026-12-19",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1614,7 +1705,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/18ft-pirate-ship-waterslide-wet-dry/",
-      "checkedDate": "2026-12-19",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1698,7 +1789,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/foam-squares/",
-      "checkedDate": "2026-12-19",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1740,7 +1831,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/tarps/",
-      "checkedDate": "2026-12-19",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1754,7 +1845,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/generator/",
-      "checkedDate": "2026-12-19",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -1768,7 +1859,7 @@
       "feeNotes": "Company site says delivery, setup, and takedown are included, with no mileage fees to Waco, College Station, Bremond, Franklin, and the surrounding area. Homepage also lists Bryan. Rates may change seasonally. Military, first responder, and educator discounts mentioned. Sales tax not stated on item pages.",
       "serviceArea": "both",
       "sourceUrl": "https://kooziepartyrentals.com/product/sand-bags/",
-      "checkedDate": "2026-12-19",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "For indoor, concrete, or to replace stakes in a yard."
     },
@@ -2468,7 +2559,7 @@
       "feeNotes": "Site says they deliver, set up, and walk through equipment use. FAQ page on 2026-11-19 had no rental-window, deposit, or tax details. Sales tax and delivery fees were not stated on item pages. Site describes service to College Station, TX and surrounding areas. Bryan is not explicitly named on the pages reviewed.",
       "serviceArea": "both",
       "sourceUrl": "https://bcsbounce.com/items/15ft_sunrise_dry_slide/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": "Dry slide, not a water slide."
     },
@@ -2482,7 +2573,7 @@
       "feeNotes": "Site says they deliver, set up, and walk through equipment use. FAQ page on 2026-11-19 had no rental-window, deposit, or tax details. Sales tax and delivery fees were not stated on item pages. Site describes service to College Station, TX and surrounding areas. Bryan is not explicitly named on the pages reviewed.",
       "serviceArea": "both",
       "sourceUrl": "https://bcsbounce.com/items/16ft_double_volcano_dry_slide/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -2496,7 +2587,7 @@
       "feeNotes": "Site says they deliver, set up, and walk through equipment use. FAQ page on 2026-11-19 had no rental-window, deposit, or tax details. Sales tax and delivery fees were not stated on item pages. Site describes service to College Station, TX and surrounding areas. Bryan is not explicitly named on the pages reviewed.",
       "serviceArea": "both",
       "sourceUrl": "https://bcsbounce.com/items/16ft_marble_dry_slide/",
-      "checkedDate": "2026-12-16",
+      "checkedDate": "2026-12-27",
       "status": "priced",
       "notes": ""
     },
@@ -4473,6 +4564,384 @@
       "checkedDate": "2026-11-22",
       "status": "unverified",
       "notes": "Page would not load on 2026-11-22; price not confirmed"
+    },
+    {
+      "company": "Waco Bounce House Rentals",
+      "item": "Marble Castle",
+      "category": "bounce house",
+      "size": "15x15x14",
+      "price": 160,
+      "rentalWindow": "your event window, picked when you book (base rate)",
+      "feeNotes": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout. 30% deposit at booking. Taxes not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.wacobouncehouserentals.com/items/marble_castle/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Waco Bounce House Rentals",
+      "item": "Tropical Bounce House",
+      "category": "bounce house",
+      "size": "15x15x12",
+      "price": 160,
+      "rentalWindow": "your event window, picked when you book (base rate)",
+      "feeNotes": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout. 30% deposit at booking. Taxes not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.wacobouncehouserentals.com/items/tropical_bounce_house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Waco Bounce House Rentals",
+      "item": "Bluey Bounce House",
+      "category": "bounce house",
+      "size": "14x14x14",
+      "price": 160,
+      "rentalWindow": "your event window, picked when you book (base rate)",
+      "feeNotes": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout. 30% deposit at booking. Taxes not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.wacobouncehouserentals.com/items/bluey_bounce_house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Waco Bounce House Rentals",
+      "item": "Happy Birthday Bounce House",
+      "category": "bounce house",
+      "size": "14x14x14",
+      "price": 160,
+      "rentalWindow": "your event window, picked when you book (base rate)",
+      "feeNotes": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout. 30% deposit at booking. Taxes not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.wacobouncehouserentals.com/items/happy_birthday_bounce_house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Waco Bounce House Rentals",
+      "item": "Sports Bounce House",
+      "category": "bounce house",
+      "size": "14x14x14",
+      "price": 160,
+      "rentalWindow": "your event window, picked when you book (base rate)",
+      "feeNotes": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout. 30% deposit at booking. Taxes not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.wacobouncehouserentals.com/items/sports_bounce_house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Waco Bounce House Rentals",
+      "item": "Princess Bounce House",
+      "category": "bounce house",
+      "size": "14x14x12",
+      "price": 160,
+      "rentalWindow": "your event window, picked when you book (base rate)",
+      "feeNotes": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout. 30% deposit at booking. Taxes not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.wacobouncehouserentals.com/items/princess_bounce_house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Waco Bounce House Rentals",
+      "item": "XL Bounce House",
+      "category": "bounce house",
+      "size": "20x20x13",
+      "price": 235,
+      "rentalWindow": "your event window, picked when you book (base rate)",
+      "feeNotes": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout. 30% deposit at booking. Taxes not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.wacobouncehouserentals.com/items/xl_bounce_house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Waco Bounce House Rentals",
+      "item": "White Wedding Bounce House",
+      "category": "bounce house",
+      "size": "12x12x14",
+      "price": 345,
+      "rentalWindow": "your event window, picked when you book (base rate)",
+      "feeNotes": "Company site says delivery, setup, and takedown are included. Item pages say delivery outside the immediate Waco area is based on mileage and shown at checkout. 30% deposit at booking. Taxes not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.wacobouncehouserentals.com/items/white_wedding_bounce_house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "G Boss Party Rentalz",
+      "item": "Dino",
+      "category": "bounce house",
+      "size": "",
+      "price": 140,
+      "rentalWindow": "same price from 1 hour through per day",
+      "feeNotes": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://gbosspartyrentalz.com/rentals/bounce-houses/dino-%f0%9f%a6%96/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "G Boss Party Rentalz",
+      "item": "Classic 2.0 Bounce House",
+      "category": "bounce house",
+      "size": "14x14",
+      "price": 150,
+      "rentalWindow": "same price from 1 hour through per day",
+      "feeNotes": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://gbosspartyrentalz.com/rentals/bounce-houses/classic-2-0-bounce-house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "G Boss Party Rentalz",
+      "item": "Unicorn Bounce House",
+      "category": "bounce house",
+      "size": "13x13",
+      "price": 150,
+      "rentalWindow": "same price from 1 hour through per day",
+      "feeNotes": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://gbosspartyrentalz.com/rentals/bounce-houses/unicorn-bounce-house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "G Boss Party Rentalz",
+      "item": "Disney Princess Bounce House",
+      "category": "bounce house",
+      "size": "",
+      "price": 160,
+      "rentalWindow": "same price from 1 hour through per day",
+      "feeNotes": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://gbosspartyrentalz.com/rentals/bounce-houses/princess/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "G Boss Party Rentalz",
+      "item": "Babyshark Bounce House",
+      "category": "bounce house",
+      "size": "",
+      "price": 175,
+      "rentalWindow": "same price from 1 hour through per day",
+      "feeNotes": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://gbosspartyrentalz.com/rentals/bounce-houses/babyshark-bounce-house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "G Boss Party Rentalz",
+      "item": "Cocomelon Bounce House",
+      "category": "bounce house",
+      "size": "14x14",
+      "price": 175,
+      "rentalWindow": "same price from 1 hour through per day",
+      "feeNotes": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://gbosspartyrentalz.com/rentals/bounce-houses/cocomelon-bounce-house/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "G Boss Party Rentalz",
+      "item": "Chic Bouncer",
+      "category": "bounce house",
+      "size": "14x14",
+      "price": 500,
+      "rentalWindow": "1-5 hr",
+      "feeNotes": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://gbosspartyrentalz.com/rentals/bounce-houses/chic-bouncer/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": "White bounce house."
+    },
+    {
+      "company": "G Boss Party Rentalz",
+      "item": "Chic Bouncer",
+      "category": "bounce house",
+      "size": "14x14",
+      "price": 600,
+      "rentalWindow": "6 hr through per day",
+      "feeNotes": "Delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://gbosspartyrentalz.com/rentals/bounce-houses/chic-bouncer/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": "White bounce house."
+    },
+    {
+      "company": "Bounce About Rentals",
+      "item": "Palm Tree",
+      "category": "bounce house",
+      "size": "15x15x20",
+      "price": 100,
+      "rentalWindow": "12 hr",
+      "feeNotes": "Serves Waco and surrounding areas. The site gives the distance as 20, 30, and 50 miles on different pages. Delivery fee, tax, and deposit are not stated on the pages reviewed.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.bounceaboutrentals.com/service-page/palm-tree",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Bounce About Rentals",
+      "item": "Sports",
+      "category": "bounce house",
+      "size": "15x15x20",
+      "price": 100,
+      "rentalWindow": "12 hr",
+      "feeNotes": "Serves Waco and surrounding areas. The site gives the distance as 20, 30, and 50 miles on different pages. Delivery fee, tax, and deposit are not stated on the pages reviewed.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.bounceaboutrentals.com/service-page/sports",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Bounce About Rentals",
+      "item": "Amazing Man",
+      "category": "bounce house",
+      "size": "15x15x20",
+      "price": 170,
+      "rentalWindow": "12 hr",
+      "feeNotes": "Serves Waco and surrounding areas. The site gives the distance as 20, 30, and 50 miles on different pages. Delivery fee, tax, and deposit are not stated on the pages reviewed.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.bounceaboutrentals.com/service-page/amazing-man",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "JumParty Inflatables",
+      "item": "Dazzling Princess Castle",
+      "category": "bounce house",
+      "size": "16'4 x 15'4 x 16",
+      "price": 130,
+      "rentalWindow": "12 hr (Saturday rentals only; delivered before start time, picked up next day)",
+      "feeNotes": "Set-up and pick-up in Waco and nearby towns. Call for delivery details. $20 deposit to book online. Deposits are non-refundable except for bad weather.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.jumpartyinflatables.com/inventory",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "JumParty Inflatables",
+      "item": "Sports Bounce House",
+      "category": "bounce house",
+      "size": "16'4 x 15'4 x 16",
+      "price": 130,
+      "rentalWindow": "12 hr (Saturday rentals only; delivered before start time, picked up next day)",
+      "feeNotes": "Set-up and pick-up in Waco and nearby towns. Call for delivery details. $20 deposit to book online. Deposits are non-refundable except for bad weather.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.jumpartyinflatables.com/inventory",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Lonestar Jumps",
+      "item": "Blue/White Bounce House",
+      "category": "bounce house",
+      "size": "",
+      "price": 150,
+      "rentalWindow": "not stated on the item page",
+      "feeNotes": "Delivery, setup, and takedown offered in Waco and surrounding areas. No delivery fee, tax, or deposit is stated on the item pages reviewed.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.lonestarjumps.com/category/bounce-houses/18/blue-white-bounce-house",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Lonestar Jumps",
+      "item": "Fiesta Bouncer",
+      "category": "bounce house",
+      "size": "",
+      "price": 150,
+      "rentalWindow": "not stated on the item page",
+      "feeNotes": "Delivery, setup, and takedown offered in Waco and surrounding areas. No delivery fee, tax, or deposit is stated on the item pages reviewed.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.lonestarjumps.com/category/bounce-houses/3/fiesta-bouncer",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Sundance Events",
+      "item": "Marble Rush Bounce House",
+      "category": "bounce house",
+      "size": "",
+      "price": 175,
+      "rentalWindow": "not stated on the Waco page",
+      "feeNotes": "Based in Arlington and delivers to Waco with an order minimum (amount not stated). Site says prices include setup and delivery, with possible extra fees for areas farther out. Sales tax not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.sundanceeventstx.com/waco-bounce-house-rentals/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Sundance Events",
+      "item": "Justice League Licensed Bounce House",
+      "category": "bounce house",
+      "size": "",
+      "price": 175,
+      "rentalWindow": "not stated on the Waco page",
+      "feeNotes": "Based in Arlington and delivers to Waco with an order minimum (amount not stated). Site says prices include setup and delivery, with possible extra fees for areas farther out. Sales tax not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.sundanceeventstx.com/waco-bounce-house-rentals/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Sundance Events",
+      "item": "Dream Castle Bounce House",
+      "category": "bounce house",
+      "size": "",
+      "price": 175,
+      "rentalWindow": "not stated on the Waco page",
+      "feeNotes": "Based in Arlington and delivers to Waco with an order minimum (amount not stated). Site says prices include setup and delivery, with possible extra fees for areas farther out. Sales tax not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.sundanceeventstx.com/waco-bounce-house-rentals/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
+    },
+    {
+      "company": "Sundance Events",
+      "item": "Modular Castle Bounce House",
+      "category": "bounce house",
+      "size": "",
+      "price": 175,
+      "rentalWindow": "not stated on the Waco page",
+      "feeNotes": "Based in Arlington and delivers to Waco with an order minimum (amount not stated). Site says prices include setup and delivery, with possible extra fees for areas farther out. Sales tax not included.",
+      "serviceArea": "waco",
+      "sourceUrl": "https://www.sundanceeventstx.com/waco-bounce-house-rentals/",
+      "checkedDate": "2026-12-27",
+      "status": "priced",
+      "notes": ""
     }
   ]
 }

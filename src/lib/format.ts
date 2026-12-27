@@ -52,10 +52,12 @@ export function listed(value: string | null | undefined): string {
 
 export function servesLabel(serves: string[] | null | undefined): string {
   const list = serves ?? [];
-  const collegeStation = list.includes("college-station");
-  const bryan = list.includes("bryan");
-  if (collegeStation && bryan) return "College Station and Bryan";
-  if (collegeStation) return "College Station";
-  if (bryan) return "Bryan";
-  return "Not listed";
+  const names: string[] = [];
+  if (list.includes("college-station")) names.push("College Station");
+  if (list.includes("bryan")) names.push("Bryan");
+  if (list.includes("waco")) names.push("Waco");
+  if (names.length === 0) return "Not listed";
+  if (names.length === 1) return names[0];
+  if (names.length === 2) return `${names[0]} and ${names[1]}`;
+  return `${names.slice(0, -1).join(", ")}, and ${names[names.length - 1]}`;
 }

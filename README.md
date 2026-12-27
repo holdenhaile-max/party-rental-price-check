@@ -2,7 +2,7 @@
 
 Party rental prices, checked.
 
-A dated comparison of published party rental prices for College Station and Bryan, Texas. Every price comes from the company's own public page. Prices were checked Nov 22 to Dec 26, 2026. Each row keeps its own checked date. The site does not estimate a missing number.
+A dated comparison of published party rental prices for College Station, Bryan, and Waco, Texas. Every price comes from the company's own public page. Prices were checked Nov 22 to Dec 27, 2026. Each row keeps its own checked date. The site does not estimate a missing number.
 
 Live site: https://holdenhaile-max.github.io/party-rental-price-check/
 
@@ -11,6 +11,7 @@ Live site: https://holdenhaile-max.github.io/party-rental-price-check/
 - Home
 - Bounce house prices in College Station
 - Bounce house prices in Bryan
+- Bounce house prices in Waco
 - Cheapest backyard birthday bounce house
 - Water slide and wet inflatable prices
 - Combo bounce house rental prices
@@ -56,13 +57,13 @@ The site reads one file: `src/data/catalog.json`. The CSV snapshot lives at `dat
 ## Add a page
 
 1. Add an object to the `pages` array in `src/data/pages.mjs`.
-2. Set `kind` to `prices` and list `categories` (for example `["bounce house"]`). Set `city` to `college-station` or `bryan` when the page is for one city. Leave `city` off to include every company that has those categories. Set `companies` to a list of company names when the page should include only those companies. Set `items` to a list of exact item names when the page should include only those items. Set `status` to `priced` when unverified rows should stay off the page.
+2. Set `kind` to `prices` and list `categories` (for example `["bounce house"]`). Set `city` to `college-station`, `bryan`, or `waco` when the page is for one city. Leave `city` off to include companies that serve College Station or Bryan. Set `companies` to a list of company names when the page should include only those companies. Set `items` to a list of exact item names when the page should include only those items. Set `status` to `priced` when unverified rows should stay off the page.
 3. Write a plain `title`, `description`, `h1`, `lede`, and `faqs`. Set `nav` to a short label if it should appear in the header.
 4. The page is built from `src/pages/[slug].astro`. `PriceTable` renders the rows. You do not add a new table.
 5. Remove that topic from `comingSoon` in the same file once the page is real.
 6. Run `npm test` and `npm run build`.
 
-To add a company, add an object to `companies` in `src/data/catalog.json` with the same `name` string used on the price rows. `serves` controls the Bryan and College Station filters: `"college-station"`, `"bryan"`, or both. A company with no public prices uses `"publicPrices": "none"` or `"unavailable"` and appears in the checked-but-unpriced table.
+To add a company, add an object to `companies` in `src/data/catalog.json` with the same `name` string used on the price rows. `serves` controls the city filters: `"college-station"`, `"bryan"`, `"waco"`, or a combination. A company with no public prices uses `"publicPrices": "none"` or `"unavailable"` and appears in the checked-but-unpriced table.
 
 ## Deploy
 

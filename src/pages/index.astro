@@ -11,12 +11,12 @@ const homeFaqs = [
   {
     question: "Who is this for?",
     answer:
-      "Parents and party planners comparing published rental prices in College Station and Bryan.",
+      "Parents and party planners comparing published rental prices in College Station, Bryan, and Waco.",
   },
   {
     question: "Where do the numbers come from?",
     answer:
-      "Each company's own public website. Prices were checked Nov 22 to Dec 26, 2026. The day is on the row. Third-party price lists were not used. Nothing was estimated.",
+      "Each company's own public website. Prices were checked Nov 22 to Dec 27, 2026. The day is on the row. Third-party price lists were not used. Nothing was estimated.",
   },
   {
     question: "Where is the cheapest bounce house?",
@@ -32,7 +32,7 @@ const jsonLd = [
     name: "Party Rental Price Check",
     url: absoluteUrl("/"),
     description:
-      "Dated price comparison of party rental companies that publish prices for College Station and Bryan, Texas.",
+      "Dated price comparison of party rental companies that publish prices for College Station, Bryan, and Waco, Texas.",
     publisher: {
       "@type": "Organization",
       name: "Party Rental Price Check",
@@ -52,13 +52,13 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title="Party rental prices in College Station and Bryan"
-  description="Compare published bounce house, water slide, table, chair, and party rental prices in College Station and Bryan, Texas. Checked Nov 22 to Dec 26, 2026."
+  title="Party rental prices in College Station, Bryan, and Waco"
+  description="Compare published bounce house, water slide, table, chair, and party rental prices in College Station, Bryan, and Waco, Texas. Checked Nov 22 to Dec 27, 2026."
   jsonLd={jsonLd}
 >
   <section class="hero">
     <div>
-      <p class="eyebrow">College Station and Bryan</p>
+      <p class="eyebrow">College Station, Bryan, and Waco</p>
       <h1>Party rental prices, checked.</h1>
       <p class="lede">
         Compare bounce houses and water slides from local companies that post their own prices.
@@ -68,7 +68,7 @@ const jsonLd = [
     <aside class="notice">
       <p>
         <strong>{pricedRows.length} published prices</strong> from {pricedCompanies.size} companies,
-        checked Nov 22 to Dec 26, 2026. Each row shows its own day. A price can change after the day
+        checked Nov 22 to Dec 27, 2026. Each row shows its own day. A price can change after the day
         on that row. Call the company before you book.
       </p>
       <p class="small">
@@ -116,7 +116,7 @@ const jsonLd = [
   <div class="prose stack">
     <p>
       A price is listed only when that company's own page showed it on the checked day for that row.
-      Those days are Nov 22, Dec 16, Dec 17, Dec 18, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, and Dec 26, 2026. The row links the page. If the page did not show a
+      Those days are Nov 22, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, and Dec 27, 2026. The row links the page. If the page did not show a
       price, the row says Unverified and no number is filled in. If size or rental window was blank,
       the cell says Not listed.
     </p>
