@@ -5,7 +5,8 @@ import { buildCheapestBouncePage } from "../lib/cheapest-bounce.mjs";
 
 /**
  * Add a page by appending an object here.
- * `kind: "prices"` needs `categories` and an optional `city` (`college-station` or `bryan`).
+ * `kind: "prices"` needs `categories` and an optional `city` (`college-station`, `bryan`, or `waco`).
+ * Leave `city` off to include companies that serve College Station or Bryan.
  * Optional `companies` is a list of company names. When it is set, other companies are left off.
  * Optional `items` is a list of exact item names. When it is set, other items are left off.
  * Optional `status` (for example `"priced"`) keeps other statuses off the table.
@@ -94,6 +95,50 @@ export const pages = [
       },
     ],
   },
+  {
+    slug: "bounce-houses-waco",
+    kind: "prices",
+    nav: "Waco",
+    title: "Bounce house prices in Waco",
+    description:
+      "Bounce house rental prices in Waco, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 26 to Dec 27, 2026.",
+    eyebrow: "Waco",
+    h1: "Bounce house prices in Waco",
+    lede:
+      "Classic bounce houses only, with no attached slide. Each row is one published price and one rental window.",
+    tableCaption: "Bounce house prices in Waco",
+    categories: ["bounce house"],
+    city: "waco",
+    after:
+      "This table lists 29 published bounce house prices from 7 companies, from $100 to $600. A combo is a bounce house with a slide attached. Combos are not in this table. Size is Not listed when the company page did not list one. Koozie's Premier Party Rentals says there are no mileage fees to Waco, so its two bounce houses are on this page too.",
+    faqs: [
+      {
+        question: "What is the cheapest listed bounce house?",
+        answer:
+          "Bounce About Rentals lists Palm Tree and Sports at $100 for 12 hours. Size is 15x15x20 on those rows. Delivery fee, tax, and deposit are not stated on the pages reviewed.",
+      },
+      {
+        question: "Which prices include delivery?",
+        answer:
+          "Waco Bounce House Rentals says delivery, setup, and takedown are included. Delivery outside the immediate Waco area is based on mileage and shown at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included, with no mileage fees to Waco. Sundance Events says prices include setup and delivery, with possible extra fees for areas farther out. G Boss Party Rentalz calculates delivery fees at checkout. JumParty Inflatables lists set-up and pick-up in Waco and nearby towns, and says to call for delivery details. Lonestar Jumps offers delivery, setup, and takedown. No delivery fee is stated on the Lonestar item pages reviewed. Bounce About Rentals does not state a delivery fee on the pages reviewed.",
+      },
+      {
+        question: "Does JumParty rent on days other than Saturday?",
+        answer:
+          "JumParty Inflatables lists Saturday rentals only. The window is 12 hours. The unit is delivered before start time and picked up the next day.",
+      },
+      {
+        question: "Where is Sundance Events based?",
+        answer:
+          "Sundance Events is based in Arlington and delivers to Waco with an order minimum. The amount of that minimum is not stated. Sales tax is not included.",
+      },
+      {
+        question: "Does this page list every Waco Bounce House Rentals bounce house?",
+        answer:
+          "No. Waco Bounce House Rentals lists 31 bounce houses on its category page, 28 of them at $160. This page shows a selection of 8.",
+      },
+    ],
+  },
   buildCheapestBouncePage(catalog),
   {
     slug: "water-slides",
@@ -101,7 +146,7 @@ export const pages = [
     nav: "Water slides",
     title: "Water slide and wet inflatable prices",
     description:
-      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 16 to Dec 26, 2026.",
+      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 20 to Dec 27, 2026.",
     eyebrow: "Water slides",
     h1: "Water slide and wet inflatable prices",
     lede:
@@ -574,7 +619,7 @@ export const pages = [
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 26, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 27, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:
