@@ -93,8 +93,113 @@ test("Waco bounce house page lists 29 rows from 7 companies", () => {
   assert.equal(/Aggie/i.test(blob), false);
 });
 
+test("Waco water slide page lists 63 rows from 5 companies", () => {
+  const page = pages.find((entry) => entry.slug === "water-slides-waco");
+  assert.ok(page);
+  assert.equal(page.kind, "prices");
+  assert.equal(page.city, "waco");
+  assert.equal(page.title, "Water slide prices in Waco");
+  assert.equal(page.h1, "Water slide prices in Waco");
+  assert.deepEqual(page.categories, ["water slide"]);
+  assert.deepEqual(page.companies, [
+    "Waco Bounce House Rentals",
+    "Bounce About Rentals",
+    "JumParty Inflatables",
+    "Lonestar Jumps",
+    "G Boss Party Rentalz",
+  ]);
+  assert.equal(page.status, "priced");
+  assert.ok(page.lede);
+  assert.ok(page.after);
+  assert.ok(Array.isArray(page.faqs) && page.faqs.length >= 4);
+
+  const bounce = pages.find((entry) => entry.slug === "bounce-houses-waco");
+  const water = pages.find((entry) => entry.slug === "water-slides");
+  const bounceIndex = pages.findIndex((entry) => entry.slug === "bounce-houses-waco");
+  const waterWacoIndex = pages.findIndex((entry) => entry.slug === "water-slides-waco");
+  assert.equal(waterWacoIndex, bounceIndex + 1);
+  assert.equal(bounce.after.includes("Water slide prices in Waco"), true);
+  assert.equal(bounce.faqs.some((faq) => faq.href === "/water-slides-waco"), true);
+  assert.equal(water.after.includes("Water slide prices in Waco"), true);
+  assert.equal(water.faqs.some((faq) => faq.href === "/water-slides-waco"), true);
+  assert.equal(page.faqs.some((faq) => faq.href === "/bounce-houses-waco"), true);
+
+  const cityOnly = filterPrices(catalog.prices, catalog.companies, {
+    categories: ["water slide"],
+    city: "waco",
+    status: "priced",
+  });
+  assert.equal(cityOnly.some((row) => row.company === "Koozie's Premier Party Rentals"), true);
+  const koozie = catalog.companies.find((company) => company.name === "Koozie's Premier Party Rentals");
+  assert.equal(koozie.serves.includes("waco"), true);
+  assert.match(koozie.serviceArea, /Waco/);
+
+  const rows = rowsFor(page);
+  assert.equal(rows.length, 63);
+  assert.equal(new Set(rows.map((row) => row.company)).size, 5);
+  assert.equal(Math.min(...rows.map((row) => row.price)), 150);
+  assert.equal(Math.max(...rows.map((row) => row.price)), 1095);
+  assert.equal(rows.every((row) => row.category === "water slide" && row.status === "priced"), true);
+  assert.equal(rows.every((row) => row.checkedDate === "2026-12-28"), true);
+  assert.equal(rows.some((row) => row.company === "Koozie's Premier Party Rentals"), false);
+  assert.equal(
+    rows.some(
+      (row) =>
+        row.company === "Lonestar Jumps" &&
+        row.item === "Single Lane Rainbow Slip n Splash" &&
+        row.price === 150,
+    ),
+    true,
+  );
+  assert.equal(
+    rows.filter(
+      (row) =>
+        row.company === "Waco Bounce House Rentals" &&
+        (row.item === "12ft Lego Junior Wet/Dry Slide" || row.item === "12ft Tropical Junior Slide") &&
+        row.price === 240,
+    ).length,
+    2,
+  );
+
+  const blob = [
+    page.title,
+    page.description,
+    page.h1,
+    page.lede,
+    page.after,
+    ...page.faqs.flatMap((faq) => [faq.question, faq.answer]),
+  ].join("\n");
+  for (const phrase of [
+    "Single Lane Rainbow Slip n Splash",
+    "$150",
+    "slip and slide",
+    "rental window is not stated",
+    "12ft Lego Junior Wet/Dry Slide",
+    "12ft Tropical Junior Slide",
+    "$240",
+    "Saturday",
+    "JumParty",
+    "Babyshark Waterslide",
+    "$300",
+    "Wet Option",
+    "from $50",
+    "from prices",
+    "shows $0",
+    "$3,749",
+    "left off",
+  ]) {
+    assert.equal(blob.includes(phrase), true, phrase);
+  }
+  assert.equal(blob.includes("\u2014"), false);
+  assert.equal(blob.includes("\u2013"), false);
+  assert.equal(/Aggie/i.test(blob), false);
+  assert.equal(/error/i.test(blob), false);
+});
+
 test("Waco-only companies stay off College Station and Bryan pages", () => {
-  const collegeStationBryanPages = pages.filter((page) => page.slug !== "bounce-houses-waco");
+  const collegeStationBryanPages = pages.filter(
+    (page) => page.slug !== "bounce-houses-waco" && page.slug !== "water-slides-waco",
+  );
   for (const page of collegeStationBryanPages) {
     if (page.kind !== "prices") continue;
     const rows = rowsFor(page);

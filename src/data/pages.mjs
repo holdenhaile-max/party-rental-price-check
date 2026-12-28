@@ -24,7 +24,7 @@ export const pages = [
     nav: "College Station",
     title: "Bounce house prices in College Station",
     description:
-      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 22 to Dec 26, 2026.",
+      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 23 to Dec 28, 2026.",
     eyebrow: "College Station",
     h1: "Bounce house prices in College Station",
     lede:
@@ -65,7 +65,7 @@ export const pages = [
     nav: "Bryan",
     title: "Bounce house prices in Bryan",
     description:
-      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 22 to Dec 26, 2026.",
+      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 23 to Dec 28, 2026.",
     eyebrow: "Bryan",
     h1: "Bounce house prices in Bryan",
     lede:
@@ -110,7 +110,7 @@ export const pages = [
     categories: ["bounce house"],
     city: "waco",
     after:
-      "This table lists 29 published bounce house prices from 7 companies, from $100 to $600. A combo is a bounce house with a slide attached. Combos are not in this table. Size is Not listed when the company page did not list one. Koozie's Premier Party Rentals says there are no mileage fees to Waco, so its two bounce houses are on this page too.",
+      "This table lists 29 published bounce house prices from 7 companies, from $100 to $600. A combo is a bounce house with a slide attached. Combos are not in this table. Size is Not listed when the company page did not list one. Koozie's Premier Party Rentals says there are no mileage fees to Waco, so its two bounce houses are on this page too. Water slide prices in Waco have their own page.",
     faqs: [
       {
         question: "What is the cheapest listed bounce house?",
@@ -137,6 +137,77 @@ export const pages = [
         answer:
           "No. Waco Bounce House Rentals lists 31 bounce houses on its category page, 28 of them at $160. This page shows a selection of 8.",
       },
+      {
+        question: "Where are Waco water slide prices?",
+        answer:
+          "Water slide prices in Waco are on their own page. This page is bounce houses only.",
+        href: "/water-slides-waco",
+        linkLabel: "Water slide prices in Waco",
+      },
+    ],
+  },
+  {
+    slug: "water-slides-waco",
+    kind: "prices",
+    nav: "Waco slides",
+    title: "Water slide prices in Waco",
+    description:
+      "Water slide rental prices in Waco, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 28, 2026.",
+    eyebrow: "Waco",
+    h1: "Water slide prices in Waco",
+    lede:
+      "Water slides with a published price from companies that serve Waco. Each row is one published price and one rental window.",
+    tableCaption: "Water slide prices in Waco",
+    categories: ["water slide"],
+    city: "waco",
+    companies: [
+      "Waco Bounce House Rentals",
+      "Bounce About Rentals",
+      "JumParty Inflatables",
+      "Lonestar Jumps",
+      "G Boss Party Rentalz",
+    ],
+    status: "priced",
+    after:
+      "This table lists 63 published water slide prices from 5 companies, from $150 to $1,095. Size is Not listed when the company page did not list one. Two Waco Bounce House Rentals listings were left off: one shows $0, and one 45 ft combo shows $3,749. Bounce house prices in Waco have their own page.",
+    faqs: [
+      {
+        question: "What is the cheapest listed water slide?",
+        answer:
+          "Lonestar Jumps lists Single Lane Rainbow Slip n Splash at $150. It is a slip and slide. The rental window is not stated on the item page. Delivery, setup, and takedown are offered in Waco and surrounding areas. No delivery fee, tax, or deposit is stated on the item pages reviewed.",
+      },
+      {
+        question: "What are the lowest-priced standing slides?",
+        answer:
+          "The lowest-priced standing slides are the two 12ft junior slides at Waco Bounce House Rentals, each $240. Those are 12ft Lego Junior Wet/Dry Slide and 12ft Tropical Junior Slide. The company site says delivery, setup, and takedown are included. The rental window is your event window, picked when you book.",
+      },
+      {
+        question: "Which prices include delivery?",
+        answer:
+          "Waco Bounce House Rentals says delivery, setup, and takedown are included. Delivery outside the immediate Waco area is based on mileage and shown at checkout. A 30% deposit is due at booking. Taxes are not included. Bounce About Rentals serves Waco and surrounding areas. The site gives the distance as 20, 30, and 50 miles on different pages. Delivery fee, tax, and deposit are not stated on the pages reviewed. JumParty Inflatables lists set-up and pick-up in Waco and nearby towns, and says to call for delivery details. A $20 deposit books online. Deposits are non-refundable except for bad weather. Lonestar Jumps offers delivery, setup, and takedown in Waco and surrounding areas. No delivery fee, tax, or deposit is stated on the item pages reviewed. G Boss Party Rentalz delivers to Waco and surrounding areas. Delivery fees are calculated at checkout.",
+      },
+      {
+        question: "Does JumParty rent on days other than Saturday?",
+        answer:
+          "JumParty Inflatables lists Saturday rentals only. The window is 12 hours. The unit is delivered before start time and picked up the next day.",
+      },
+      {
+        question: "What does G Boss Party Rentalz list for Babyshark Waterslide?",
+        answer:
+          "G Boss Party Rentalz lists Babyshark Waterslide at $300. The same price is listed from 1 hour through per day. The company's water rides page also lists a Wet Option from $50. The page does not say whether it is added to this price. Ask before you book.",
+      },
+      {
+        question: "Are Bounce About Rentals prices a final amount?",
+        answer:
+          "Bounce About Rentals lists these water slide prices as from prices. The rental window is 12 hours. Delivery fee, tax, and deposit are not stated on the pages reviewed.",
+      },
+      {
+        question: "Where are Waco bounce house prices?",
+        answer:
+          "Bounce house prices in Waco are on their own page. This page is water slides only.",
+        href: "/bounce-houses-waco",
+        linkLabel: "Bounce house prices in Waco",
+      },
     ],
   },
   buildCheapestBouncePage(catalog),
@@ -146,7 +217,7 @@ export const pages = [
     nav: "Water slides",
     title: "Water slide and wet inflatable prices",
     description:
-      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 20 to Dec 27, 2026.",
+      "Water slide and wet inflatable rental prices for College Station and Bryan from each company's own website. Checked Dec 24 to Dec 28, 2026.",
     eyebrow: "Water slides",
     h1: "Water slide and wet inflatable prices",
     lede:
@@ -154,7 +225,7 @@ export const pages = [
     tableCaption: "Water slide and wet inflatable prices",
     categories: ["water slide", "wet inflatable"],
     after:
-      "Most companies in this table name both College Station and Bryan. Bounce House Rentals BCS LLC names College Station and surrounding areas and does not name Bryan. Their delivery note is on the row.",
+      "Most companies in this table name both College Station and Bryan. Bounce House Rentals BCS LLC names College Station and surrounding areas and does not name Bryan. Their delivery note is on the row. Water slide prices in Waco have their own page.",
     faqs: [
       {
         question: "Are combo units in this table?",
@@ -172,6 +243,13 @@ export const pages = [
         question: "Why does the same slide appear more than once?",
         answer:
           "Some companies publish a price for each length of time. Each length is its own row. Sort by price, then check the rental window.",
+      },
+      {
+        question: "Where are Waco water slide prices?",
+        answer:
+          "Water slide prices in Waco are on their own page. This page is for College Station and Bryan.",
+        href: "/water-slides-waco",
+        linkLabel: "Water slide prices in Waco",
       },
     ],
   },
@@ -367,7 +445,7 @@ export const pages = [
     nav: "Concessions",
     title: "Snow cone, popcorn, and cotton candy machine rental prices",
     description:
-      "Snow cone, popcorn, and cotton candy machine rental prices for College Station and Bryan from each company's own website. Checked Dec 22 to Dec 23, 2026.",
+      "Snow cone, popcorn, and cotton candy machine rental prices for College Station and Bryan from each company's own website. Checked Dec 23 to Dec 28, 2026.",
     eyebrow: "Concessions",
     h1: "Snow cone, popcorn, and cotton candy machine rental prices",
     lede:
@@ -386,7 +464,7 @@ export const pages = [
     ],
     status: "priced",
     after:
-      "Koozie's Premier Party Rentals lists a Snow Cone Machine at $50 without attendant, a Popcorn Machine at $50, and a Cotton Candy Machine at $100 with a trained attendant and flavors. Bounce House Rentals BCS LLC lists a Sno Cone Machine at $75 and a three day snow cone rental at $150. Jump Around BCS lists a Sno Cone Machine at $85 for 4 hours. Freedom Fun USA lists popcorn, cotton candy, and snow cone machines at $99 DIY or $150 drop-off. Mission Inflatables lists Sno Cone, Popcorn machine, and Cotton Candy Machine at $149, and a Birthday Cotton Candy Maker at $179. Mission includes supplies for 50 servings of cotton candy or popcorn, and syrup and cups for 50 snow cones. Ice is not included. Freedom Fun includes thirty 1 oz popcorn servings and bags, sugar floss for 60 servings plus cones, and one bottle of syrup and 60 paper cups. Ice is not included. The Bounce House Rentals BCS LLC and Jump Around BCS item pages do not state supplies. Freedom Fun DIY means you pick it up and return it the next day. Drop-off means they deliver, set up, and pick up the next day. Mileage fees may apply. Mission's delivery fee is calculated at checkout. Koozie's says delivery, setup, and takedown are included. Jump Around BCS includes setup. Delivery is extra: $15 inside Bryan and College Station city limits. Those prices exclude 8.25% sales tax. Freedom Frosty is a snow machine, not a food concession, so it is not in this table. Most rows were checked on Dec 22, 2026. The Jump Around BCS Sno Cone Machine row was checked on Dec 23, 2026.",
+      "Koozie's Premier Party Rentals lists a Snow Cone Machine at $50 without attendant, a Popcorn Machine at $50, and a Cotton Candy Machine at $100 with a trained attendant and flavors. Bounce House Rentals BCS LLC lists a Sno Cone Machine at $75 and a three day snow cone rental at $150. Jump Around BCS lists a Sno Cone Machine at $85 for 4 hours. Freedom Fun USA lists popcorn, cotton candy, and snow cone machines at $99 DIY or $150 drop-off. Mission Inflatables lists Sno Cone, Popcorn machine, and Cotton Candy Machine at $149, and a Birthday Cotton Candy Maker at $179. Mission includes supplies for 50 servings of cotton candy or popcorn, and syrup and cups for 50 snow cones. Ice is not included. Freedom Fun includes thirty 1 oz popcorn servings and bags, sugar floss for 60 servings plus cones, and one bottle of syrup and 60 paper cups. Ice is not included. The Bounce House Rentals BCS LLC and Jump Around BCS item pages do not state supplies. Freedom Fun DIY means you pick it up and return it the next day. Drop-off means they deliver, set up, and pick up the next day. Mileage fees may apply. Mission's delivery fee is calculated at checkout. Koozie's says delivery, setup, and takedown are included. Jump Around BCS includes setup. Delivery is extra: $15 inside Bryan and College Station city limits. Those prices exclude 8.25% sales tax. Freedom Frosty is a snow machine, not a food concession, so it is not in this table. Most rows were checked on Dec 28, 2026. The Jump Around BCS Sno Cone Machine row was checked on Dec 23, 2026.",
     faqs: [
       {
         question: "What is the cheapest snow cone machine?",
@@ -411,7 +489,7 @@ export const pages = [
       {
         question: "When were these prices checked?",
         answer:
-          "Most rows on this page were checked on Dec 22, 2026. The Jump Around BCS Sno Cone Machine row was checked on Dec 23, 2026. The source link on the row is the company page.",
+          "Most rows on this page were checked on Dec 28, 2026. The Jump Around BCS Sno Cone Machine row was checked on Dec 23, 2026. The source link on the row is the company page.",
       },
     ],
   },
@@ -619,7 +697,7 @@ export const pages = [
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 27, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 28, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:

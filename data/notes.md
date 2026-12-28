@@ -358,6 +358,31 @@ Koozie's Premier Party Rentals 21ft Wavebender Waterslide stays at $400. The pro
 
 BCS Party Rentals still did not load on 2026-12-27, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-28 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-28:
+
+- Mission Inflatables: Birthday Cotton Candy Maker ($179), Cotton Candy Machine ($149), Popcorn machine ($149), Sno Cone ($149)
+- Koozie's Premier Party Rentals: Snow Cone Machine ($50), Popcorn Machine ($50), Cotton Candy Machine ($100)
+- Bounce House Rentals BCS LLC: 16ft Unicorn Dry Slide ($190), 18ft Double Dry Purple Crush Slide ($260), Generator ($85), Motor ($25), Sno Cone Machine ($75), Sno Cone Machine Three Day ($150), 24 passenger Electric Train ($300)
+- Freedom Fun USA (College Station / Brenham): Freedom Bounce House ($199), Bounce House + Nerf Laser Blasters ($279), Combo + Nerf Laser Blasters ($449), Bounce House + Hoverball ($379), Combo + Hoverball ($529), Popcorn Machine ($150 drop-off and $99 DIY), Cotton Candy Machine ($150 drop-off and $99 DIY), Snow Cone Machine ($150 drop-off and $99 DIY)
+
+25 rows were reread. No prices changed.
+
+Jump Around BCS Toddler Play Zone Dry stayed unverified with a blank price. The item page returned 404 on 2026-12-28, and the item is not in the company's rentals list or sitemap. `checked_date` was set to 2026-12-28. The notes were updated. No public price was captured.
+
+Seven Jump Around BCS rows stayed unverified with a blank price. Those item pages still returned 404. `checked_date` was set to 2026-12-28: 16' Tentacle Wave Waterslide, 21' Titanium Waterslide, 37ft Waterslide with Slip n Slide, 16ft Unicorn Water Slide, Slip and slide, 22ft Tropical slide with slip and slide, and Sno Cone Machine Three Day.
+
+On 2026-12-28, 63 water slide rows were added from five Waco companies, read from each company's own public pages:
+
+- Waco Bounce House Rentals: 45 water slides, from 12ft Lego Junior Wet/Dry Slide and 12ft Tropical Junior Slide at $240 to 32ft Pirate Dual Lane Water Slide at $1095. Two listings were left off: one shows $0, and one 45 ft combo shows $3,749.
+- Bounce About Rentals: Ocean Vibes, The Jungle Slide, Big Red, and Volcano at $260, Rainbow Double Slide at $280, and Toxic Double Slide at $300. These are from prices for 12 hours.
+- JumParty Inflatables: 15ft Fiesta Fire Water Slide ($250), 15ft Tropical Wave Water Slide ($250), 15ft Summer Water Slide ($275), 16ft Red Wave Hybrid Water Slide ($350), 18ft Tiki Shot Hybrid Water Slide ($375), 21ft Paradise Water Slide ($425). Saturday rentals only.
+- Lonestar Jumps: Single Lane Rainbow Slip n Splash ($150), Blue Paradise 20ft Slide ($350), Tropical Wave 21ft Slide ($350), 20ft Red Surge Dual Lane Waterslide ($400), 27ft Teal Rippling Rush Dual Lane Slip N Slide ($699). The rental window is not stated on the item page.
+- G Boss Party Rentalz: Babyshark Waterslide ($300). The water rides page also lists a Wet Option from $50. The page does not say whether it is added to this price.
+
+Koozie's Premier Party Rentals names Waco and already has water slide rows on the College Station and Bryan water slide page. Those Koozie's rows are not on the Waco water slide page. The Waco water slide page lists the 63 new rows from the five companies above.
+
+BCS Party Rentals still did not load on 2026-12-28, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 On 2026-12-27, 27 bounce house rows were added from six Waco companies, read from each company's own public pages:
 
 - Waco Bounce House Rentals: Marble Castle ($160), Tropical Bounce House ($160), Bluey Bounce House ($160), Happy Birthday Bounce House ($160), Sports Bounce House ($160), Princess Bounce House ($160), XL Bounce House ($235), White Wedding Bounce House ($345). The category page lists 31 bounce houses, 28 of them at $160. This site shows a selection of 8.
@@ -417,7 +442,7 @@ Booking platform: Event Rental Systems (order-by-date / cart). Item image paths 
 
 Service area: Bryan and College Station city limits, and farther by drive time. No delivery farther than about 25 minutes from town.
 
-Blocked / unpriced: Toddler Play Zone Dry had no price on the category page; the item page loaded with $0.00 and no header, so it is unverified. On 2026-12-26 the item page returned 404, and the item is absent from the rentals list and sitemap. The row stays unverified with a blank price. A 16ft Unicorn Water Slide, Slip and slide, and 22ft Tropical slide with slip and slide were priced on item pages even when they were missing from (or incomplete on) a category grid.
+Blocked / unpriced: Toddler Play Zone Dry had no price on the category page; the item page loaded with $0.00 and no header, so it is unverified. On 2026-12-28 the item page returned 404, and the item is not in the company's rentals list or sitemap. The row stays unverified with a blank price. A 16ft Unicorn Water Slide, Slip and slide, and 22ft Tropical slide with slip and slide were priced on item pages even when they were missing from (or incomplete on) a category grid.
 
 ## Freedom Fun USA, College Station / Brenham (freedomfunusa.com)
 

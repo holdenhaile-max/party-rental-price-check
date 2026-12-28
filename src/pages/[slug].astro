@@ -100,11 +100,29 @@ const jsonLd = [
     )
   }
   {
-    page.kind === "prices" && page.city === "waco" && (
+    page.kind === "prices" && page.city === "waco" && page.slug === "bounce-houses-waco" && (
       <p class="prose">
+        <a href={href("/water-slides-waco")}>Water slide prices in Waco</a>
+        {" · "}
         <a href={href("/bounce-houses-college-station")}>Bounce house prices in College Station</a>
         {" · "}
         <a href={href("/bounce-houses-bryan")}>Bounce house prices in Bryan</a>
+      </p>
+    )
+  }
+  {
+    page.kind === "prices" && page.slug === "water-slides-waco" && (
+      <p class="prose">
+        <a href={href("/bounce-houses-waco")}>Bounce house prices in Waco</a>
+        {" · "}
+        <a href={href("/water-slides")}>Water slides and wet inflatables</a>
+      </p>
+    )
+  }
+  {
+    page.kind === "prices" && page.slug === "water-slides" && (
+      <p class="prose">
+        <a href={href("/water-slides-waco")}>Water slide prices in Waco</a>
       </p>
     )
   }

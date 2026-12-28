@@ -4,7 +4,7 @@ import { pages } from "../data/pages.mjs";
 
 const path = sitePath(Astro.url.pathname);
 const links = [
-  ...pages.map((page) => ({ href: `/${page.slug}`, label: page.nav })),
+  ...pages.filter((page) => page.nav).map((page) => ({ href: `/${page.slug}`, label: page.nav })),
   { href: "/about", label: "About" },
 ];
 
