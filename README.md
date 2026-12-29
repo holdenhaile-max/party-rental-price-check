@@ -2,7 +2,7 @@
 
 Party rental prices, checked.
 
-A dated comparison of published party rental prices for College Station, Bryan, and Waco, Texas. Every price comes from the company's own public page. Prices were checked Nov 22 to Dec 28, 2026. Each row keeps its own checked date. The site does not estimate a missing number.
+A dated comparison of published party rental prices for College Station, Bryan, and Waco, Texas. Every price comes from the company's own public page. Prices were checked Nov 22 to Dec 29, 2026. Each row keeps its own checked date. The site does not estimate a missing number.
 
 Live site: https://holdenhaile-max.github.io/party-rental-price-check/
 

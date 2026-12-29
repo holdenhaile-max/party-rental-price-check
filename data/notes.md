@@ -383,6 +383,17 @@ Koozie's Premier Party Rentals names Waco and already has water slide rows on th
 
 BCS Party Rentals still did not load on 2026-12-28, so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-29 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-29:
+
+- Bounce House Rentals BCS LLC: 37ft Dry Obstacle Course ($250), 73ft Purple Crush Dry Obstacle Course ($450), Dry 47 Rocky Tsunami Obstacle course ($300). Each item page still shows that amount.
+- Freedom Fun USA (College Station / Brenham): Seasonal Bounce House ($199 starting at), Freedom Extreme Obstacle Course ($549 drop-off flat rate), Human Snow Globe ($799 drop-off 4 hours), 16' Projecto Screen ($349 for 2.5 hours concierge, $349 drop-off, and $249 DIY), 18' Backyard Screen ($399 for 2.5 hours concierge, $399 drop-off flat rate, and $299 DIY flat rate), 25' Gold Series Screen ($499 for 2.5 hours concierge, $499 drop-off, and $399 DIY), 32' Blockbuster Screen ($999 for 2.5 hours concierge), and Skyline Screen ($2099 for 2.5 hours concierge). Each price was read on the College Station / Brenham category page named on the row.
+
+17 rows were reread. No prices changed.
+
+Bounce House Rentals BCS LLC Toddler Play Zone Dry became unverified. The item page returned 404 on 2026-12-29, the item is not in the company's sitemap, and the name Toddler / Play Zone was not on the homepage or category pages. The price was left blank. Previous value was $200, dated 2026-12-22. The notes on that row were updated. No public price was captured.
+
+BCS Party Rentals still did not load on 2026-12-29 (HTTPS TLS alert, HTTP 404), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 On 2026-12-27, 27 bounce house rows were added from six Waco companies, read from each company's own public pages:
 
 - Waco Bounce House Rentals: Marble Castle ($160), Tropical Bounce House ($160), Bluey Bounce House ($160), Happy Birthday Bounce House ($160), Sports Bounce House ($160), Princess Bounce House ($160), XL Bounce House ($235), White Wedding Bounce House ($345). The category page lists 31 bounce houses, 28 of them at $160. This site shows a selection of 8.
