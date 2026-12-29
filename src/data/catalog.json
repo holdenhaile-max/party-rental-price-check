@@ -1,6 +1,6 @@
 {
-  "checkedDate": "2026-12-28",
-  "checkedLabel": "Checked Nov 22 to Dec 28, 2026",
+  "checkedDate": "2026-12-29",
+  "checkedLabel": "Checked Nov 22 to Dec 29, 2026",
   "companies": [
     {
       "id": "the-backyard-jump",
@@ -2629,7 +2629,7 @@
       "feeNotes": "Site says they deliver, set up, and walk through equipment use. FAQ page on 2026-11-19 had no rental-window, deposit, or tax details. Sales tax and delivery fees were not stated on item pages. Site describes service to College Station, TX and surrounding areas. Bryan is not explicitly named on the pages reviewed.",
       "serviceArea": "both",
       "sourceUrl": "https://bcsbounce.com/items/37ft_dry_obstacle_course/",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -2643,7 +2643,7 @@
       "feeNotes": "Site says they deliver, set up, and walk through equipment use. FAQ page on 2026-11-19 had no rental-window, deposit, or tax details. Sales tax and delivery fees were not stated on item pages. Site describes service to College Station, TX and surrounding areas. Bryan is not explicitly named on the pages reviewed.",
       "serviceArea": "both",
       "sourceUrl": "https://bcsbounce.com/items/73ft_purple_crush_dry_obstacle_course/",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -2657,7 +2657,7 @@
       "feeNotes": "Site says they deliver, set up, and walk through equipment use. FAQ page on 2026-11-19 had no rental-window, deposit, or tax details. Sales tax and delivery fees were not stated on item pages. Site describes service to College Station, TX and surrounding areas. Bryan is not explicitly named on the pages reviewed.",
       "serviceArea": "both",
       "sourceUrl": "https://bcsbounce.com/items/dry_47_rocky_tsunami_obstacle_course/",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -2834,14 +2834,14 @@
       "item": "Toddler Play Zone Dry",
       "category": "other",
       "size": "L 17'6\" x W 17' x H 9'2\" (setup L 20' x W 20' x H 10')",
-      "price": 200,
+      "price": null,
       "rentalWindow": "not stated on the public item or FAQ pages",
       "feeNotes": "Site says they deliver, set up, and walk through equipment use. FAQ page on 2026-11-19 had no rental-window, deposit, or tax details. Sales tax and delivery fees were not stated on item pages. Site describes service to College Station, TX and surrounding areas. Bryan is not explicitly named on the pages reviewed.",
       "serviceArea": "both",
       "sourceUrl": "https://bcsbounce.com/items/toddler_play_zone_dry/",
-      "checkedDate": "2026-12-22",
-      "status": "priced",
-      "notes": "Described as a Build and Play Lego inflatable for toddlers and juniors, with a combo slide playground."
+      "checkedDate": "2026-12-29",
+      "status": "unverified",
+      "notes": "Item page returned 404 on 2026-12-29 and the item is not in the company's sitemap. No public price was captured."
     },
     {
       "company": "Bounce House Rentals BCS LLC",
@@ -2979,7 +2979,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/bounce-house-and-combos-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": "Same lineup with a free seasonal banner (Halloween, Thanksgiving, or Christmas)."
     },
@@ -3259,7 +3259,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/obstacle-courses-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3273,7 +3273,7 @@
       "feeNotes": "Concierge/hosted price as listed; staff stay and run the activity for the stated window. Mileage fees may apply; final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3287,7 +3287,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3301,7 +3301,7 @@
       "feeNotes": "DIY price is customer pickup/return as listed on the College Station category page. Mileage does not apply to DIY. Final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3315,7 +3315,7 @@
       "feeNotes": "Concierge/hosted price as listed; staff stay and run the activity for the stated window. Mileage fees may apply; final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3329,7 +3329,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3343,7 +3343,7 @@
       "feeNotes": "DIY price is customer pickup/return as listed on the College Station category page. Mileage does not apply to DIY. Final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3357,7 +3357,7 @@
       "feeNotes": "Concierge/hosted price as listed; staff stay and run the activity for the stated window. Mileage fees may apply; final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3371,7 +3371,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3385,7 +3385,7 @@
       "feeNotes": "DIY price is customer pickup/return as listed on the College Station category page. Mileage does not apply to DIY. Final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3399,7 +3399,7 @@
       "feeNotes": "Concierge/hosted price as listed; staff stay and run the activity for the stated window. Mileage fees may apply; final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3413,7 +3413,7 @@
       "feeNotes": "Concierge/hosted price as listed; staff stay and run the activity for the stated window. Mileage fees may apply; final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/outdoor-movie-screen-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
@@ -3441,7 +3441,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/snow-globes-college-station-brenham-texas",
-      "checkedDate": "2026-12-23",
+      "checkedDate": "2026-12-29",
       "status": "priced",
       "notes": ""
     },
