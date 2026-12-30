@@ -394,6 +394,17 @@ Bounce House Rentals BCS LLC Toddler Play Zone Dry became unverified. The item p
 
 BCS Party Rentals still did not load on 2026-12-29 (HTTPS TLS alert, HTTP 404), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-30 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-30:
+
+- The Backyard Jump: Blue Lagoon ($500) and Danger Zone ($500). Each item page still shows that amount from 1 hour through per day.
+- Mission Inflatables: 52ft Fun Run ($425), 65ft Fun Run ($475), 75ft Fun Run ($525), and NINJA RUN (Brazos Fun Run) ($425). Each item page still shows that amount.
+- Koozie's Premier Party Rentals: Infantry Obstacle Course Part 1 and 2 ($700). The product page still shows that amount.
+- Jump Around BCS: Lava Bounce House ($95), Princess Castle 2 ($95), Princess Castle 3 ($95), All American Bounce House ($95), Bounce House 2 ($95), Halloween Bounce House ($145), 15ft Sunrise Dry Slide ($165), 16ft Unicorn Dry Slide ($200), 18ft Double Dry Purple Crush Slide ($275), 16ft Double Volcano Dry Slide ($200), and 73ft Purple Crush Dry Obstacle Course ($475). Each item page still shows that amount.
+
+18 rows were reread. No prices changed.
+
+BCS Party Rentals still did not load on 2026-12-30 (HTTPS TLS error, HTTP 404), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 On 2026-12-27, 27 bounce house rows were added from six Waco companies, read from each company's own public pages:
 
 - Waco Bounce House Rentals: Marble Castle ($160), Tropical Bounce House ($160), Bluey Bounce House ($160), Happy Birthday Bounce House ($160), Sports Bounce House ($160), Princess Bounce House ($160), XL Bounce House ($235), White Wedding Bounce House ($345). The category page lists 31 bounce houses, 28 of them at $160. This site shows a selection of 8.
