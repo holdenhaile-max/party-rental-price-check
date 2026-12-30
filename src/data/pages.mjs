@@ -24,7 +24,7 @@ export const pages = [
     nav: "College Station",
     title: "Bounce house prices in College Station",
     description:
-      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 23 to Dec 29, 2026.",
+      "Bounce house rental prices in College Station, TX from each company's own website. Size, rental window, delivery, and price. Checked Dec 24 to Dec 30, 2026.",
     eyebrow: "College Station",
     h1: "Bounce house prices in College Station",
     lede:
@@ -65,7 +65,7 @@ export const pages = [
     nav: "Bryan",
     title: "Bounce house prices in Bryan",
     description:
-      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 23 to Dec 29, 2026.",
+      "Bounce house rental prices for companies that serve Bryan, TX. Size, rental window, delivery, and price from each company's own site. Checked Dec 24 to Dec 30, 2026.",
     eyebrow: "Bryan",
     h1: "Bounce house prices in Bryan",
     lede:
@@ -499,7 +499,7 @@ export const pages = [
     nav: "Obstacle courses",
     title: "Obstacle course rental prices",
     description:
-      "Obstacle course rental prices for College Station and Bryan from each company's own website. Checked Dec 23 to Dec 29, 2026.",
+      "Obstacle course rental prices for College Station and Bryan from each company's own website. Checked Dec 23 to Dec 30, 2026.",
     eyebrow: "Obstacle courses",
     h1: "Obstacle course rental prices",
     lede:
@@ -521,7 +521,7 @@ export const pages = [
     ],
     status: "priced",
     after:
-      "The cheapest listed price is Bounce House Rentals BCS LLC 37ft Dry Obstacle Course at $250. The rental window is not stated. Jump Around BCS lists a 37ft Dry Obstacle Course at $260 for up to 4 hours, plus delivery and tax. The longest listed course is Mission Inflatables 75ft Fun Run at $525. The 73ft Purple Crush Dry Obstacle Course is $450 at Bounce House Rentals BCS LLC and $475 at Jump Around BCS. The highest listed price is Koozie's Premier Party Rentals Infantry Obstacle Course Part 1 and 2 at $700. Size and rental window are not stated on its product page. Per Mission, 52ft Fun Run needs 62L x 23W x 26H ft, 65ft Fun Run needs 95L x 21W x 21H, 75ft Fun Run needs 105L x 20W x 23H, and NINJA RUN needs 67L x 22W x 19H. Mission lists 2 circuits for each. The Backyard Jump lists Blue Lagoon and Danger Zone as wet/dry, 47 ft long, $500 each, 1 circuit. Freedom Fun USA lists Freedom Extreme Obstacle Course at $549 for drop-off with next-day pickup. Mileage fees may apply. A host is $100 per hour. Mission Inflatables and The Backyard Jump calculate delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS delivery is not in the listed price: $15 inside Bryan and College Station city limits; outside, by drive time (roughly $2 per minute one way); no delivery farther than about 25 minutes from town. Setup is included. Listed prices do not include 8.25% sales tax. Bounce House Rentals BCS LLC does not state a delivery fee on its item pages. Rows on this page were checked Dec 23 to Dec 29, 2026.",
+      "The cheapest listed price is Bounce House Rentals BCS LLC 37ft Dry Obstacle Course at $250. The rental window is not stated. Jump Around BCS lists a 37ft Dry Obstacle Course at $260 for up to 4 hours, plus delivery and tax. The longest listed course is Mission Inflatables 75ft Fun Run at $525. The 73ft Purple Crush Dry Obstacle Course is $450 at Bounce House Rentals BCS LLC and $475 at Jump Around BCS. The highest listed price is Koozie's Premier Party Rentals Infantry Obstacle Course Part 1 and 2 at $700. Size and rental window are not stated on its product page. Per Mission, 52ft Fun Run needs 62L x 23W x 26H ft, 65ft Fun Run needs 95L x 21W x 21H, 75ft Fun Run needs 105L x 20W x 23H, and NINJA RUN needs 67L x 22W x 19H. Mission lists 2 circuits for each. The Backyard Jump lists Blue Lagoon and Danger Zone as wet/dry, 47 ft long, $500 each, 1 circuit. Freedom Fun USA lists Freedom Extreme Obstacle Course at $549 for drop-off with next-day pickup. Mileage fees may apply. A host is $100 per hour. Mission Inflatables and The Backyard Jump calculate delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS delivery is not in the listed price: $15 inside Bryan and College Station city limits; outside, by drive time (roughly $2 per minute one way); no delivery farther than about 25 minutes from town. Setup is included. Listed prices do not include 8.25% sales tax. Bounce House Rentals BCS LLC does not state a delivery fee on its item pages. Rows on this page were checked Dec 23 to Dec 30, 2026.",
     faqs: [
       {
         question: "What is the cheapest obstacle course?",
@@ -551,7 +551,7 @@ export const pages = [
       {
         question: "When were these prices checked?",
         answer:
-          "Rows on this page were checked Dec 23 to Dec 29, 2026. The source link on the row is the company page.",
+          "Rows on this page were checked Dec 23 to Dec 30, 2026. The source link on the row is the company page.",
       },
     ],
   },
@@ -697,7 +697,7 @@ export const pages = [
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 29, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 30, 2026.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:
