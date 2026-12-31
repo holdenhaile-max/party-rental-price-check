@@ -405,6 +405,19 @@ On 2026-12-30 these published prices were read again on each company's own page 
 
 BCS Party Rentals still did not load on 2026-12-30 (HTTPS TLS error, HTTP 404), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2026-12-31 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2026-12-31:
+
+- Jump Around BCS: 24 passenger Electric Train ($300), 37ft Dry Obstacle Course ($260), 42" Industrial Fan ($75), 6ft Tables ($12), Chairs ($2), Dry 47 Rocky Tsunami Obstacle course ($325), Generator ($95), Motor ($25), Sno Cone Machine ($85). Each item page still shows that amount.
+- Aggieland Bounce Houses & Beyond: The OG Combo ($350 for 1-4 hours, $400 for 5-16 hours / per day). The product page still lists those amounts.
+- Bounce House Rentals BCS LLC: Dry Castle dual lane combo ($175), Full Throttle Combo Dry ($225), Red Marble Combo Dry ($150). Each item page still shows that amount.
+- Freedom Fun USA (College Station / Brenham): Block Party Waterslide ($499 drop-off), Coaches Special ($1197 flat rate drop-off), Freedom Extreme Combo (Wet or Dry) ($349 drop-off), Freedom Frosty ($279 drop-off and $229 DIY), Freedom Slip N Slide ($299 drop-off). Each price was read on the College Station / Brenham category page named on the row.
+
+20 rows were reread. No prices changed.
+
+Bounce House Rentals BCS LLC Full Throttle Combo Dry source URL https://bcsbounce.com/items/full_throttle_combo_dry/ returned 404 on 2026-12-31. The current page https://bcsbounce.com/items/full-throttle-combo/ lists Full Throttle Combo at $225.00 / 4 hours, and the sitemap lists that hyphenated URL. That row's source URL was updated. The price, item name, size, and rental window were not changed.
+
+BCS Party Rentals still did not load on 2026-12-31 (fetch error / TLS), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 On 2026-12-27, 27 bounce house rows were added from six Waco companies, read from each company's own public pages:
 
 - Waco Bounce House Rentals: Marble Castle ($160), Tropical Bounce House ($160), Bluey Bounce House ($160), Happy Birthday Bounce House ($160), Sports Bounce House ($160), Princess Bounce House ($160), XL Bounce House ($235), White Wedding Bounce House ($345). The category page lists 31 bounce houses, 28 of them at $160. This site shows a selection of 8.
