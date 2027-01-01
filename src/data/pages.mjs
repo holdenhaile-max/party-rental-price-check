@@ -259,7 +259,7 @@ export const pages = [
     nav: "Combos",
     title: "Combo bounce house rental prices",
     description:
-      "Combo bounce house rental prices for College Station and Bryan from each company's own website. A combo is a bounce house with a slide attached. Checked Dec 24 to Dec 31, 2026.",
+      "Combo bounce house rental prices for College Station and Bryan from each company's own website. A combo is a bounce house with a slide attached. Checked Dec 24, 2026 to Jan 1, 2027.",
     eyebrow: "Combos",
     h1: "Combo bounce house rental prices",
     lede:
@@ -268,7 +268,7 @@ export const pages = [
     categories: ["combo"],
     status: "priced",
     after:
-      "The lowest price is $125 for up to 4 hours dry at Jumpin' Jehoshaphat Inflatables. That amount is listed for Magma Fortress Dual Descent, Sovereign Citadel Slider, and Jumpin' Jehoshaphat's Kingdom. The same three units are $225 wet for up to 4 hours. Longer windows on those units cost more. The highest listed price is Freedom Fun USA Gingerbread Combo at $499 for 4 hours. Koozie's Premier Party Rentals lists King Bounce House Combo at $275 dry and $250 wet, as published. Rental windows differ, so compare the window, not just the price. Freedom Fun USA Seasonal Combo is a starting at price. Size is not listed on that row. Some other rows also leave size, rental window, or delivery unstated. The Backyard Jump and Mission Inflatables calculate delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS lists delivery as extra: $15 inside Bryan and College Station city limits. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply. Bounce House Rentals BCS LLC does not state a delivery fee on the item pages. Jumpin' Jehoshaphat Inflatables does not state a delivery fee on the homepage. Rows on this page were checked Dec 24 to Dec 31, 2026.",
+      "The lowest price is $125 for up to 4 hours dry at Jumpin' Jehoshaphat Inflatables. That amount is listed for Magma Fortress Dual Descent, Sovereign Citadel Slider, and Jumpin' Jehoshaphat's Kingdom. The same three units are $225 wet for up to 4 hours. Longer windows on those units cost more. The highest listed price is Freedom Fun USA Gingerbread Combo at $499 for 4 hours. Koozie's Premier Party Rentals lists King Bounce House Combo at $275 dry and $250 wet, as published. Rental windows differ, so compare the window, not just the price. Freedom Fun USA Seasonal Combo is a starting at price. Size is not listed on that row. Some other rows also leave size, rental window, or delivery unstated. The Backyard Jump and Mission Inflatables calculate delivery at checkout. Koozie's Premier Party Rentals says delivery, setup, and takedown are included. Jump Around BCS lists delivery as extra: $15 inside Bryan and College Station city limits. Freedom Fun USA drop-off includes delivery, setup, and next-day pickup. Mileage fees may apply. Bounce House Rentals BCS LLC does not state a delivery fee on the item pages. Jumpin' Jehoshaphat Inflatables does not state a delivery fee on the homepage. Rows on this page were checked Dec 24, 2026 to Jan 1, 2027.",
     faqs: [
       {
         question: "What is the lowest combo price?",
@@ -298,7 +298,7 @@ export const pages = [
       {
         question: "When were these prices checked?",
         answer:
-          "Rows on this page were checked Dec 24 to Dec 31, 2026. The source link on the row is the company page.",
+          "Rows on this page were checked Dec 24, 2026 to Jan 1, 2027. The source link on the row is the company page.",
       },
     ],
   },
@@ -697,7 +697,7 @@ export const pages = [
     nav: "What's included",
     title: "What's included: delivery, setup, and fees",
     description:
-      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22 to Dec 31, 2026.",
+      "Delivery, setup, rental time, and fees by party rental company in College Station and Bryan. Taken from each company's own site. Checked Nov 22, 2026 to Jan 1, 2027.",
     eyebrow: "Delivery and fees",
     h1: "What's included: delivery, setup, time window, and fees",
     lede:

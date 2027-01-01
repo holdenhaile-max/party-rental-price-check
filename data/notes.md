@@ -418,6 +418,18 @@ Bounce House Rentals BCS LLC Full Throttle Combo Dry source URL https://bcsbounc
 
 BCS Party Rentals still did not load on 2026-12-31 (fetch error / TLS), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2027-01-01 these published prices were read again on each company's own page and were unchanged, so only `checked_date` was set to 2027-01-01:
+
+- The Backyard Jump: Princess Combo ($350), Mega Block Duel W/D Combo ($350), Dino Land Duel W/D Combo ($375). Each product page still lists that amount from 1 hour through per day.
+- Mission Inflatables: Bouncing Angels Wet or Dry Combo Slide ($350), CASTLE COMBO W/ POOL ($350), Combo slide/castle ($350), Hangout ($350), Jungle Gym ($350), Little Sunshine Combo ($350), Marshal Mayhem (dry) ($445), Super Combo Castle 5-n-1 ($350). Each product page still lists that amount.
+- Koozie's Premier Party Rentals: King Bounce House Combo dry ($275) and wet ($250), and Princess Bounce House Combo ($275). The King page still lists a flat rate. The Princess page still lists $275.
+- Jump Around BCS: Dry Castle dual lane combo ($185), Red Marble Combo Dry ($160), Full Throttle Combo ($225). Each item page still shows that amount.
+- Freedom Fun USA (College Station / Brenham): Seasonal Combo ($399 starting at), Gingerbread Combo ($499 for 4 hours drop-off). Each price was read on the College Station / Brenham category page named on the row.
+
+19 rows were reread. No prices changed.
+
+BCS Party Rentals still did not load on 2027-01-01 (TLS), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 On 2026-12-27, 27 bounce house rows were added from six Waco companies, read from each company's own public pages:
 
 - Waco Bounce House Rentals: Marble Castle ($160), Tropical Bounce House ($160), Bluey Bounce House ($160), Happy Birthday Bounce House ($160), Sports Bounce House ($160), Princess Bounce House ($160), XL Bounce House ($235), White Wedding Bounce House ($345). The category page lists 31 bounce houses, 28 of them at $160. This site shows a selection of 8.
