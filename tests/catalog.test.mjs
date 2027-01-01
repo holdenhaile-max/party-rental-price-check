@@ -259,25 +259,6 @@ const dec22Rows = [];
 const dec23Rows = [];
 
 const dec24Rows = [
-  { company: "The Backyard Jump", item: "Princess Combo", price: 350 },
-  { company: "The Backyard Jump", item: "Mega Block Duel W/D Combo", price: 350 },
-  { company: "The Backyard Jump", item: "Dino Land Duel W/D Combo", price: 375 },
-  { company: "Mission Inflatables", item: "Bouncing Angels Wet or Dry Combo Slide", price: 350 },
-  { company: "Mission Inflatables", item: "CASTLE COMBO W/ POOL", price: 350 },
-  { company: "Mission Inflatables", item: "Combo slide/castle", price: 350 },
-  { company: "Mission Inflatables", item: "Hangout", price: 350 },
-  { company: "Mission Inflatables", item: "Jungle Gym", price: 350 },
-  { company: "Mission Inflatables", item: "Little Sunshine Combo", price: 350 },
-  { company: "Mission Inflatables", item: "Marshal Mayhem (dry)", price: 445 },
-  { company: "Mission Inflatables", item: "Super Combo Castle 5-n-1", price: 350 },
-  { company: "Koozie's Premier Party Rentals", item: "King Bounce House Combo (dry)", price: 275 },
-  { company: "Koozie's Premier Party Rentals", item: "King Bounce House Combo (wet)", price: 250 },
-  { company: "Koozie's Premier Party Rentals", item: "Princess Bounce House Combo", price: 275 },
-  { company: "Jump Around BCS", item: "Dry Castle dual lane combo", price: 185 },
-  { company: "Jump Around BCS", item: "Red Marble Combo Dry", price: 160 },
-  { company: "Jump Around BCS", item: "Full Throttle Combo", price: 225 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Seasonal Combo", price: 399 },
-  { company: "Freedom Fun USA (College Station / Brenham)", item: "Gingerbread Combo", price: 499 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Large Event Foam Experiences", price: null },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Silent Night Snow Machine", price: 599 },
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Snow Machine", price: 249 },
@@ -675,6 +656,28 @@ const dec31Rows = [
   { company: "Freedom Fun USA (College Station / Brenham)", item: "Freedom Slip N Slide", price: 299 },
 ];
 
+const jan01Rows = [
+  { company: "The Backyard Jump", item: "Princess Combo", price: 350 },
+  { company: "The Backyard Jump", item: "Mega Block Duel W/D Combo", price: 350 },
+  { company: "The Backyard Jump", item: "Dino Land Duel W/D Combo", price: 375 },
+  { company: "Mission Inflatables", item: "Bouncing Angels Wet or Dry Combo Slide", price: 350 },
+  { company: "Mission Inflatables", item: "CASTLE COMBO W/ POOL", price: 350 },
+  { company: "Mission Inflatables", item: "Combo slide/castle", price: 350 },
+  { company: "Mission Inflatables", item: "Hangout", price: 350 },
+  { company: "Mission Inflatables", item: "Jungle Gym", price: 350 },
+  { company: "Mission Inflatables", item: "Little Sunshine Combo", price: 350 },
+  { company: "Mission Inflatables", item: "Marshal Mayhem (dry)", price: 445 },
+  { company: "Mission Inflatables", item: "Super Combo Castle 5-n-1", price: 350 },
+  { company: "Koozie's Premier Party Rentals", item: "King Bounce House Combo (dry)", price: 275 },
+  { company: "Koozie's Premier Party Rentals", item: "King Bounce House Combo (wet)", price: 250 },
+  { company: "Koozie's Premier Party Rentals", item: "Princess Bounce House Combo", price: 275 },
+  { company: "Jump Around BCS", item: "Dry Castle dual lane combo", price: 185 },
+  { company: "Jump Around BCS", item: "Red Marble Combo Dry", price: 160 },
+  { company: "Jump Around BCS", item: "Full Throttle Combo", price: 225 },
+  { company: "Freedom Fun USA (College Station / Brenham)", item: "Seasonal Combo", price: 399 },
+  { company: "Freedom Fun USA (College Station / Brenham)", item: "Gingerbread Combo", price: 499 },
+];
+
 function samePrice(row, expected) {
   return (
     row.company === expected.company &&
@@ -706,7 +709,7 @@ function assertChecked(expectedRows, date) {
   }
 }
 
-test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30, and 2026-12-31", () => {
+test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31, and 2027-01-01", () => {
   assert.equal(nov20Rows.length, 0);
   assert.equal(nov21Rows.length, 0);
   assert.equal(nov22Rows.length, 0);
@@ -742,7 +745,7 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assert.equal(dec21UnverifiedRows.length, 0);
   assert.equal(dec22Rows.length, 0);
   assert.equal(dec23Rows.length, 0);
-  assert.equal(dec24Rows.length, 78);
+  assert.equal(dec24Rows.length, 59);
   assert.equal(dec25Rows.length, 64);
   assert.equal(dec26Rows.length, 37);
   assert.equal(dec27Rows.length, 33);
@@ -752,6 +755,7 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assert.equal(dec29UnverifiedRows.length, 1);
   assert.equal(dec30Rows.length, 18);
   assert.equal(dec31Rows.length, 20);
+  assert.equal(jan01Rows.length, 19);
   assertChecked(nov20Rows, "2026-11-20");
   assertChecked(nov21Rows, "2026-11-21");
   assertChecked(nov22Rows, "2026-11-22");
@@ -797,9 +801,10 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assertChecked(dec29UnverifiedRows, "2026-12-29");
   assertChecked(dec30Rows, "2026-12-30");
   assertChecked(dec31Rows, "2026-12-31");
+  assertChecked(jan01Rows, "2027-01-01");
 
   const touched = catalog.prices.filter((row) =>
-    [...nov20Rows, ...nov21Rows, ...nov22Rows, ...nov23Rows, ...nov24Rows, ...nov25Rows, ...nov26Rows, ...nov27Rows, ...nov28Rows, ...nov29Rows, ...nov30Rows, ...dec01Rows, ...dec02Rows, ...dec03Rows, ...dec04Rows, ...dec05Rows, ...dec06Rows, ...dec08Rows, ...dec09Rows, ...dec10Rows, ...dec11Rows, ...dec12Rows, ...dec13Rows, ...dec14Rows, ...dec15Rows, ...dec16Rows, ...dec17Rows, ...dec18Rows, ...dec19Rows, ...dec20Rows, ...dec20UnverifiedRows, ...dec21Rows, ...dec21UnverifiedRows, ...dec22Rows, ...dec23Rows, ...dec24Rows, ...dec25Rows, ...dec26Rows, ...dec27Rows, ...dec28Rows, ...dec28UnverifiedRows, ...dec29Rows, ...dec29UnverifiedRows, ...dec30Rows, ...dec31Rows].some((expected) =>
+    [...nov20Rows, ...nov21Rows, ...nov22Rows, ...nov23Rows, ...nov24Rows, ...nov25Rows, ...nov26Rows, ...nov27Rows, ...nov28Rows, ...nov29Rows, ...nov30Rows, ...dec01Rows, ...dec02Rows, ...dec03Rows, ...dec04Rows, ...dec05Rows, ...dec06Rows, ...dec08Rows, ...dec09Rows, ...dec10Rows, ...dec11Rows, ...dec12Rows, ...dec13Rows, ...dec14Rows, ...dec15Rows, ...dec16Rows, ...dec17Rows, ...dec18Rows, ...dec19Rows, ...dec20Rows, ...dec20UnverifiedRows, ...dec21Rows, ...dec21UnverifiedRows, ...dec22Rows, ...dec23Rows, ...dec24Rows, ...dec25Rows, ...dec26Rows, ...dec27Rows, ...dec28Rows, ...dec28UnverifiedRows, ...dec29Rows, ...dec29UnverifiedRows, ...dec30Rows, ...dec31Rows, ...jan01Rows].some((expected) =>
       samePrice(row, expected),
     ),
   );
@@ -874,7 +879,7 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-21"), false);
   assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-22"), false);
   assert.equal(catalog.prices.some((row) => row.checkedDate === "2026-12-23"), false);
-  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-24").length, 78);
+  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-24").length, 59);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-25").length, 64);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-26").length, 37);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-27").length, 61);
@@ -882,6 +887,7 @@ test("rechecked rows keep their prices on 2026-11-20, 2026-11-21, 2026-11-22, 20
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-29").length, 18);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-30").length, 18);
   assert.equal(catalog.prices.filter((row) => row.checkedDate === "2026-12-31").length, 20);
+  assert.equal(catalog.prices.filter((row) => row.checkedDate === "2027-01-01").length, 19);
 
   const fullThrottle = catalog.prices.find(
     (row) => row.company === "Bounce House Rentals BCS LLC" && row.item === "Full Throttle Combo Dry",
@@ -1204,9 +1210,12 @@ test("site copy does not claim every price was read only on Nov 19", () => {
     assert.equal(text.includes("\u2014"), false, name);
     assert.equal(text.includes("\u2013"), false, name);
   }
-  assert.equal(home.includes("Nov 22 to Dec 31, 2026"), true);
-  assert.equal(about.includes("Nov 22 to Dec 31, 2026"), true);
-  assert.equal(readme.includes("Nov 22 to Dec 31, 2026"), true);
+  assert.equal(home.includes("Nov 22, 2026 to Jan 1, 2027"), true);
+  assert.equal(about.includes("Nov 22, 2026 to Jan 1, 2027"), true);
+  assert.equal(readme.includes("Nov 22, 2026 to Jan 1, 2027"), true);
+  assert.equal(home.includes("Nov 22 to Dec 31, 2026"), false);
+  assert.equal(about.includes("Nov 22 to Dec 31, 2026"), false);
+  assert.equal(readme.includes("Nov 22 to Dec 31, 2026"), false);
   assert.equal(home.includes("Nov 22 to Dec 30, 2026"), false);
   assert.equal(about.includes("Nov 22 to Dec 30, 2026"), false);
   assert.equal(readme.includes("Nov 22 to Dec 30, 2026"), false);
@@ -1399,6 +1408,7 @@ test("site copy does not claim every price was read only on Nov 19", () => {
   assert.equal(notes.includes("2026-12-29"), true);
   assert.equal(notes.includes("2026-12-30"), true);
   assert.equal(notes.includes("2026-12-31"), true);
+  assert.equal(notes.includes("2027-01-01"), true);
   assert.equal(notes.includes("36' L x 16' W x 18' H"), true);
   assert.equal(notes.includes("could not be loaded"), true);
   assert.equal(notes.includes("Page not found on 2026-11-24"), true);
@@ -1527,8 +1537,8 @@ test("Nov 23 recheck is the priced bounce houses still dated Nov 19 among the 15
     assert.equal(row.price === 85 || row.price === 95 || row.price === 100 || row.price === 125, true);
   }
   const span = checkedSpan(catalog.prices.map((row) => row.checkedDate));
-  assert.equal(span, "Nov 22 to Dec 31, 2026");
-  assert.equal(catalog.checkedDate, "2026-12-31");
+  assert.equal(span, "Nov 22, 2026 to Jan 1, 2027");
+  assert.equal(catalog.checkedDate, "2027-01-01");
   assert.equal(catalog.checkedLabel, `Checked ${span}`);
 });
 
@@ -1745,7 +1755,7 @@ test("combo page lists the 50 priced combo rows from 8 companies", () => {
   assert.equal(page.companies, undefined);
   assert.deepEqual(page.categories, ["combo"]);
   assert.equal(page.status, "priced");
-  assert.ok(page.description.includes("Checked Dec 24 to Dec 31, 2026"));
+  assert.ok(page.description.includes("Checked Dec 24, 2026 to Jan 1, 2027"));
   assert.ok(page.lede);
   assert.ok(page.after);
   assert.ok(Array.isArray(page.faqs) && page.faqs.length >= 4 && page.faqs.length <= 6);
@@ -1779,7 +1789,7 @@ test("combo page lists the 50 priced combo rows from 8 companies", () => {
     "Mileage fees may apply",
     "does not state a delivery fee",
     "does not state a rental window",
-    "Dec 24 to Dec 31, 2026",
+    "Dec 24, 2026 to Jan 1, 2027",
     "50",
   ]) {
     assert.equal(blob.includes(phrase), true, phrase);
@@ -1801,8 +1811,9 @@ test("combo page lists the 50 priced combo rows from 8 companies", () => {
   assert.equal(new Set(rows.map((row) => row.company)).size, 8);
   assert.equal(Math.min(...rows.map((row) => row.price)), 125);
   assert.equal(Math.max(...rows.map((row) => row.price)), 499);
-  assert.equal(rows.every((row) => row.status === "priced" && row.category === "combo" && (row.checkedDate === "2026-12-24" || row.checkedDate === "2026-12-31")), true);
+  assert.equal(rows.every((row) => row.status === "priced" && row.category === "combo" && (row.checkedDate === "2026-12-24" || row.checkedDate === "2026-12-31" || row.checkedDate === "2027-01-01")), true);
   assert.equal(rows.filter((row) => row.checkedDate === "2026-12-31").length, 6);
+  assert.equal(rows.filter((row) => row.checkedDate === "2027-01-01").length, 19);
   assert.equal(rows.some((row) => row.item === "Mega Block Bounce House Combo"), false);
   assert.equal(rows.every((row) => row.sourceUrl.startsWith("https://")), true);
 
