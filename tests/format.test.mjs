@@ -17,4 +17,6 @@ test("checked span names one day or the first and last checked day", () => {
   assert.equal(checkedSpan(["2026-11-21", "2026-11-20"]), "Nov 20 to Nov 21, 2026");
   assert.equal(checkedSpan(["2026-11-22", "2027-01-01"]), "Nov 22, 2026 to Jan 1, 2027");
   assert.equal(checkedSpan(["2026-12-24", "2027-01-01"]), "Dec 24, 2026 to Jan 1, 2027");
+  assert.equal(checkedSpan(["2026-11-22", "2027-01-02"]), "Nov 22, 2026 to Jan 2, 2027");
+  assert.equal(checkedSpan(["2026-12-24", "2027-01-02"]), "Dec 24, 2026 to Jan 2, 2027");
 });

@@ -1,6 +1,6 @@
 {
-  "checkedDate": "2027-01-01",
-  "checkedLabel": "Checked Nov 22, 2026 to Jan 1, 2027",
+  "checkedDate": "2027-01-02",
+  "checkedLabel": "Checked Nov 22, 2026 to Jan 2, 2027",
   "companies": [
     {
       "id": "the-backyard-jump",
@@ -3133,7 +3133,7 @@
       "feeNotes": "Concierge/hosted price as listed; staff stay and run the activity for the stated window. Mileage fees may apply; final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/foam-parties-college-station-brenham-texas",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "unverified",
       "notes": "College Station category card describes custom large-event foam setups and does not show a public price. Rechecked 2026-12-03: the card still says custom pricing and shows no dollar amount."
     },
@@ -3455,7 +3455,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/snow-globes-college-station-brenham-texas",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3497,7 +3497,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/snow-globes-college-station-brenham-texas",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3511,7 +3511,7 @@
       "feeNotes": "DIY price is customer pickup/return as listed on the College Station category page. Mileage does not apply to DIY. Final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/snow-globes-college-station-brenham-texas",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3525,7 +3525,7 @@
       "feeNotes": "Concierge/hosted price as listed; staff stay and run the activity for the stated window. Mileage fees may apply; final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/snow-globes-college-station-brenham-texas",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3553,7 +3553,7 @@
       "feeNotes": "Concierge/hosted price as listed; staff stay and run the activity for the stated window. Mileage fees may apply; final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/specials-college-station-brenham",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3567,7 +3567,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/specials-college-station-brenham",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3604,14 +3604,14 @@
       "item": "Winter Wonderland",
       "category": "other",
       "size": "",
-      "price": null,
+      "price": 1599,
       "rentalWindow": "drop-off (includes 2 hrs of snow juice)",
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/specials-college-station-brenham",
-      "checkedDate": "2026-12-24",
-      "status": "unverified",
-      "notes": "Not listed on the company's specials page on 2026-12-24. Earlier price removed."
+      "checkedDate": "2027-01-02",
+      "status": "priced",
+      "notes": "Listed again on the College Station specials page on 2027-01-02 as Drop-Off $1599. Includes 2 hrs. of snow juice."
     },
     {
       "company": "Freedom Fun USA (College Station / Brenham)",
@@ -3623,7 +3623,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/water-fun-college-station-brenham-texas",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": "Capacity listed as 10 kids at once."
     },
@@ -3665,7 +3665,7 @@
       "feeNotes": "Drop-Off includes delivery, setup, and next-day pickup. Mileage fees may apply for fuel and staffing; final quote provided before booking. Optional host/coach $100/hour. Free rescheduling, including weather. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/water-fun-college-station-brenham-texas",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3679,7 +3679,7 @@
       "feeNotes": "DIY price is customer pickup/return as listed on the College Station category page. Mileage does not apply to DIY. Final quote provided before booking. College Station / Brenham location serves Bryan, College Station, Brenham, Navasota, Caldwell, Hearne, and surrounding Brazos Valley communities. Local contact is (254) 428-3386, 220 E Main Street, Troy, TX.",
       "serviceArea": "both",
       "sourceUrl": "https://www.freedomfunusa.com/category/water-fun-college-station-brenham-texas",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3791,7 +3791,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3805,7 +3805,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3819,7 +3819,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3833,7 +3833,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3847,7 +3847,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3861,7 +3861,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3875,7 +3875,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3889,7 +3889,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },
@@ -3903,7 +3903,7 @@
       "feeNotes": "Public homepage lists time-tiered prices but does not state delivery fees, setup charges, deposit, or tax. Company says it serves Bryan, College Station, and surrounding areas.",
       "serviceArea": "both",
       "sourceUrl": "https://jjinflatables.wixsite.com/jjinflatables",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2027-01-02",
       "status": "priced",
       "notes": ""
     },

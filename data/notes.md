@@ -430,6 +430,16 @@ On 2027-01-01 these published prices were read again on each company's own page 
 
 BCS Party Rentals still did not load on 2027-01-01 (TLS), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
 
+On 2027-01-02 these published prices were read again on each company's own page. 19 rows kept the same price or the same blank unverified status, and `checked_date` was set to 2027-01-02. Winter Wonderland is listed again, so that row is priced.
+
+- Freedom Fun USA (College Station / Brenham): Large Event Foam Experiences still has no public price and stays unverified. Silent Night Snow Machine ($599 drop-off), Snow Machine ($249 drop-off and $199 DIY), Santa's Workshop ($899 for 2 hours concierge), Racing & Flight VR Bundle ($799 for 2 hours concierge), Princess Birthday Party ($399 drop-off), Tropical Bounce & Slide Combo ($375 drop-off), and Water Tag ($229 drop-off and $149 DIY). Each price was read on the College Station / Brenham category page named on the row.
+- Freedom Fun USA (College Station / Brenham): Winter Wonderland is listed again on the College Station specials page as Drop-Off $1599. The row is priced at 1599, with rental window "drop-off (includes 2 hrs of snow juice)".
+- Jumpin' Jehoshaphat Inflatables: Jolly Jester's Castle ($100 up to 4 hours, $125 for 4-6 hours, $150 for 6-8 hours, $175 for 8-12 hours), Royal Bounce Palace (same four amounts), and Fairy Tale Castle ($100 up to 4 hours). The homepage still lists those amounts. The other Jumpin' Jehoshaphat rows stay dated 2026-12-24.
+
+20 rows were changed. Published priced rows went from 379 to 380 because Winter Wonderland is priced again.
+
+BCS Party Rentals still did not load on 2027-01-02 (curl exit 35 / SSL), so its two unverified rows were left as is. Those rows stay dated 2026-11-22 with a blank price.
+
 On 2026-12-27, 27 bounce house rows were added from six Waco companies, read from each company's own public pages:
 
 - Waco Bounce House Rentals: Marble Castle ($160), Tropical Bounce House ($160), Bluey Bounce House ($160), Happy Birthday Bounce House ($160), Sports Bounce House ($160), Princess Bounce House ($160), XL Bounce House ($235), White Wedding Bounce House ($345). The category page lists 31 bounce houses, 28 of them at $160. This site shows a selection of 8.
